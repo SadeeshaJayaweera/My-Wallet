@@ -28,6 +28,15 @@ public enum ColorTokens {
 
     /// Brand accent tint used for primary actions.
     public static let accent = Color.accentColor
+
+    /// Opacity applied to semantic tinted pill and icon backgrounds.
+    public static let tintedFillOpacity: Double = 0.14
+
+    /// Opacity applied to hairline card and chip outlines.
+    public static let subtleBorderOpacity: Double = 0.22
+
+    /// Opacity applied to shimmer and loading skeleton placeholders.
+    public static let skeletonOpacity: Double = 0.20
 }
 
 private struct ColorTokensPreview: View {
