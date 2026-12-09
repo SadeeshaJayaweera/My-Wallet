@@ -1,0 +1,6 @@
+# <type>(<scope>): <imperative summary under 72 chars>
+# Types: feat, fix, refactor, test, docs, style, chore, perf, build, ci
+
+# <body: explain what changed and why, wrapped at 80 cols>
+
+# Refs: PHASE-<n>
