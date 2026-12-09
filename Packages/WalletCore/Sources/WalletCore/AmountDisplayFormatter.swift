@@ -1,5 +1,8 @@
 import Foundation
 
+/// Pure-Swift alias for `Foundation.Decimal` used across monetary APIs.
+public typealias WalletDecimal = Decimal
+
 /// Semantic transaction flow used to determine amount sign, color, and speech.
 public enum AmountKind: String, CaseIterable, Sendable {
     /// Positive inflow such as salary, refund, or deposit.
@@ -20,6 +23,11 @@ public struct AmountDisplayFormatter: Sendable {
     /// Creates a formatter using the specified locale identifier for separators.
     public init(localeIdentifier: String = "en_US") {
         self.localeIdentifier = localeIdentifier
+    }
+
+    /// Parses a decimal string safely, returning `.zero` when invalid.
+    public static func decimal(_ string: String) -> Decimal {
+        Decimal(string: string) ?? .zero
     }
 
     /// Formats a `Decimal` amount with explicit sign and currency prefix.
