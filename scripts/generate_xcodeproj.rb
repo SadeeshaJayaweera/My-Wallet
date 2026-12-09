@@ -85,6 +85,11 @@ add_files(unit_group, File.join(ROOT, 'WalletTrackTests'), unit, ['.swift'])
 ui_group = project.main_group.new_group('WalletTrackUITests', 'WalletTrackUITests')
 add_files(ui_group, File.join(ROOT, 'WalletTrackUITests'), ui, ['.swift'])
 
+[app, unit, ui].each { |target| target.frameworks_build_phase.clear }
+project.frameworks_group.recursive_children_groups.each do |grp|
+  grp.files.each(&:remove_from_project)
+end
+
 pkg_ref = project.new(Xcodeproj::Project::Object::XCLocalSwiftPackageReference)
 pkg_ref.relative_path = 'Packages/WalletCore'
 project.root_object.package_references << pkg_ref
