@@ -13,9 +13,9 @@ public struct ProgressRing: View {
     public init(
         progress: Double,
         tint: Color = ColorTokens.accent,
-        baseDiameter: CGFloat = SpacingTokens.xxl + SpacingTokens.md,
+        baseDiameter: CGFloat = SpacingTokens.ringDefaultDiameter,
         showsPercentage: Bool = true,
-        accessibilityTitle: String = "Progress"
+        accessibilityTitle: String = String(localized: "ds.progress")
     ) {
         self.progress = progress
         self.tint = tint

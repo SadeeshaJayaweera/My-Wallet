@@ -81,7 +81,7 @@ public struct ToastBanner: View {
                         )
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("Dismiss notification")
+                .accessibilityLabel(String(localized: "ds.toast.dismiss"))
             }
         }
         .padding(.leading, SpacingTokens.md)

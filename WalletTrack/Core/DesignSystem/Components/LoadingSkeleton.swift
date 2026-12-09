@@ -33,7 +33,7 @@ public struct LoadingSkeleton: View {
                     isHighlighted = true
                 }
             }
-            .accessibilityLabel("Loading")
+            .accessibilityLabel(String(localized: "ds.loading"))
             .accessibilityAddTraits(.updatesFrequently)
     }
 

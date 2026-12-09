@@ -8,7 +8,7 @@ public struct SearchField: View {
     /// Creates a bound search field with customizable placeholder text.
     public init(
         text: Binding<String>,
-        placeholder: String = "Search transactions"
+        placeholder: String = String(localized: "ds.search.placeholder")
     ) {
         _text = text
         self.placeholder = placeholder
@@ -41,7 +41,7 @@ public struct SearchField: View {
                         )
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("Clear search")
+                .accessibilityLabel(String(localized: "ds.search.clear"))
             }
         }
         .padding(.leading, SpacingTokens.sm)

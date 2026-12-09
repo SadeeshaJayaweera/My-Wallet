@@ -34,6 +34,9 @@ public enum SpacingTokens {
 
     /// Standard circular progress ring stroke width (8 pt).
     public static let ringStroke: CGFloat = 8
+
+    /// Default circular progress ring diameter (64 pt).
+    public static let ringDefaultDiameter: CGFloat = 64
 }
 
 private struct SpacingTokensPreview: View {
