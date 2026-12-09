@@ -44,6 +44,7 @@ public struct AmountLabel: View {
             .foregroundStyle(foregroundColor)
             .lineLimit(1)
             .minimumScaleFactor(TypographyTokens.amountMinimumScaleFactor)
+            .accessibilityLabel(spokenAccessibilityLabel)
     }
 
     var formattedDisplayText: String {
@@ -52,6 +53,14 @@ public struct AmountLabel: View {
             currencyCode: currencyCode,
             kind: kind,
             showDecimals: showDecimals
+        )
+    }
+
+    var spokenAccessibilityLabel: String {
+        formatter.accessibilityLabel(
+            amount: amount,
+            currencyCode: currencyCode,
+            kind: kind
         )
     }
 
@@ -69,16 +78,30 @@ public struct AmountLabel: View {
     }
 }
 
-#Preview("Light") {
-    AmountLabel(amount: Decimal(1250), currencyCode: "LKR", kind: .expense)
+private struct AmountLabelPreview: View {
+    var body: some View {
+        VStack(alignment: .trailing, spacing: SpacingTokens.sm) {
+            AmountLabel(
+                amount: Decimal(1250),
+                currencyCode: "LKR",
+                kind: .expense,
+                font: TypographyTokens.amountHero
+            )
+            AmountLabel(amount: Decimal(5000), currencyCode: "LKR", kind: .income)
+            AmountLabel(amount: Decimal(350), currencyCode: "USD", kind: .transfer)
+            AmountLabel(amount: Decimal(18420), currencyCode: "LKR", kind: .neutral)
+        }
         .padding(SpacingTokens.md)
         .background(ColorTokens.surface)
+    }
+}
+
+#Preview("Light") {
+    AmountLabelPreview()
         .preferredColorScheme(.light)
 }
 
 #Preview("Dark") {
-    AmountLabel(amount: Decimal(1250), currencyCode: "LKR", kind: .expense)
-        .padding(SpacingTokens.md)
-        .background(ColorTokens.surface)
+    AmountLabelPreview()
         .preferredColorScheme(.dark)
 }
