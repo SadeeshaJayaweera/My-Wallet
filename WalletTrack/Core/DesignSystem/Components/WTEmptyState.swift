@@ -5,16 +5,22 @@ public struct WTEmptyState: View {
     private let systemImage: String
     private let title: String
     private let message: String
+    private let actionTitle: String?
+    private let action: (() -> Void)?
 
-    /// Creates an empty-state view with an icon, title, and supportive description.
+    /// Creates an empty-state view with an optional primary action button.
     public init(
         systemImage: String,
         title: String,
-        message: String
+        message: String,
+        actionTitle: String? = nil,
+        action: (() -> Void)? = nil
     ) {
         self.systemImage = systemImage
         self.title = title
         self.message = message
+        self.actionTitle = actionTitle
+        self.action = action
     }
 
     public var body: some View {
@@ -32,10 +38,23 @@ public struct WTEmptyState: View {
                 .font(TypographyTokens.body)
                 .foregroundStyle(ColorTokens.textSecondary)
                 .multilineTextAlignment(.center)
+
+            if let actionTitle, let action {
+                Button(action: action) {
+                    Text(actionTitle)
+                        .font(TypographyTokens.callout)
+                        .foregroundStyle(ColorTokens.surface)
+                        .padding(.horizontal, SpacingTokens.lg)
+                        .frame(minHeight: SpacingTokens.minTapTarget)
+                        .background(ColorTokens.accent)
+                        .clipShape(RoundedRectangle(cornerRadius: RadiusTokens.md))
+                }
+                .buttonStyle(.plain)
+                .wtAnimation(AnimationTokens.quick, value: actionTitle)
+            }
         }
         .padding(SpacingTokens.lg)
         .frame(maxWidth: .infinity)
-        .accessibilityElement(children: .combine)
     }
 }
 
@@ -43,18 +62,20 @@ public struct WTEmptyState: View {
     WTEmptyState(
         systemImage: "tray",
         title: "No Transactions Yet",
-        message: "Add your first expense or import a bank alert."
-    )
-    .background(ColorTokens.background)
-    .preferredColorScheme(.light)
+        message: "Add your first expense or import a bank alert.",
+        actionTitle: "Add Transaction"
+    ) {}
+        .background(ColorTokens.background)
+        .preferredColorScheme(.light)
 }
 
 #Preview("Dark") {
     WTEmptyState(
         systemImage: "tray",
         title: "No Transactions Yet",
-        message: "Add your first expense or import a bank alert."
-    )
-    .background(ColorTokens.background)
-    .preferredColorScheme(.dark)
+        message: "Add your first expense or import a bank alert.",
+        actionTitle: "Add Transaction"
+    ) {}
+        .background(ColorTokens.background)
+        .preferredColorScheme(.dark)
 }
