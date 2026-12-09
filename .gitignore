@@ -41,3 +41,7 @@ fastlane/test_output
 *.cer
 .env
 .env.*
+
+# Repository documentation (override global gitignore)
+!docs/
+!docs/**
