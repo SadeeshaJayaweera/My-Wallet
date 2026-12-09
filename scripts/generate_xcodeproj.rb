@@ -48,6 +48,7 @@ unit.build_configurations.each do |config|
   s['GENERATE_INFOPLIST_FILE'] = 'YES'
   s['BUNDLE_LOADER'] = '$(TEST_HOST)'
   s['TEST_HOST'] = '$(BUILT_PRODUCTS_DIR)/WalletTrack.app/$(BUNDLE_EXECUTABLE_NAME)'
+  s['LD_RUNPATH_SEARCH_PATHS'] = '$(inherited) @executable_path/Frameworks @loader_path/Frameworks'
 end
 
 ui.build_configurations.each do |config|
@@ -55,6 +56,7 @@ ui.build_configurations.each do |config|
   s['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.sadeeshajayaweera.wallettrack.uitests'
   s['GENERATE_INFOPLIST_FILE'] = 'YES'
   s['TEST_TARGET_NAME'] = 'WalletTrack'
+  s['LD_RUNPATH_SEARCH_PATHS'] = '$(inherited) @executable_path/Frameworks @loader_path/Frameworks'
 end
 
 def add_files(group, dir, target, exts, resource_exts = [])

@@ -7,222 +7,99 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0283F34F7A2C7A83B5DE5F2A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43E2F430061919F02221A56C /* Foundation.framework */; };
-		1780A8AE837C173427DD91BB /* WalletTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE4D4959107185C6BE279574 /* WalletTrackApp.swift */; };
-		28D4ECFD9F06E01F7CCAF3BA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9F131ABBF39E03047529F7EE /* Assets.xcassets */; };
-		3BFCFBE42E3E439FE45F48F6 /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = 57C1FE3CC5C313E17837C654 /* WalletCore */; };
-		43D8213F92607BDB43D5A8A3 /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = A94454D90D4D98A3991AC323 /* WalletCore */; };
-		632BC0CB5AE48F0356D964BD /* WalletTrackUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B94B4F162D6E77BCC7ECEAA3 /* WalletTrackUITests.swift */; };
-		84809066FD915B284AB14E36 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43E2F430061919F02221A56C /* Foundation.framework */; };
-		8AFED6C1D7410F4C1A3CEB4C /* WalletTrackLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D806C2FB4D9BE744E63C8605 /* WalletTrackLogger.swift */; };
-		97A3D4886BDBEFFF3EE1C4A3 /* WalletTrackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC78F4B7CA7F8024A113F806 /* WalletTrackTests.swift */; };
-		9D3E150AA4B320CCC8804200 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 94EF8943207D176914C2C89B /* Localizable.xcstrings */; };
-		BF39F54F04022BDADB54B138 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE40250325319EFCB4CB5518 /* RootTabView.swift */; };
-		F777A85A7029A87EC054AE6C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43E2F430061919F02221A56C /* Foundation.framework */; };
+		0ADBC9293627E3E3F60D153F /* WalletTrackLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44D8541927A1FC2422B0C655 /* WalletTrackLogger.swift */; };
+		25DD1DCD073C30F73DD16413 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E742A64FD8505B1BAC01FDCA /* Localizable.xcstrings */; };
+		28961D6E21162D75AD538588 /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = D60BA0817D7CC06FA75F65D6 /* WalletCore */; };
+		3855E0C5042DAC8395F4320C /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5AA827CDB2EAC1BC425D5621 /* WalletCore */; };
+		4FD12E3290F1CE605F4EF40F /* WalletTrackUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F80EC1044D5CAA294D59E13 /* WalletTrackUITests.swift */; };
+		6B5A7EB8294A682C96D532DD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0D06DDD90BA344B155A9EB30 /* Assets.xcassets */; };
+		6CD0A2FC9A8F2222D685D073 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 580D8495AC198B137DAB81FB /* RootTabView.swift */; };
+		7F46FC334D733E417E0B03A0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 89DCBA139A5433B679279A14 /* Foundation.framework */; };
+		924F3DF59339B30EF5A632A2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 89DCBA139A5433B679279A14 /* Foundation.framework */; };
+		BC2DACCECCE0AB0016D99C27 /* WalletTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CABCD31FE6CCB6767B307710 /* WalletTrackApp.swift */; };
+		ED7A17B729845BF7C91E8C9C /* WalletTrackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60A921A6E0B2C46E01119531 /* WalletTrackTests.swift */; };
+		EEB8705F6DCE9B9A98EC7C4E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 89DCBA139A5433B679279A14 /* Foundation.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		00509B0C04785722A5D00480 /* PBXContainerItemProxy */ = {
+		3A7CE191121599C28D4473D9 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 1EDA616866A22F2F9CFA3967 /* Project object */;
+			containerPortal = BD42D64F7CCE14D6CF7694F8 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = A99885BF4D61B15D19BC2E3F;
+			remoteGlobalIDString = 8DA1CE9792413943F1780C91;
 			remoteInfo = WalletTrack;
 		};
-		DA135F85E63E1B0DE20F0286 /* PBXContainerItemProxy */ = {
+		D46A9088FC66F53874407630 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 1EDA616866A22F2F9CFA3967 /* Project object */;
+			containerPortal = BD42D64F7CCE14D6CF7694F8 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = A99885BF4D61B15D19BC2E3F;
+			remoteGlobalIDString = 8DA1CE9792413943F1780C91;
 			remoteInfo = WalletTrack;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0DF7BBB775F46A8B3F41918C /* WalletTrackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WalletTrackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		43E2F430061919F02221A56C /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		8753DB7D6C15DC45F4C42419 /* WalletTrackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WalletTrackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		94EF8943207D176914C2C89B /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
-		9F131ABBF39E03047529F7EE /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A135CCEE3BBAF305D0F616C1 /* WalletTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WalletTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		AE4D4959107185C6BE279574 /* WalletTrackApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackApp.swift; sourceTree = "<group>"; };
-		B94B4F162D6E77BCC7ECEAA3 /* WalletTrackUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackUITests.swift; sourceTree = "<group>"; };
-		BC78F4B7CA7F8024A113F806 /* WalletTrackTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackTests.swift; sourceTree = "<group>"; };
-		CE40250325319EFCB4CB5518 /* RootTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
-		D806C2FB4D9BE744E63C8605 /* WalletTrackLogger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackLogger.swift; sourceTree = "<group>"; };
+		0D06DDD90BA344B155A9EB30 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1F80EC1044D5CAA294D59E13 /* WalletTrackUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackUITests.swift; sourceTree = "<group>"; };
+		44D8541927A1FC2422B0C655 /* WalletTrackLogger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackLogger.swift; sourceTree = "<group>"; };
+		580D8495AC198B137DAB81FB /* RootTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		60A921A6E0B2C46E01119531 /* WalletTrackTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackTests.swift; sourceTree = "<group>"; };
+		640D9C61D26A36604C31099D /* WalletTrackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WalletTrackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		89DCBA139A5433B679279A14 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		B6652239BC139A1CC0CCDA6E /* WalletTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WalletTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CABCD31FE6CCB6767B307710 /* WalletTrackApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackApp.swift; sourceTree = "<group>"; };
+		D3FE7771CD4A1D25814FE697 /* WalletTrackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WalletTrackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E742A64FD8505B1BAC01FDCA /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		65938192857E608C6A789F9C /* Frameworks */ = {
+		2ADCB01BC8112E1318EABA7E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				84809066FD915B284AB14E36 /* Foundation.framework in Frameworks */,
-				43D8213F92607BDB43D5A8A3 /* WalletCore in Frameworks */,
+				924F3DF59339B30EF5A632A2 /* Foundation.framework in Frameworks */,
+				3855E0C5042DAC8395F4320C /* WalletCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		BE8F73CCEB2773004100A284 /* Frameworks */ = {
+		716FB3F26577ABFE0B9227CC /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F777A85A7029A87EC054AE6C /* Foundation.framework in Frameworks */,
+				EEB8705F6DCE9B9A98EC7C4E /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		DD1D49073FA4108BFC84EBC9 /* Frameworks */ = {
+		CFAF01160F2EF89FE7F806C0 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0283F34F7A2C7A83B5DE5F2A /* Foundation.framework in Frameworks */,
-				3BFCFBE42E3E439FE45F48F6 /* WalletCore in Frameworks */,
+				7F46FC334D733E417E0B03A0 /* Foundation.framework in Frameworks */,
+				28961D6E21162D75AD538588 /* WalletCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		23EAAA7AC1B236D61BBB5CBD /* Features */ = {
+		1598795D951F954BD185995D /* iOS */ = {
 			isa = PBXGroup;
 			children = (
-				DC09D7F5A2395C69EE8EECBE /* Analytics */,
-				348D6EBD53325009BAB03F38 /* Budgets */,
-				794435131478366C2B0A7030 /* Settings */,
-				9AD95EAF73C1B928DBBBC6CE /* Transactions */,
-				9684A24B315EF6BCBA5F8B5B /* Wallets */,
+				89DCBA139A5433B679279A14 /* Foundation.framework */,
 			);
-			name = Features;
-			path = Features;
+			name = iOS;
 			sourceTree = "<group>";
 		};
-		2A86BE06213289CFA75F11A4 /* WalletTrack */ = {
+		3AE40A177EE97342E4851F83 /* Core */ = {
 			isa = PBXGroup;
 			children = (
-				F516F1F88B1B8877D06B0707 /* App */,
-				38E57E3DB67D1F41E32CA11E /* Core */,
-				23EAAA7AC1B236D61BBB5CBD /* Features */,
-				7ED3DA4B7060E28510DE7A2A /* Resources */,
-			);
-			name = WalletTrack;
-			path = WalletTrack;
-			sourceTree = "<group>";
-		};
-		2C8B84C76694AED13FFCB749 /* WalletTrackTests */ = {
-			isa = PBXGroup;
-			children = (
-				BC78F4B7CA7F8024A113F806 /* WalletTrackTests.swift */,
-			);
-			name = WalletTrackTests;
-			path = WalletTrackTests;
-			sourceTree = "<group>";
-		};
-		33A7AE983D4187A77F42965A /* Logging */ = {
-			isa = PBXGroup;
-			children = (
-				D806C2FB4D9BE744E63C8605 /* WalletTrackLogger.swift */,
-			);
-			name = Logging;
-			path = Logging;
-			sourceTree = "<group>";
-		};
-		348D6EBD53325009BAB03F38 /* Budgets */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			name = Budgets;
-			path = Budgets;
-			sourceTree = "<group>";
-		};
-		38E57E3DB67D1F41E32CA11E /* Core */ = {
-			isa = PBXGroup;
-			children = (
-				33A7AE983D4187A77F42965A /* Logging */,
+				5536F6169026C827D0385804 /* Logging */,
 			);
 			name = Core;
 			path = Core;
 			sourceTree = "<group>";
 		};
-		4E139A8F19960BC1E10825C1 /* WalletTrackUITests */ = {
-			isa = PBXGroup;
-			children = (
-				B94B4F162D6E77BCC7ECEAA3 /* WalletTrackUITests.swift */,
-			);
-			name = WalletTrackUITests;
-			path = WalletTrackUITests;
-			sourceTree = "<group>";
-		};
-		794435131478366C2B0A7030 /* Settings */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			name = Settings;
-			path = Settings;
-			sourceTree = "<group>";
-		};
-		7ED3DA4B7060E28510DE7A2A /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				9F131ABBF39E03047529F7EE /* Assets.xcassets */,
-				94EF8943207D176914C2C89B /* Localizable.xcstrings */,
-			);
-			name = Resources;
-			path = Resources;
-			sourceTree = "<group>";
-		};
-		9684A24B315EF6BCBA5F8B5B /* Wallets */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			name = Wallets;
-			path = Wallets;
-			sourceTree = "<group>";
-		};
-		9AD95EAF73C1B928DBBBC6CE /* Transactions */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			name = Transactions;
-			path = Transactions;
-			sourceTree = "<group>";
-		};
-		A2FBF4CA9EBF5AA06790C9F1 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				A135CCEE3BBAF305D0F616C1 /* WalletTrack.app */,
-				0DF7BBB775F46A8B3F41918C /* WalletTrackTests.xctest */,
-				8753DB7D6C15DC45F4C42419 /* WalletTrackUITests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		B6921AA1FA7C51CED8F88AD8 = {
-			isa = PBXGroup;
-			children = (
-				A2FBF4CA9EBF5AA06790C9F1 /* Products */,
-				C20464BD9B82D790F018DF34 /* Frameworks */,
-				2A86BE06213289CFA75F11A4 /* WalletTrack */,
-				2C8B84C76694AED13FFCB749 /* WalletTrackTests */,
-				4E139A8F19960BC1E10825C1 /* WalletTrackUITests */,
-			);
-			sourceTree = "<group>";
-		};
-		B8E26C371836FE78BD9F0FFD /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				43E2F430061919F02221A56C /* Foundation.framework */,
-			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
-		C20464BD9B82D790F018DF34 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				B8E26C371836FE78BD9F0FFD /* iOS */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		DC09D7F5A2395C69EE8EECBE /* Analytics */ = {
+		4454684CEAE7FB3A8ADB94D5 /* Analytics */ = {
 			isa = PBXGroup;
 			children = (
 			);
@@ -230,26 +107,167 @@
 			path = Analytics;
 			sourceTree = "<group>";
 		};
-		F516F1F88B1B8877D06B0707 /* App */ = {
+		4E7CFDDD91C69E67D926236F /* Settings */ = {
 			isa = PBXGroup;
 			children = (
-				CE40250325319EFCB4CB5518 /* RootTabView.swift */,
-				AE4D4959107185C6BE279574 /* WalletTrackApp.swift */,
+			);
+			name = Settings;
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		4F4AD0EA72E1C39348A294A4 /* Wallets */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Wallets;
+			path = Wallets;
+			sourceTree = "<group>";
+		};
+		5536F6169026C827D0385804 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				44D8541927A1FC2422B0C655 /* WalletTrackLogger.swift */,
+			);
+			name = Logging;
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		A9D0698A5B4E0323136D3A68 = {
+			isa = PBXGroup;
+			children = (
+				B7E3328DB86E7D0E525F7140 /* Products */,
+				CBF1410E80DA11593DD3A232 /* Frameworks */,
+				DDB4AAC3DB67F9D2E100EB0C /* WalletTrack */,
+				B67A94B766305A78E582BC3C /* WalletTrackTests */,
+				D249F7B455E57FE3FCE1ACFB /* WalletTrackUITests */,
+			);
+			sourceTree = "<group>";
+		};
+		AA85B964547C6B1C9A8CF5A9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				580D8495AC198B137DAB81FB /* RootTabView.swift */,
+				CABCD31FE6CCB6767B307710 /* WalletTrackApp.swift */,
 			);
 			name = App;
 			path = App;
 			sourceTree = "<group>";
 		};
+		B57E0E3A14F67C95E7F975F1 /* Budgets */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Budgets;
+			path = Budgets;
+			sourceTree = "<group>";
+		};
+		B67A94B766305A78E582BC3C /* WalletTrackTests */ = {
+			isa = PBXGroup;
+			children = (
+				60A921A6E0B2C46E01119531 /* WalletTrackTests.swift */,
+			);
+			name = WalletTrackTests;
+			path = WalletTrackTests;
+			sourceTree = "<group>";
+		};
+		B7E3328DB86E7D0E525F7140 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B6652239BC139A1CC0CCDA6E /* WalletTrack.app */,
+				640D9C61D26A36604C31099D /* WalletTrackTests.xctest */,
+				D3FE7771CD4A1D25814FE697 /* WalletTrackUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CB315CB6E803EDBFB0D3562D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0D06DDD90BA344B155A9EB30 /* Assets.xcassets */,
+				E742A64FD8505B1BAC01FDCA /* Localizable.xcstrings */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CBF1410E80DA11593DD3A232 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1598795D951F954BD185995D /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CDB5C3E903E7CCB3C97E1FC8 /* Transactions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Transactions;
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		D249F7B455E57FE3FCE1ACFB /* WalletTrackUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1F80EC1044D5CAA294D59E13 /* WalletTrackUITests.swift */,
+			);
+			name = WalletTrackUITests;
+			path = WalletTrackUITests;
+			sourceTree = "<group>";
+		};
+		DDB4AAC3DB67F9D2E100EB0C /* WalletTrack */ = {
+			isa = PBXGroup;
+			children = (
+				AA85B964547C6B1C9A8CF5A9 /* App */,
+				3AE40A177EE97342E4851F83 /* Core */,
+				E511652857F871AEF9121568 /* Features */,
+				CB315CB6E803EDBFB0D3562D /* Resources */,
+			);
+			name = WalletTrack;
+			path = WalletTrack;
+			sourceTree = "<group>";
+		};
+		E511652857F871AEF9121568 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				4454684CEAE7FB3A8ADB94D5 /* Analytics */,
+				B57E0E3A14F67C95E7F975F1 /* Budgets */,
+				4E7CFDDD91C69E67D926236F /* Settings */,
+				CDB5C3E903E7CCB3C97E1FC8 /* Transactions */,
+				4F4AD0EA72E1C39348A294A4 /* Wallets */,
+			);
+			name = Features;
+			path = Features;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A99885BF4D61B15D19BC2E3F /* WalletTrack */ = {
+		08B424937411263192C652AE /* WalletTrackUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 01AD7489C19ADD2C18212749 /* Build configuration list for PBXNativeTarget "WalletTrack" */;
+			buildConfigurationList = 8070BDC481F9E8B70BDE195D /* Build configuration list for PBXNativeTarget "WalletTrackUITests" */;
 			buildPhases = (
-				985165085F843B3368308B49 /* Sources */,
-				65938192857E608C6A789F9C /* Frameworks */,
-				2DB54E99F0BD159F4F03E37E /* Resources */,
+				F409F214DA29FE66397698A6 /* Sources */,
+				716FB3F26577ABFE0B9227CC /* Frameworks */,
+				6949364AC6BBC88CCF264704 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5505F8EBA94DF6CC9411A7C1 /* PBXTargetDependency */,
+			);
+			name = WalletTrackUITests;
+			productName = WalletTrackUITests;
+			productReference = D3FE7771CD4A1D25814FE697 /* WalletTrackUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		8DA1CE9792413943F1780C91 /* WalletTrack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5057FFB2CA1536CFFD756BC3 /* Build configuration list for PBXNativeTarget "WalletTrack" */;
+			buildPhases = (
+				C41991E8500EEE0D3D2927BD /* Sources */,
+				2ADCB01BC8112E1318EABA7E /* Frameworks */,
+				70468C173686632EFEB2BEB6 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -257,61 +275,43 @@
 			);
 			name = WalletTrack;
 			packageProductDependencies = (
-				A94454D90D4D98A3991AC323 /* WalletCore */,
+				5AA827CDB2EAC1BC425D5621 /* WalletCore */,
 			);
 			productName = WalletTrack;
-			productReference = A135CCEE3BBAF305D0F616C1 /* WalletTrack.app */;
+			productReference = B6652239BC139A1CC0CCDA6E /* WalletTrack.app */;
 			productType = "com.apple.product-type.application";
 		};
-		C49EE90FD4290655CCBEF02B /* WalletTrackUITests */ = {
+		F8CB9266692204819D053000 /* WalletTrackTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E3B1FFE922151BF8D66FDB90 /* Build configuration list for PBXNativeTarget "WalletTrackUITests" */;
+			buildConfigurationList = B41E7FA4802C72D858500550 /* Build configuration list for PBXNativeTarget "WalletTrackTests" */;
 			buildPhases = (
-				C0B4F47D8963A5621864076B /* Sources */,
-				BE8F73CCEB2773004100A284 /* Frameworks */,
-				1343B6C40DC4FC87D04FBD74 /* Resources */,
+				ECE2323FD3570677EA449189 /* Sources */,
+				CFAF01160F2EF89FE7F806C0 /* Frameworks */,
+				343C3AC6F0BAF9B7DAFBBB3F /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				AFBDC0A97F91FDE4A376CBCC /* PBXTargetDependency */,
-			);
-			name = WalletTrackUITests;
-			productName = WalletTrackUITests;
-			productReference = 8753DB7D6C15DC45F4C42419 /* WalletTrackUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
-		E3BBF8F4DD7545CFB05AF568 /* WalletTrackTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = FFA971D0606F0771BDC08795 /* Build configuration list for PBXNativeTarget "WalletTrackTests" */;
-			buildPhases = (
-				F0A8A9EB2FDD6F584E10B2FD /* Sources */,
-				DD1D49073FA4108BFC84EBC9 /* Frameworks */,
-				46628013A38BA0B660C1489B /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				AA4ED659FD8918197018D0B3 /* PBXTargetDependency */,
+				C32CB41880020D447EB4E1AC /* PBXTargetDependency */,
 			);
 			name = WalletTrackTests;
 			packageProductDependencies = (
-				57C1FE3CC5C313E17837C654 /* WalletCore */,
+				D60BA0817D7CC06FA75F65D6 /* WalletCore */,
 			);
 			productName = WalletTrackTests;
-			productReference = 0DF7BBB775F46A8B3F41918C /* WalletTrackTests.xctest */;
+			productReference = 640D9C61D26A36604C31099D /* WalletTrackTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		1EDA616866A22F2F9CFA3967 /* Project object */ = {
+		BD42D64F7CCE14D6CF7694F8 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 			};
-			buildConfigurationList = C6645934A08AAC3ACFDFEF4A /* Build configuration list for PBXProject "WalletTrack" */;
+			buildConfigurationList = 9B8114140DEA7B2468B5F34A /* Build configuration list for PBXProject "WalletTrack" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -319,95 +319,170 @@
 				en,
 				Base,
 			);
-			mainGroup = B6921AA1FA7C51CED8F88AD8;
+			mainGroup = A9D0698A5B4E0323136D3A68;
 			minimizedProjectReferenceProxies = 0;
 			packageReferences = (
-				04F882C80285C4621F715790 /* XCLocalSwiftPackageReference "WalletCore" */,
+				4A64BB7A1B05F2652104EB53 /* XCLocalSwiftPackageReference "WalletCore" */,
 			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = A2FBF4CA9EBF5AA06790C9F1 /* Products */;
+			productRefGroup = B7E3328DB86E7D0E525F7140 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A99885BF4D61B15D19BC2E3F /* WalletTrack */,
-				E3BBF8F4DD7545CFB05AF568 /* WalletTrackTests */,
-				C49EE90FD4290655CCBEF02B /* WalletTrackUITests */,
+				8DA1CE9792413943F1780C91 /* WalletTrack */,
+				F8CB9266692204819D053000 /* WalletTrackTests */,
+				08B424937411263192C652AE /* WalletTrackUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		1343B6C40DC4FC87D04FBD74 /* Resources */ = {
+		343C3AC6F0BAF9B7DAFBBB3F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2DB54E99F0BD159F4F03E37E /* Resources */ = {
+		6949364AC6BBC88CCF264704 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				28D4ECFD9F06E01F7CCAF3BA /* Assets.xcassets in Resources */,
-				9D3E150AA4B320CCC8804200 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		46628013A38BA0B660C1489B /* Resources */ = {
+		70468C173686632EFEB2BEB6 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6B5A7EB8294A682C96D532DD /* Assets.xcassets in Resources */,
+				25DD1DCD073C30F73DD16413 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		985165085F843B3368308B49 /* Sources */ = {
+		C41991E8500EEE0D3D2927BD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BF39F54F04022BDADB54B138 /* RootTabView.swift in Sources */,
-				1780A8AE837C173427DD91BB /* WalletTrackApp.swift in Sources */,
-				8AFED6C1D7410F4C1A3CEB4C /* WalletTrackLogger.swift in Sources */,
+				6CD0A2FC9A8F2222D685D073 /* RootTabView.swift in Sources */,
+				BC2DACCECCE0AB0016D99C27 /* WalletTrackApp.swift in Sources */,
+				0ADBC9293627E3E3F60D153F /* WalletTrackLogger.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C0B4F47D8963A5621864076B /* Sources */ = {
+		ECE2323FD3570677EA449189 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				632BC0CB5AE48F0356D964BD /* WalletTrackUITests.swift in Sources */,
+				ED7A17B729845BF7C91E8C9C /* WalletTrackTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F0A8A9EB2FDD6F584E10B2FD /* Sources */ = {
+		F409F214DA29FE66397698A6 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				97A3D4886BDBEFFF3EE1C4A3 /* WalletTrackTests.swift in Sources */,
+				4FD12E3290F1CE605F4EF40F /* WalletTrackUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		AA4ED659FD8918197018D0B3 /* PBXTargetDependency */ = {
+		5505F8EBA94DF6CC9411A7C1 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WalletTrack;
-			target = A99885BF4D61B15D19BC2E3F /* WalletTrack */;
-			targetProxy = 00509B0C04785722A5D00480 /* PBXContainerItemProxy */;
+			target = 8DA1CE9792413943F1780C91 /* WalletTrack */;
+			targetProxy = 3A7CE191121599C28D4473D9 /* PBXContainerItemProxy */;
 		};
-		AFBDC0A97F91FDE4A376CBCC /* PBXTargetDependency */ = {
+		C32CB41880020D447EB4E1AC /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WalletTrack;
-			target = A99885BF4D61B15D19BC2E3F /* WalletTrack */;
-			targetProxy = DA135F85E63E1B0DE20F0286 /* PBXContainerItemProxy */;
+			target = 8DA1CE9792413943F1780C91 /* WalletTrack */;
+			targetProxy = D46A9088FC66F53874407630 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		0FCE8D20367F08CC231D9A07 /* Debug */ = {
+		4DB4F11C0C36EE73FB5094C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.uitests;
+				SDKROOT = iphoneos;
+				TEST_TARGET_NAME = WalletTrack;
+			};
+			name = Debug;
+		};
+		6FEF55E0F755D13536D22D64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.tests;
+				SDKROOT = iphoneos;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WalletTrack.app/$(BUNDLE_EXECUTABLE_NAME)";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7A4712E462959324F87F6CC0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WalletTrack;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		89D34E70E5D33DAA672D13AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WalletTrack;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		91BF18E096C1952F2C82BFE8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -469,73 +544,13 @@
 			};
 			name = Debug;
 		};
-		1292BF909D3F60653BA56229 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = WalletTrack;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack;
-				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		41516E871370127974CDE5A3 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = WalletTrack;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack;
-				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		789A65A0533122297730D74C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.tests;
-				SDKROOT = iphoneos;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WalletTrack.app/$(BUNDLE_EXECUTABLE_NAME)";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		7DFAB03E6549B1FA76F30BA8 /* Release */ = {
+		93918B69EB96CF1D9273587F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.uitests;
 				SDKROOT = iphoneos;
 				TEST_TARGET_NAME = WalletTrack;
@@ -543,32 +558,21 @@
 			};
 			name = Release;
 		};
-		B8A3F140C56295E5A6234723 /* Debug */ = {
+		E7E33BDAC976B1681728D1F6 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.tests;
 				SDKROOT = iphoneos;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WalletTrack.app/$(BUNDLE_EXECUTABLE_NAME)";
 			};
 			name = Debug;
 		};
-		C765D1F587D4AE580848A328 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.uitests;
-				SDKROOT = iphoneos;
-				TEST_TARGET_NAME = WalletTrack;
-			};
-			name = Debug;
-		};
-		F34AE5D830915C96B47D02BB /* Release */ = {
+		F2C9A27540E6CBB13FF8CF04 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -626,38 +630,38 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		01AD7489C19ADD2C18212749 /* Build configuration list for PBXNativeTarget "WalletTrack" */ = {
+		5057FFB2CA1536CFFD756BC3 /* Build configuration list for PBXNativeTarget "WalletTrack" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1292BF909D3F60653BA56229 /* Release */,
-				41516E871370127974CDE5A3 /* Debug */,
+				89D34E70E5D33DAA672D13AD /* Release */,
+				7A4712E462959324F87F6CC0 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C6645934A08AAC3ACFDFEF4A /* Build configuration list for PBXProject "WalletTrack" */ = {
+		8070BDC481F9E8B70BDE195D /* Build configuration list for PBXNativeTarget "WalletTrackUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				0FCE8D20367F08CC231D9A07 /* Debug */,
-				F34AE5D830915C96B47D02BB /* Release */,
+				93918B69EB96CF1D9273587F /* Release */,
+				4DB4F11C0C36EE73FB5094C0 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E3B1FFE922151BF8D66FDB90 /* Build configuration list for PBXNativeTarget "WalletTrackUITests" */ = {
+		9B8114140DEA7B2468B5F34A /* Build configuration list for PBXProject "WalletTrack" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7DFAB03E6549B1FA76F30BA8 /* Release */,
-				C765D1F587D4AE580848A328 /* Debug */,
+				91BF18E096C1952F2C82BFE8 /* Debug */,
+				F2C9A27540E6CBB13FF8CF04 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FFA971D0606F0771BDC08795 /* Build configuration list for PBXNativeTarget "WalletTrackTests" */ = {
+		B41E7FA4802C72D858500550 /* Build configuration list for PBXNativeTarget "WalletTrackTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				789A65A0533122297730D74C /* Release */,
-				B8A3F140C56295E5A6234723 /* Debug */,
+				6FEF55E0F755D13536D22D64 /* Release */,
+				E7E33BDAC976B1681728D1F6 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -665,24 +669,24 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		04F882C80285C4621F715790 /* XCLocalSwiftPackageReference "WalletCore" */ = {
+		4A64BB7A1B05F2652104EB53 /* XCLocalSwiftPackageReference "WalletCore" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Packages/WalletCore;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		57C1FE3CC5C313E17837C654 /* WalletCore */ = {
+		5AA827CDB2EAC1BC425D5621 /* WalletCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 04F882C80285C4621F715790 /* XCLocalSwiftPackageReference "WalletCore" */;
+			package = 4A64BB7A1B05F2652104EB53 /* XCLocalSwiftPackageReference "WalletCore" */;
 			productName = WalletCore;
 		};
-		A94454D90D4D98A3991AC323 /* WalletCore */ = {
+		D60BA0817D7CC06FA75F65D6 /* WalletCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 04F882C80285C4621F715790 /* XCLocalSwiftPackageReference "WalletCore" */;
+			package = 4A64BB7A1B05F2652104EB53 /* XCLocalSwiftPackageReference "WalletCore" */;
 			productName = WalletCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 1EDA616866A22F2F9CFA3967 /* Project object */;
+	rootObject = BD42D64F7CCE14D6CF7694F8 /* Project object */;
 }
