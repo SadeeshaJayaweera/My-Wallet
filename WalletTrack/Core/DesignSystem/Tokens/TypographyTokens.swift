@@ -40,6 +40,9 @@ public enum TypographyTokens {
 
     /// Compact currency display using monospaced digits.
     public static let amountCaption = Font.caption.weight(.medium).monospacedDigit()
+
+    /// Minimum scale factor applied to long currency amounts under tight widths.
+    public static let amountMinimumScaleFactor: CGFloat = 0.75
 }
 
 private struct TypographyTokensPreview: View {
