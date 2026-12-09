@@ -4,17 +4,24 @@ import SwiftUI
 public struct ProgressRing: View {
     private let progress: Double
     private let tint: Color
-    private let diameter: CGFloat
+    private let showsPercentage: Bool
+    private let accessibilityTitle: String
 
-    /// Creates a progress ring with Reduce Motion-aware stroke animation.
+    @ScaledMetric(relativeTo: .body) private var diameter: CGFloat
+
+    /// Creates a progress ring with clamping, percentage display, and VoiceOver label.
     public init(
         progress: Double,
         tint: Color = ColorTokens.accent,
-        diameter: CGFloat = SpacingTokens.xxl + SpacingTokens.md
+        baseDiameter: CGFloat = SpacingTokens.xxl + SpacingTokens.md,
+        showsPercentage: Bool = true,
+        accessibilityTitle: String = "Progress"
     ) {
         self.progress = progress
         self.tint = tint
-        self.diameter = diameter
+        self.showsPercentage = showsPercentage
+        self.accessibilityTitle = accessibilityTitle
+        _diameter = ScaledMetric(wrappedValue: baseDiameter, relativeTo: .body)
     }
 
     public var body: some View {
@@ -36,27 +43,59 @@ public struct ProgressRing: View {
                 )
                 .rotationEffect(.degrees(Self.startAngleDegrees))
                 .wtAnimation(AnimationTokens.slow, value: clamped)
+
+            if showsPercentage {
+                Text(Self.percentageText(for: clamped))
+                    .font(TypographyTokens.amountCaption)
+                    .foregroundStyle(ColorTokens.textPrimary)
+            }
         }
         .frame(width: diameter, height: diameter)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(accessibilityTitle)
+        .accessibilityValue(Self.percentageText(for: clamped))
     }
 
     static let startAngleDegrees: Double = -90
+    private static let percentMultiplier: Double = 100
 
     static func clamp(_ value: Double) -> Double {
         min(max(value, .zero), 1)
     }
+
+    static func percentageText(for progress: Double) -> String {
+        let clamped = clamp(progress)
+        let percent = Int((clamped * percentMultiplier).rounded())
+        return "\(percent)%"
+    }
+}
+
+private struct ProgressRingPreview: View {
+    var body: some View {
+        HStack(spacing: SpacingTokens.lg) {
+            ProgressRing(progress: 0.35, tint: ColorTokens.income, accessibilityTitle: "Savings")
+            ProgressRing(
+                progress: 0.82,
+                tint: ColorTokens.warning,
+                accessibilityTitle: "Food Budget"
+            )
+            ProgressRing(
+                progress: 1.15,
+                tint: ColorTokens.expense,
+                accessibilityTitle: "Over Budget"
+            )
+        }
+        .padding(SpacingTokens.md)
+        .background(ColorTokens.surface)
+    }
 }
 
 #Preview("Light") {
-    ProgressRing(progress: 0.68, tint: ColorTokens.accent)
-        .padding(SpacingTokens.md)
-        .background(ColorTokens.surface)
+    ProgressRingPreview()
         .preferredColorScheme(.light)
 }
 
 #Preview("Dark") {
-    ProgressRing(progress: 0.68, tint: ColorTokens.accent)
-        .padding(SpacingTokens.md)
-        .background(ColorTokens.surface)
+    ProgressRingPreview()
         .preferredColorScheme(.dark)
 }
