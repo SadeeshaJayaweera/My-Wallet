@@ -14,6 +14,9 @@ public enum AnimationTokens {
     /// Shimmer cycle duration for loading skeletons in seconds (1.20s).
     public static let shimmerDuration: Double = 1.20
 
+    /// Default auto-dismiss duration for toast banners (3 seconds).
+    public static let toastDisplaySeconds: Int = 3
+
     /// Standard ease-out animation for interactive state changes.
     public static var standard: Animation {
         .easeOut(duration: standardDuration)

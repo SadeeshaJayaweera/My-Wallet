@@ -106,6 +106,61 @@ public struct ToastBanner: View {
     }
 }
 
+private struct ToastPresenterModifier: ViewModifier {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Binding var isPresented: Bool
+    let message: String
+    let style: ToastBanner.Style
+    let duration: Duration
+
+    func body(content: Content) -> some View {
+        content
+            .overlay(alignment: .top) {
+                if isPresented {
+                    ToastBanner(message: message, style: style) {
+                        withAnimation(AnimationTokens.resolved(
+                            AnimationTokens.quick,
+                            reduceMotion: reduceMotion
+                        )) {
+                            isPresented = false
+                        }
+                    }
+                    .padding(SpacingTokens.md)
+                    .transition(
+                        reduceMotion ? .opacity : .move(edge: .top)
+                            .combined(with: .opacity)
+                    )
+                    .task(id: isPresented) {
+                        try? await Task.sleep(for: duration)
+                        if !Task.isCancelled {
+                            isPresented = false
+                        }
+                    }
+                }
+            }
+            .wtAnimation(AnimationTokens.standard, value: isPresented)
+    }
+}
+
+public extension View {
+    /// Presents a self-dismissing `ToastBanner` overlay respecting Reduce Motion.
+    func wtToast(
+        isPresented: Binding<Bool>,
+        message: String,
+        style: ToastBanner.Style = .info,
+        duration: Duration = .seconds(AnimationTokens.toastDisplaySeconds)
+    ) -> some View {
+        modifier(
+            ToastPresenterModifier(
+                isPresented: isPresented,
+                message: message,
+                style: style,
+                duration: duration
+            )
+        )
+    }
+}
+
 private struct ToastBannerPreview: View {
     var body: some View {
         VStack(spacing: SpacingTokens.sm) {
