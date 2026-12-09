@@ -1,0 +1,22 @@
+# Normalize line endings across contributors and CI
+* text=auto eol=lf
+
+# Swift source diffs and Xcode project files
+*.swift text diff=swift
+*.pbxproj text -diff
+*.xcworkspacedata text
+*.xcscheme text
+*.plist text
+*.strings text
+*.xcstrings text
+*.yml text
+*.yaml text
+*.md text
+*.sh text eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.icns binary

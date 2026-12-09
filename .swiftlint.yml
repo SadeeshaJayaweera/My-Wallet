@@ -1,0 +1,39 @@
+included:
+  - WalletTrack
+  - WalletTrackTests
+  - WalletTrackUITests
+  - Packages
+
+excluded:
+  - .build
+  - "**/.build"
+  - DerivedData
+  - build
+
+opt_in_rules:
+  - force_unwrapping
+  - implicitly_unwrapped_optional
+  - empty_count
+  - explicit_init
+  - fatal_error_message
+  - first_where
+  - sorted_imports
+
+line_length:
+  warning: 100
+  error: 120
+
+identifier_name:
+  min_length:
+    warning: 2
+  excluded:
+    - id
+    - x
+    - y
+
+custom_rules:
+  no_print:
+    name: "No print()"
+    regex: '\bprint\s*\('
+    message: "Use os.Logger via AppLogger instead of print()."
+    severity: error
