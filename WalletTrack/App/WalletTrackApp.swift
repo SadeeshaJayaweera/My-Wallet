@@ -40,9 +40,7 @@ struct WalletTrackApp: App {
 
     var body: some Scene {
         WindowGroup {
-            Text(String(localized: "app.title"))
-                .font(.title2)
-                .padding()
+            RootTabView()
         }
         .modelContainer(modelContainer)
     }
