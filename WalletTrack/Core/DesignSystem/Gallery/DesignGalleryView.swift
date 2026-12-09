@@ -8,6 +8,7 @@
         @State private var searchQuery = ""
         @State private var selectedCategory = "Groceries"
         @State private var showToast = false
+        @State private var isLoadingButton = false
 
         private let haptics: HapticsServicing = UIKitHapticsService()
 
@@ -47,14 +48,22 @@
 
         private var actionsSection: some View {
             VStack(alignment: .leading, spacing: SpacingTokens.sm) {
-                SectionHeader("Buttons & Search")
+                SectionHeader("Buttons & Search", actionTitle: "Toggle Load") {
+                    isLoadingButton.toggle()
+                }
                 SearchField(text: $searchQuery)
-                PrimaryButton("Trigger Toast", systemImage: "bell.fill", haptics: haptics) {
+                PrimaryButton(
+                    "Trigger Toast",
+                    systemImage: "bell.fill",
+                    isLoading: isLoadingButton,
+                    haptics: haptics
+                ) {
                     showToast = true
                 }
                 SecondaryButton(
                     "Secondary Action",
                     systemImage: "doc.on.clipboard",
+                    isDisabled: isLoadingButton,
                     haptics: haptics
                 ) {}
             }
@@ -144,5 +153,12 @@
             DesignGalleryView()
         }
         .preferredColorScheme(.dark)
+    }
+
+    #Preview("Accessibility XXXL") {
+        NavigationStack {
+            DesignGalleryView()
+        }
+        .environment(\.dynamicTypeSize, .accessibility3)
     }
 #endif
