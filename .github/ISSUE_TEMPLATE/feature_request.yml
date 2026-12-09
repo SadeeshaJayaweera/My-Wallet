@@ -1,0 +1,30 @@
+name: Feature Request
+description: Propose a new WalletTrack feature or bank parser template
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: Describe what you want to achieve with WalletTrack.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Outline the behavior or masked sample format if applicable.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Transactions
+        - SMS Parser & Templates
+        - Budgets & Goals
+        - Analytics
+        - Security & Privacy
+        - Other
