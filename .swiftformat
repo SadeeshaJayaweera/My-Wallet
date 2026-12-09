@@ -10,3 +10,4 @@
 --stripunusedargs closure-only
 --trimwhitespace always
 --exclude **/.build,DerivedData,build,.git
+--commas inline
