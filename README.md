@@ -27,3 +27,24 @@ App Intents, with Share Sheet, clipboard, and fast manual entry fallbacks.
 | Home | Transactions | Analytics |
 | --- | --- | --- |
 | _Coming in Phase 3_ | _Coming in Phase 3_ | _Coming in Phase 10_ |
+
+## Architecture Overview
+
+- **Pattern**: MVVM + Repository pattern with protocol-driven dependencies.
+- **Persistence**: SwiftData on-device (`Decimal` / integer minor units only).
+- **Modules**: `WalletTrack` iOS 17+ app target + pure-Swift `WalletCore` (and
+  future `WalletParser`) Swift Packages for fast unit testing.
+
+## Getting Started
+
+1. Run `./scripts/bootstrap.sh` to configure git hooks and commit template.
+2. Run `./scripts/lint.sh` to verify SwiftFormat and SwiftLint.
+3. Run `./scripts/test.sh` to build and test `WalletCore` via SwiftPM (and
+   `WalletTrack.xcodeproj` when Xcode 15+ is installed).
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Decisions (ADRs)](docs/DECISIONS.md)
+- [Privacy](docs/PRIVACY.md)
+- [Commit Log](COMMIT_LOG.md)
