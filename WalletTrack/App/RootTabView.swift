@@ -34,14 +34,41 @@ struct RootTabView: View {
             }
             .accessibilityIdentifier("tab.wallets")
 
-            PlaceholderTabView(
-                titleKey: "tab.settings",
-                systemImage: "gearshape.fill"
-            )
-            .tabItem {
-                Label(String(localized: "tab.settings"), systemImage: "gearshape.fill")
+            SettingsRootView()
+                .tabItem {
+                    Label(String(localized: "tab.settings"), systemImage: "gearshape.fill")
+                }
+                .accessibilityIdentifier("tab.settings")
+        }
+    }
+}
+
+private struct SettingsRootView: View {
+    var body: some View {
+        NavigationStack {
+            List {
+                Section(String(localized: "tab.settings")) {
+                    Text(String(localized: "app.title"))
+                        .font(TypographyTokens.body)
+                        .foregroundStyle(ColorTokens.textSecondary)
+                }
+
+                #if DEBUG
+                    Section("Developer") {
+                        NavigationLink {
+                            DesignGalleryView()
+                        } label: {
+                            Label(
+                                String(localized: "ds.gallery.title"),
+                                systemImage: "paintpalette.fill"
+                            )
+                            .frame(minHeight: SpacingTokens.minTapTarget)
+                        }
+                        .accessibilityIdentifier("debug.designGalleryButton")
+                    }
+                #endif
             }
-            .accessibilityIdentifier("tab.settings")
+            .navigationTitle(String(localized: "tab.settings"))
         }
     }
 }
