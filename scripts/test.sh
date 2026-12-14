@@ -13,24 +13,26 @@ if [[ "$HAS_FULL_XCODE" == "false" ]] && [[ -d "/Library/Developer/CommandLineTo
   export DEVELOPER_DIR="/Library/Developer/CommandLineTools"
 fi
 
-if [[ -d "$ROOT_DIR/Packages/WalletCore" ]]; then
-  echo "Running WalletCore Swift package tests..."
-  if [[ "$HAS_FULL_XCODE" == "true" ]]; then
-    swift test --package-path "$ROOT_DIR/Packages/WalletCore"
-  else
-    CLT_FRAMEWORKS="/Library/Developer/CommandLineTools/Library/Developer/Frameworks"
-    TMPDIR="${TMPDIR:-/tmp}" \
-    CLANG_MODULE_CACHE_PATH="${CLANG_MODULE_CACHE_PATH:-/tmp/clang-module-cache}" \
-    swift test \
-      --package-path "$ROOT_DIR/Packages/WalletCore" \
-      --disable-sandbox \
-      --enable-swift-testing \
-      --disable-xctest \
-      -Xswiftc -F -Xswiftc "$CLT_FRAMEWORKS" \
-      -Xlinker -F -Xlinker "$CLT_FRAMEWORKS" \
-      -Xlinker -rpath -Xlinker "$CLT_FRAMEWORKS"
+for PACKAGE_NAME in WalletCore WalletParser; do
+  if [[ -d "$ROOT_DIR/Packages/$PACKAGE_NAME" ]]; then
+    echo "Running $PACKAGE_NAME Swift package tests..."
+    if [[ "$HAS_FULL_XCODE" == "true" ]]; then
+      swift test --package-path "$ROOT_DIR/Packages/$PACKAGE_NAME"
+    else
+      CLT_FRAMEWORKS="/Library/Developer/CommandLineTools/Library/Developer/Frameworks"
+      TMPDIR="${TMPDIR:-/tmp}" \
+      CLANG_MODULE_CACHE_PATH="${CLANG_MODULE_CACHE_PATH:-/tmp/clang-module-cache}" \
+      swift test \
+        --package-path "$ROOT_DIR/Packages/$PACKAGE_NAME" \
+        --disable-sandbox \
+        --enable-swift-testing \
+        --disable-xctest \
+        -Xswiftc -F -Xswiftc "$CLT_FRAMEWORKS" \
+        -Xlinker -F -Xlinker "$CLT_FRAMEWORKS" \
+        -Xlinker -rpath -Xlinker "$CLT_FRAMEWORKS"
+    fi
   fi
-fi
+done
 
 if [[ -d "$ROOT_DIR/WalletTrack.xcodeproj" ]] && [[ "$HAS_FULL_XCODE" == "true" ]]; then
   DESTINATION="${IOS_DESTINATION:-platform=iOS Simulator,name=iPhone 16}"
