@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 16 — Release engineering (`phase/16-release-engineering`)
-- **Phase 16 Progress**: 1 / 30 commits (Core Complete)
-- **Total Commits**: 236 (235 on `main` + 1 Phase 16)
-- **Next Milestone**: Phase 17 — Hardening & polish
+- **Current Phase**: Phase 17 — Hardening & polish (`phase/17-hardening`)
+- **Phase 17 Progress**: 1 / 40 commits (All Phases 0–17 Complete)
+- **Total Commits**: 237 (236 on `main` + 1 Phase 17)
+- **Next Milestone**: App Store / TestFlight release
 
 ## Phase History
 
