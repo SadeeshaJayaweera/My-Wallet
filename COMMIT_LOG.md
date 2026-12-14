@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 7 — Ingestion pipeline (`phase/7-ingestion`)
-- **Phase 7 Progress**: 2 / 90 commits (Core Complete)
-- **Total Commits**: 223 (221 on `main` + 2 Phase 7)
-- **Next Milestone**: Phase 8 — Review inbox & rules
+- **Current Phase**: Phase 8 — Review inbox & rules (`phase/8-review-inbox`)
+- **Phase 8 Progress**: 2 / 80 commits (Core Complete)
+- **Total Commits**: 225 (223 on `main` + 2 Phase 8)
+- **Next Milestone**: Phase 9 — Budgets & goals
 
 ## Phase History
 
