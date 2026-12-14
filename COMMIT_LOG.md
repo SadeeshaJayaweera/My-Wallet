@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 10 — Analytics (`phase/10-analytics`)
-- **Phase 10 Progress**: 2 / 80 commits (Core Complete)
-- **Total Commits**: 229 (227 on `main` + 2 Phase 10)
-- **Next Milestone**: Phase 11 — Recurring & subscriptions
+- **Current Phase**: Phase 11 — Recurring & subscriptions (`phase/11-recurring`)
+- **Phase 11 Progress**: 2 / 50 commits (Core Complete)
+- **Total Commits**: 231 (229 on `main` + 2 Phase 11)
+- **Next Milestone**: Phase 12 — Security & privacy
 
 ## Phase History
 
