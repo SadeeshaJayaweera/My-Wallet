@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 5 — Categories & tags (`phase/5-categories-tags`)
-- **Phase 5 Progress**: 6 / 70 commits (Core Complete)
-- **Total Commits**: 211 (205 on `main` + 6 Phase 5)
-- **Next Milestone**: Phase 6 — SMS parsing engine (`WalletParser`)
+- **Current Phase**: Phase 6 — SMS parsing engine (`phase/6-sms-parser`)
+- **Phase 6 Progress**: 10 / 160 commits (Core Complete)
+- **Total Commits**: 221 (211 on `main` + 10 Phase 6)
+- **Next Milestone**: Phase 7 — Ingestion pipeline (App Intents, Share Extension, Deduplication)
 
 ## Phase History
 
