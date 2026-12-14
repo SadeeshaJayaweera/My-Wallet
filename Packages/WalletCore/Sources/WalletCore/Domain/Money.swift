@@ -47,4 +47,44 @@ public struct Money: Hashable, Codable, Sendable {
     public var magnitude: Money {
         Money(amount: amount < .zero ? -amount : amount, currency: currency)
     }
+
+    /// Returns a new `Money` value with the opposite sign.
+    public func negated() -> Money {
+        Money(amount: -amount, currency: currency)
+    }
+
+    /// Adds another `Money` value after verifying matching currencies.
+    public func adding(_ other: Money) throws -> Money {
+        try assertSameCurrency(other)
+        return Money(amount: amount + other.amount, currency: currency)
+    }
+
+    /// Subtracts another `Money` value after verifying matching currencies.
+    public func subtracting(_ other: Money) throws -> Money {
+        try assertSameCurrency(other)
+        return Money(amount: amount - other.amount, currency: currency)
+    }
+
+    /// Compares two `Money` values with matching currencies.
+    public func isGreaterThan(_ other: Money) throws -> Bool {
+        try assertSameCurrency(other)
+        return amount > other.amount
+    }
+
+    /// Rounds the decimal amount using banker's rounding by default.
+    public func rounded(
+        scale: Int = 2,
+        mode: NSDecimalNumber.RoundingMode = .bankers
+    ) -> Money {
+        var input = amount
+        var result = Decimal()
+        NSDecimalRound(&result, &input, scale, mode)
+        return Money(amount: result, currency: currency)
+    }
+
+    private func assertSameCurrency(_ other: Money) throws {
+        guard currency == other.currency else {
+            throw MoneyError.currencyMismatch(lhs: currency, rhs: other.currency)
+        }
+    }
 }
