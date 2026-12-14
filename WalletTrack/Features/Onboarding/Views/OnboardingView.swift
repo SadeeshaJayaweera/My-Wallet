@@ -26,7 +26,7 @@ public struct OnboardingView: View {
             .multilineTextAlignment(.center)
             .padding(.horizontal, SpacingTokens.lg)
             Spacer()
-            PrimaryButton(title: "Get Started", action: onComplete)
+            PrimaryButton("Get Started", action: onComplete)
                 .padding(.horizontal, SpacingTokens.md)
                 .padding(.bottom, SpacingTokens.lg)
         }

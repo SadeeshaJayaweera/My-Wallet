@@ -41,7 +41,7 @@ public struct TransactionRowView: View {
                         .lineLimit(1)
 
                     if transaction.needsReview {
-                        WTBadge("Review", tone: .warning)
+                        WTBadge("Review", variant: .warning)
                     }
                 }
             }

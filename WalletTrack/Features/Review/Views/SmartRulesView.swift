@@ -29,7 +29,7 @@ public struct SmartRulesView: View {
                                     .foregroundStyle(ColorTokens.textSecondary)
                             }
                             Spacer()
-                            WTBadge(text: "P\(rule.priority)", style: .neutral)
+                            WTBadge("P\(rule.priority)", variant: .neutral)
                         }
                     }
                 }
