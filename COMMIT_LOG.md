@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 12 — Security & privacy (`phase/12-security`)
-- **Phase 12 Progress**: 1 / 50 commits (Core Complete)
-- **Total Commits**: 232 (231 on `main` + 1 Phase 12)
-- **Next Milestone**: Phase 13 — Widgets & notifications
+- **Current Phase**: Phase 13 — Widgets & notifications (`phase/13-widgets-notifications`)
+- **Phase 13 Progress**: 1 / 60 commits (Core Complete)
+- **Total Commits**: 233 (232 on `main` + 1 Phase 13)
+- **Next Milestone**: Phase 14 — Export, backup & sync
 
 ## Phase History
 
