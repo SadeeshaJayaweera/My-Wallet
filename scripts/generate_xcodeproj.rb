@@ -47,7 +47,7 @@ unit.build_configurations.each do |config|
   s['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.sadeeshajayaweera.wallettrack.tests'
   s['GENERATE_INFOPLIST_FILE'] = 'YES'
   s['BUNDLE_LOADER'] = '$(TEST_HOST)'
-  s['TEST_HOST'] = '$(BUILT_PRODUCTS_DIR)/WalletTrack.app/$(BUNDLE_EXECUTABLE_NAME)'
+  s['TEST_HOST'] = '$(BUILT_PRODUCTS_DIR)/WalletTrack.app/WalletTrack'
   s['LD_RUNPATH_SEARCH_PATHS'] = '$(inherited) @executable_path/Frameworks @loader_path/Frameworks'
 end
 
