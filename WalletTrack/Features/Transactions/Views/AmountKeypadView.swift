@@ -4,7 +4,7 @@ import WalletCore
 /// Numeric keypad for entering monetary amounts with 44pt+ accessible tap targets.
 public struct AmountKeypadView: View {
     @Binding private var keypad: AmountKeypadState
-    private let haptics: any HapticsServiceProtocol
+    private let haptics: (any HapticsServicing)?
 
     private let rows: [[Key]] = [
         [.digit("1"), .digit("2"), .digit("3")],
@@ -16,7 +16,7 @@ public struct AmountKeypadView: View {
     /// Creates an amount keypad bound to `AmountKeypadState`.
     public init(
         keypad: Binding<AmountKeypadState>,
-        haptics: any HapticsServiceProtocol = UIKitHapticsService()
+        haptics: (any HapticsServicing)? = UIKitHapticsService()
     ) {
         _keypad = keypad
         self.haptics = haptics
@@ -36,7 +36,7 @@ public struct AmountKeypadView: View {
 
     private func keyButton(for key: Key) -> some View {
         Button {
-            haptics.trigger(.selection)
+            haptics?.trigger(.selection)
             switch key {
             case let .digit(char):
                 keypad.appendDigit(char)
@@ -88,13 +88,13 @@ public struct AmountKeypadView: View {
 
 #Preview("Light") {
     @Previewable @State var state = AmountKeypadState(initialAmount: 1250)
-    AmountKeypadView(keypad: $state, haptics: NoopHapticsService())
+    AmountKeypadView(keypad: $state, haptics: nil)
         .padding()
 }
 
 #Preview("Dark") {
     @Previewable @State var state = AmountKeypadState(initialAmount: 1250)
-    AmountKeypadView(keypad: $state, haptics: NoopHapticsService())
+    AmountKeypadView(keypad: $state, haptics: nil)
         .padding()
         .preferredColorScheme(.dark)
 }

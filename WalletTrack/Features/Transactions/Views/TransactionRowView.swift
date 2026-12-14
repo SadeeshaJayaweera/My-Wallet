@@ -80,7 +80,7 @@ public struct TransactionRowView: View {
         }
     }
 
-    private var amountKind: AmountDisplayKind {
+    private var amountKind: AmountKind {
         switch transaction.kind {
         case .expense: .expense
         case .income: .income

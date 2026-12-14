@@ -107,7 +107,7 @@ public struct TransactionEditorView: View {
         categories.filter { $0.kind == viewModel.kind }
     }
 
-    private var amountKind: AmountDisplayKind {
+    private var amountKind: AmountKind {
         switch viewModel.kind {
         case .expense: .expense
         case .income: .income
