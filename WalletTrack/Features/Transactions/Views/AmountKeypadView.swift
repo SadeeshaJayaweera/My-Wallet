@@ -16,7 +16,7 @@ public struct AmountKeypadView: View {
     /// Creates an amount keypad bound to `AmountKeypadState`.
     public init(
         keypad: Binding<AmountKeypadState>,
-        haptics: (any HapticsServicing)? = UIKitHapticsService()
+        haptics: (any HapticsServicing)? = nil
     ) {
         _keypad = keypad
         self.haptics = haptics
