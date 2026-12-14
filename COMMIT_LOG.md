@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 9 — Budgets & goals (`phase/9-budgets-goals`)
-- **Phase 9 Progress**: 2 / 80 commits (Core Complete)
-- **Total Commits**: 227 (225 on `main` + 2 Phase 9)
-- **Next Milestone**: Phase 10 — Analytics (Swift Charts)
+- **Current Phase**: Phase 10 — Analytics (`phase/10-analytics`)
+- **Phase 10 Progress**: 2 / 80 commits (Core Complete)
+- **Total Commits**: 229 (227 on `main` + 2 Phase 10)
+- **Next Milestone**: Phase 11 — Recurring & subscriptions
 
 ## Phase History
 
