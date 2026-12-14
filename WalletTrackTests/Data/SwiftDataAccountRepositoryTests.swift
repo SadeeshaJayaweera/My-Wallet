@@ -11,13 +11,20 @@ struct SwiftDataAccountRepositoryTests {
         let repo = SwiftDataAccountRepository(modelContainer: container)
 
         let cash = AccountSnapshot(name: "Cash", type: .cash, currency: .lkr, sortOrder: 0)
-        let bank = AccountSnapshot(name: "Bank", type: .bank, currency: .lkr, sortOrder: 1)
+        let bank = AccountSnapshot(
+            name: "Bank",
+            type: .bank,
+            currency: .lkr,
+            colorToken: "bankBlue",
+            sortOrder: 1
+        )
 
         try await repo.save(cash)
         try await repo.save(bank)
 
         let fetched = try await repo.fetchAll(includeArchived: true)
         #expect(fetched.map(\.name) == ["Cash", "Bank"])
+        #expect(fetched.first(where: { $0.id == bank.id })?.colorToken == "bankBlue")
 
         try await repo.reorder(ids: [bank.id, cash.id])
         let reordered = try await repo.fetchAll(includeArchived: false)

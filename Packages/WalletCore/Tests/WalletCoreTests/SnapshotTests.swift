@@ -16,6 +16,7 @@ struct SnapshotTests {
         #expect(account.name == "Main Bank")
         #expect(account.type == .bank)
         #expect(account.openingBalance == 5000)
+        #expect(account.colorToken == "accent")
         #expect(!account.isArchived)
     }
 

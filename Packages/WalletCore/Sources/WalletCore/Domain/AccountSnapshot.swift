@@ -28,6 +28,8 @@ public struct AccountSnapshot: Identifiable, Hashable, Codable, Sendable {
     public var lastFourDigits: String?
     /// SF Symbol name for display.
     public var iconName: String
+    /// Semantic color token for display.
+    public var colorToken: String
     /// Display order index.
     public var sortOrder: Int
     /// Whether the account is archived from active selection.
@@ -44,6 +46,7 @@ public struct AccountSnapshot: Identifiable, Hashable, Codable, Sendable {
         openingBalance: Decimal = .zero,
         lastFourDigits: String? = nil,
         iconName: String = "wallet.pass.fill",
+        colorToken: String = "accent",
         sortOrder: Int = 0,
         isArchived: Bool = false,
         createdAt: Date = Date()
@@ -55,6 +58,7 @@ public struct AccountSnapshot: Identifiable, Hashable, Codable, Sendable {
         self.openingBalance = openingBalance
         self.lastFourDigits = lastFourDigits
         self.iconName = iconName
+        self.colorToken = colorToken
         self.sortOrder = sortOrder
         self.isArchived = isArchived
         self.createdAt = createdAt
