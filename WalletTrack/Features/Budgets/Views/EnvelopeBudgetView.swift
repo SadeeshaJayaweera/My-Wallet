@@ -33,7 +33,7 @@ public struct EnvelopeBudgetView: View {
                             .font(TypographyTokens.caption)
                             .foregroundStyle(ColorTokens.textSecondary)
                         Text("LKR \(readyToAssign)")
-                            .font(TypographyTokens.title2)
+                            .font(TypographyTokens.titleMedium)
                             .foregroundStyle(
                                 readyToAssign >= 0 ? ColorTokens.income : ColorTokens
                                     .expense

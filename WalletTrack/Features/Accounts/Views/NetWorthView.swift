@@ -19,7 +19,7 @@ public struct NetWorthView: View {
                         .font(TypographyTokens.caption)
                         .foregroundStyle(ColorTokens.textSecondary)
                     Text("LKR \(summary.netWorth)")
-                        .font(TypographyTokens.largeTitle)
+                        .font(TypographyTokens.displayLarge)
                 }
                 HStack {
                     Text("Assets")

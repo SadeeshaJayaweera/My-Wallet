@@ -29,7 +29,8 @@ public struct SinkingFundsView: View {
                         ? NSDecimalNumber(decimal: fund.saved / fund.target).doubleValue
                         : 0
                     HStack(spacing: SpacingTokens.md) {
-                        ProgressRing(progress: min(1.0, max(0.0, ratio)), size: 40)
+                        ProgressRing(progress: min(1.0, max(0.0, ratio)))
+                            .frame(width: 40, height: 40)
                         VStack(alignment: .leading, spacing: SpacingTokens.xxs) {
                             Text(fund.name)
                                 .font(TypographyTokens.headline)

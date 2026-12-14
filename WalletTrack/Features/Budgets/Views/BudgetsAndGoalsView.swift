@@ -19,7 +19,8 @@ public struct BudgetsAndGoalsView: View {
                     ForEach(viewModel.budgets) { budget in
                         let progress = viewModel.progressByBudgetID[budget.id]
                         HStack {
-                            ProgressRing(progress: progress?.fraction ?? 0, size: 36)
+                            ProgressRing(progress: progress?.fraction ?? 0)
+                                .frame(width: 36, height: 36)
                             VStack(alignment: .leading) {
                                 Text(budget.period.rawValue.capitalized)
                                     .font(TypographyTokens.headline)
@@ -30,8 +31,8 @@ public struct BudgetsAndGoalsView: View {
                             Spacer()
                             if let alert = progress?.alertLevel, alert != .none {
                                 WTBadge(
-                                    text: alert == .exceeded100 ? "100%" : "80%",
-                                    style: alert == .exceeded100 ? .expense : .warning
+                                    alert == .exceeded100 ? "100%" : "80%",
+                                    variant: alert == .exceeded100 ? .expense : .warning
                                 )
                             }
                         }

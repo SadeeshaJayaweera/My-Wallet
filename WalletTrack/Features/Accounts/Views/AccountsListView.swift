@@ -33,7 +33,7 @@ public struct AccountsListView: View {
                             ?? Money(amount: account.openingBalance, currency: account.currency)
                         HStack(spacing: SpacingTokens.md) {
                             CategoryIcon(
-                                systemName: account.iconName,
+                                systemImage: account.iconName,
                                 tint: ColorTokens.accent
                             )
                             VStack(alignment: .leading, spacing: SpacingTokens.xxs) {

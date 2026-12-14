@@ -38,7 +38,7 @@ public struct AnalyticsView: View {
                 Section("Spending by Category") {
                     Chart(viewModel.categorySpend) { item in
                         BarMark(
-                            x: .value("Category", item.categoryID.uuidString.prefix(6)),
+                            x: .value("Category", String(item.categoryID.uuidString.prefix(6))),
                             y: .value("Amount", NSDecimalNumber(decimal: item.total).doubleValue)
                         )
                     }

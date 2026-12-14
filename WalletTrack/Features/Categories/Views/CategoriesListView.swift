@@ -17,7 +17,7 @@ public struct CategoriesListView: View {
                     ForEach(viewModel.categories) { category in
                         HStack(spacing: SpacingTokens.md) {
                             CategoryIcon(
-                                systemName: category.iconName,
+                                systemImage: category.iconName,
                                 tint: ColorTokens.accent
                             )
                             Text(category.name)
