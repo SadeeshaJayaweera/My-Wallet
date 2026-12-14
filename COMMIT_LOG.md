@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 8 — Review inbox & rules (`phase/8-review-inbox`)
-- **Phase 8 Progress**: 2 / 80 commits (Core Complete)
-- **Total Commits**: 225 (223 on `main` + 2 Phase 8)
-- **Next Milestone**: Phase 9 — Budgets & goals
+- **Current Phase**: Phase 9 — Budgets & goals (`phase/9-budgets-goals`)
+- **Phase 9 Progress**: 2 / 80 commits (Core Complete)
+- **Total Commits**: 227 (225 on `main` + 2 Phase 9)
+- **Next Milestone**: Phase 10 — Analytics (Swift Charts)
 
 ## Phase History
 
