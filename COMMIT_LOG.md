@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 15 — Onboarding & settings (`phase/15-onboarding-settings`)
-- **Phase 15 Progress**: 1 / 50 commits (Core Complete)
-- **Total Commits**: 235 (234 on `main` + 1 Phase 15)
-- **Next Milestone**: Phase 16 — Release engineering
+- **Current Phase**: Phase 16 — Release engineering (`phase/16-release-engineering`)
+- **Phase 16 Progress**: 1 / 30 commits (Core Complete)
+- **Total Commits**: 236 (235 on `main` + 1 Phase 16)
+- **Next Milestone**: Phase 17 — Hardening & polish
 
 ## Phase History
 
