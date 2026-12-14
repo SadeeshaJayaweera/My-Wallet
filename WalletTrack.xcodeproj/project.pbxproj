@@ -7,235 +7,293 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0400D81D830B6C77CE9F2964 /* CategoryIconTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F026343CD86469AB1626D5 /* CategoryIconTests.swift */; };
-		0B287D1BB0EB4BE8B7CBA9DD /* DesignGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A22F0DB203643EC9AF18CA /* DesignGalleryView.swift */; };
-		14009AF15EE551269112A68B /* AmountLabelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 081F41ADE1C955FCC42521CC /* AmountLabelTests.swift */; };
-		148388D28B9FDCFEC68946D7 /* SwiftDataBudgetRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 425F2A8CFF4AF0464123B0C2 /* SwiftDataBudgetRepository.swift */; };
-		16FCFBA148D97E010D11E2FF /* TransactionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBA1A519D398596553A04D5A /* TransactionModel.swift */; };
-		173F9B5012E2E5A3C0E29B82 /* WalletTrackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C097F05F2F4493915543EA3 /* WalletTrackTests.swift */; };
-		19885DFE421FA4B6AED9A2F2 /* AnimationTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118A5057ADE28013639DCFD6 /* AnimationTokens.swift */; };
-		1A9E7FCD308EB5EC6C6D84DB /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 42E35F4F49F831659C8A4E99 /* Localizable.xcstrings */; };
-		1B6763EB578D7D20ECD177FC /* WalletTrackMigrationPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB5121739BC6ABA1211DF6A /* WalletTrackMigrationPlan.swift */; };
-		2536BFE33978F7EDBAA33CC5 /* RadiusTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1A5BA96C4F3AC55E91CD432 /* RadiusTokens.swift */; };
-		26310D2F5B19098ABFD8496E /* SwiftDataBudgetAndGoalRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1326C925B3BB85D21BADCA /* SwiftDataBudgetAndGoalRepositoryTests.swift */; };
-		27C03ED04ED371E53DE86855 /* SpacingTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D312AE5F28D7A4C8A0E6E0 /* SpacingTokens.swift */; };
-		2A3C6EF3C7E93EC921C8816C /* WTBadgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC94BFB70E3585B238198F3E /* WTBadgeTests.swift */; };
-		2F74182E08E25D911F9C77CD /* ShadowTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91C3AF441956E208CDE5413B /* ShadowTokens.swift */; };
-		3331B56F3A1B657E5409A7B7 /* WalletTrackUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6916DE532BD88F09CEED244C /* WalletTrackUITests.swift */; };
-		35122AF980BFA03F9C856A22 /* SwiftDataAccountRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F14C6EB505EE6376378E3AE2 /* SwiftDataAccountRepositoryTests.swift */; };
-		41B5A36F073598BC3F367A68 /* WalletTrackSchemaV1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31CCA90F3C4AEFE80D6510A5 /* WalletTrackSchemaV1.swift */; };
-		46C727AA044697FFC1B23265 /* AmountLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF9A89CB7A3EECAA7DD783F3 /* AmountLabel.swift */; };
-		53B83BDA7408DBE1383CC568 /* TagModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A8FBED1619D13C4A9DD2CC /* TagModel.swift */; };
-		5D45A3CDD786DB6A9A9651AA /* ButtonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5769AD62706EB42C5401170 /* ButtonTests.swift */; };
-		5E2382B7B2406C241464651E /* SwiftDataGoalRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06840160454F1E750398A19D /* SwiftDataGoalRepository.swift */; };
-		635C4666193A9C3DAEC99AA3 /* SecondaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C8D44BA5C8220D5C98F5C2 /* SecondaryButton.swift */; };
-		656DA6C260474346FD6B946B /* SwiftDataRecurringRuleRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 720277F2EC82A27EC3A18365 /* SwiftDataRecurringRuleRepository.swift */; };
-		68DFD8CAE3E3FF7D32FEE7F9 /* ToastBannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9F559A434BE56A8C3DE8705 /* ToastBannerTests.swift */; };
-		6B67134E5D7B6AA5E47FE71B /* SwiftDataAccountRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3CDF2088ADA3C22A5CC98B /* SwiftDataAccountRepository.swift */; };
-		6D2A93ED4F15F29E41D7C831 /* ToastBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B45215E60021A0979C16EC /* ToastBanner.swift */; };
-		6F13175AA68988091EE2A24F /* LoadingSkeleton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E67DC5C41F5BB5BD5A30ADC /* LoadingSkeleton.swift */; };
-		70D2439BA3835234BB21A25A /* UIKitHapticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCEA003474C4332AF87BD3EC /* UIKitHapticsService.swift */; };
-		737D724B48C00E0BE5144DCB /* WTBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE139A0DEFE65CA2D4DAFCC7 /* WTBadge.swift */; };
-		76647C241A50B5FAD3CA23A4 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E1240FB2BCE310CB66445B6 /* PrimaryButton.swift */; };
-		76C7087D0ACA471054D83E6F /* SwiftDataCategoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 400600FCCBB0207C3DD9184D /* SwiftDataCategoryRepository.swift */; };
-		7E59B9839309BEAAA67E607C /* SearchField.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD790A09E9C2816459E768C5 /* SearchField.swift */; };
-		7FAEC85304C5FE7072C2CE7A /* ParsedMessageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F94FCF9A558EFDC88BBAAAE /* ParsedMessageModel.swift */; };
-		82BCED0087DC312F4E8FA940 /* SectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 800050C0FCB179CC9B5A062A /* SectionHeader.swift */; };
-		85C1F225A7266FD486F13D23 /* WTCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70CE8FDA86762AA9781F143A /* WTCard.swift */; };
-		85C2B0579508B79D0FB46A07 /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C667882E69199669B6268E8A /* ProgressRing.swift */; };
-		8E84265E4C0485507818741F /* CategoryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 480879E5EE9BE63C8980ED1F /* CategoryModel.swift */; };
-		90AEDFEAD42BB58611080CF4 /* WalletTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 566E2047A0C9E46F187C8DDA /* WalletTrackApp.swift */; };
-		9B5B66B8753F203F9CEFC7E8 /* SwiftDataTransactionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79BD21536FE44E83A71C8195 /* SwiftDataTransactionRepository.swift */; };
-		9DF4B9A4D5703B582C96748B /* WTEmptyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDDB5EB47D5A733D8998018 /* WTEmptyState.swift */; };
-		9EC40DAC4F1E057CEAB21A20 /* SwiftDataParsedMessageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01C9ABB76C5DF43D64E106C2 /* SwiftDataParsedMessageRepository.swift */; };
-		A1160957C202F60FB0A40088 /* CategoryChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554820091623D4857B713837 /* CategoryChip.swift */; };
-		A5B08B5D3D4965E7161C779D /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BBBB90F53ABE6921FD28B3 /* AppDependencies.swift */; };
-		AB1D3CEF52D4FC197B96DCA8 /* SwiftDataTagRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3077B2FB02854A32CEBEE70D /* SwiftDataTagRepository.swift */; };
-		B0C945CA64F0EC9A74C28BA0 /* UserDefaultsCurrencySettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7E55509201E941B45A1E2F8 /* UserDefaultsCurrencySettingsStore.swift */; };
-		B5E85420266997820EE72164 /* GoalModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 790612C8A2E6F7FC0E9CFB5C /* GoalModel.swift */; };
-		B6BFF04F562BCD4C99986893 /* ModelContainerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ECFC6D2855A8C809ACC279C /* ModelContainerFactory.swift */; };
-		B7FCF480D0EAA076485F406F /* SwiftDataRecurringAndParsedMessageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 937CFB6312E0D7F46A3319C6 /* SwiftDataRecurringAndParsedMessageTests.swift */; };
-		BDBDE830074A8A42DC757FD6 /* CategoryChipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B06AAEC8B0EF85911DFB932A /* CategoryChipTests.swift */; };
-		C1662F8F269DB947F7E5FC3B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DC839711F2D83B225E417CC5 /* Assets.xcassets */; };
-		C4E48A5C585DA60722E3B5AA /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F2CF6068368A93ABC602332 /* RootTabView.swift */; };
-		C501824D394825AB92A33695 /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = 73183DD4B6552674AFBCEB84 /* WalletCore */; };
-		C5F514D7143AE3FB24CA36AD /* CategoryIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 995973040C9826508744E776 /* CategoryIcon.swift */; };
-		C650029775C39711312A3945 /* SwiftDataTransactionRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A22B8F1B307B9C2022C1EAE /* SwiftDataTransactionRepositoryTests.swift */; };
-		CC44F7B575A482F2E56DDB89 /* DesignSystemSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A067483E71E61A0EBDF2CDF2 /* DesignSystemSnapshotTests.swift */; };
-		CD0118E146439B761A0CDA46 /* WalletTrackLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBFEDAE213719946322FB288 /* WalletTrackLogger.swift */; };
-		CF06A05546433C49188AC0A6 /* BudgetModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A11C9B7CDB81140F0166CF /* BudgetModel.swift */; };
-		D45DC249542978B27797B138 /* AccountModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4504CD17D76CDAE59E8F917 /* AccountModel.swift */; };
-		DB28C45B63AF05321580AB83 /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = 16B594BA29A84C106C9DEA32 /* WalletCore */; };
-		DCE33CFB1ECCD80523D7FB44 /* ListRowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9902503F7C7CAA9811251BF /* ListRowTests.swift */; };
-		E717100AC6FB02D63EE3A36C /* SearchFieldTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F04D525CD84A583FD3A5991 /* SearchFieldTests.swift */; };
-		E77F50178B1AF49A79748569 /* WTCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C3C8E55AB52220E6A5B6980 /* WTCardTests.swift */; };
-		E949EE5284383FE732CB28A9 /* ColorTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD944F92B4C01E296F037D0 /* ColorTokens.swift */; };
-		EC97F15F0D4956243FB252FA /* SwiftDataCategoryAndTagRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D378B5FE42C8050A933269 /* SwiftDataCategoryAndTagRepositoryTests.swift */; };
-		F74861E380AC957AD6AA8026 /* WTEmptyStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75B873E76E763BEA05F528A0 /* WTEmptyStateTests.swift */; };
-		F9546FBCE67914E1F4617D30 /* RecurringRuleModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72156365C63516F164E7C422 /* RecurringRuleModel.swift */; };
-		FA0AA2F34F665DD306FE3048 /* TypographyTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2FF65B060B44C6B223F8007 /* TypographyTokens.swift */; };
-		FC5D9568207DB9B22F0A8EBF /* ProgressRingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B290CEE585194BE4B08843E1 /* ProgressRingTests.swift */; };
-		FC7411598BCD8B7C84982AF9 /* SectionHeaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D0C3C5B5D7F1AEA3D645974 /* SectionHeaderTests.swift */; };
-		FD53696A0A9A5293090E72D9 /* LoadingSkeletonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 104EE57FBBC4EE91B92DCD18 /* LoadingSkeletonTests.swift */; };
-		FE4C05F23D6486264E9EEB33 /* ListRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 318A33CADA8B2310BA631829 /* ListRow.swift */; };
+		05B3D31511E9964FE0F94AC8 /* UserDefaultsCurrencySettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E0252C286B3EFEC0DA21B40 /* UserDefaultsCurrencySettingsStore.swift */; };
+		0AABEEE875D810F9882C87EF /* SpacingTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9818990ED1FDFA7ADB2223A2 /* SpacingTokens.swift */; };
+		0ADF91DF9FBEBC942D274BC8 /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9BC76A1953B89B582575287D /* WalletCore */; };
+		0BAA4571F8787E24B1599A32 /* TypographyTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744E71CD7A33BF8951FB2040 /* TypographyTokens.swift */; };
+		1160377E0439BBC593F323C2 /* SwiftDataRecurringAndParsedMessageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DA74D06137E46593AD10D26 /* SwiftDataRecurringAndParsedMessageTests.swift */; };
+		11BE837E4C65C32A4322704F /* DesignSystemSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97710302844D7634E8405E4B /* DesignSystemSnapshotTests.swift */; };
+		1930411D03BCD71E2F2C64B6 /* CategoryChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = A064C35F1831CCAF53B598EF /* CategoryChip.swift */; };
+		1944A7CFBC07E85F88765242 /* SwiftDataTransactionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D220662F47D11826E54B6A /* SwiftDataTransactionRepository.swift */; };
+		1AFE4C50C7A58A30B8196C43 /* SwiftDataAccountRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F28444666A558E419B764174 /* SwiftDataAccountRepositoryTests.swift */; };
+		1D9E70D683804E012E04CC97 /* ToastBannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 082A9543EC8D9163EA62B34F /* ToastBannerTests.swift */; };
+		2BA9DD2CED2BE5077E6F1D51 /* ParsedMessageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAEEC9AC3017C8251024B440 /* ParsedMessageModel.swift */; };
+		2D6E9CB1FC334D4FFA10333B /* WTBadgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A18BD681B815AEAF1DA6AC /* WTBadgeTests.swift */; };
+		319D7417299279C90398AE1C /* SwiftDataBudgetRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4F8CF0F6E9B5AE8AF0E5A0 /* SwiftDataBudgetRepository.swift */; };
+		387ACF97D7F0BEAA2D4292EC /* WalletTrackSchemaV1.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6E2D054E844FBCC8C460E94 /* WalletTrackSchemaV1.swift */; };
+		39C39A4D0C5F79CE0B80D1CF /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E0DA863ABF35A5370C38680B /* Localizable.xcstrings */; };
+		39F5D76179630232C9D0F271 /* CategoryIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = A779F821653AA33D2F1A7DBD /* CategoryIcon.swift */; };
+		3A76FEC4F7072688FDE15878 /* AnimationTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3FF12E2B8FE95D42029037 /* AnimationTokens.swift */; };
+		3AC1B59DB0F262A457BD9653 /* DesignGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0D7575CEC6B106903FABF1 /* DesignGalleryView.swift */; };
+		3BA8C168CCFA6BD74E138079 /* RecurringRuleModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A46119DC4E573AD622A45607 /* RecurringRuleModel.swift */; };
+		47666A8B0C5E2B9B82DEC1D3 /* SearchFieldTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E87485857DB1F4AD2096072 /* SearchFieldTests.swift */; };
+		484E6127998CA5D4EEE0CDED /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFBA7E9950C575D6A07CCC0A /* PrimaryButton.swift */; };
+		4B5C0770C242475F591997E3 /* SectionHeaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A799539AD0727241A3F2CE15 /* SectionHeaderTests.swift */; };
+		4BA6EDFD3228A2037ED26A77 /* SwiftDataCategoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51B6BB1B5B0743E4E9A6F3C5 /* SwiftDataCategoryRepository.swift */; };
+		4CB1DBE117C5EFB3BD3CAD9D /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 381CC9CE914FCD49727A217B /* AppDependencies.swift */; };
+		50AFA8373C84D3DB534D27EC /* ButtonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5C01701880BD4F221B53489 /* ButtonTests.swift */; };
+		53C9265B076B7B631C4126D2 /* SwiftDataBudgetAndGoalRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 642AA9F8174F0BF9DFD490C1 /* SwiftDataBudgetAndGoalRepositoryTests.swift */; };
+		5AC08CDB8B0162F062246849 /* UIKitHapticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE04AC0BC6DE258B6976F5C0 /* UIKitHapticsService.swift */; };
+		5E3EB1F7819D86F6F63B3D99 /* WalletTrackLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E8DD43D3A3A7B3C90200EC9 /* WalletTrackLogger.swift */; };
+		600D8DCB83B4D2ABFD738FC7 /* TransactionsListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76992DA3CB501C62376A4D63 /* TransactionsListViewModel.swift */; };
+		61E8A1B9CEE6888D96A51B68 /* WTCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A59E6DD2B01A5798416CC98D /* WTCard.swift */; };
+		636CFBBA63045EF689A7BE0C /* ColorTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B70817FD05820D2A4ED78B4 /* ColorTokens.swift */; };
+		67C783AAE34AB7DA33935E28 /* CategoryChipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E8107A7638F60563FEEAF1B /* CategoryChipTests.swift */; };
+		6C9EBE17CFC2FD54730BDF21 /* SwiftDataParsedMessageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E97AD5F4ECA4C0BE9B3A400B /* SwiftDataParsedMessageRepository.swift */; };
+		6D5E11F63D95349B2ABB35D5 /* AmountLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC3F851107B1B7ED0D8F6B70 /* AmountLabel.swift */; };
+		71AED5E24C98AF27BC654A14 /* TransactionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005349C69CECEE0363CFAEB0 /* TransactionRowView.swift */; };
+		739BD394AC876117DECA1FB9 /* WalletCore in Frameworks */ = {isa = PBXBuildFile; productRef = C2D383720DB9EE9316A65D67 /* WalletCore */; };
+		758869E161708AE7622F799F /* ListRowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 625E2BCD633C79DD68AF622B /* ListRowTests.swift */; };
+		837B409FD69B94E7BEE91C36 /* SecondaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DD6D2A33122CDDBE2E66F8 /* SecondaryButton.swift */; };
+		8543F4C28A1BCA59C3135478 /* GoalModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E15DFCDC41FE6044E96D2F /* GoalModel.swift */; };
+		85A38BDC359A7F44FC99C956 /* TransactionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 434E48BC4FF2E71E718C2793 /* TransactionsListView.swift */; };
+		8B7F3E4F8E6974B723605FBD /* TransactionEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBF9B75F863D47397A5A645F /* TransactionEditorViewModel.swift */; };
+		94974DF139A67DAFDCCDF2FC /* SectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91190BA37D0FD571D3C1F12E /* SectionHeader.swift */; };
+		975A4D210262BA966C19D322 /* ModelContainerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 438C783C34A1232868C9B244 /* ModelContainerFactory.swift */; };
+		985F43D5EF01C3E0C2EE2D55 /* AmountKeypadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9522E66721C894734455568D /* AmountKeypadView.swift */; };
+		9870F876C9D5BDD1BC3B9A45 /* ToastBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EE6ED6832975FA8D37A700D /* ToastBanner.swift */; };
+		997F9BD609E057169E357EAF /* CategoryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA86F4230C49C25EA7C1B9D3 /* CategoryModel.swift */; };
+		9D09B9E93B1F177A52FEAF4B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5852FDC86C30A00A65D4A0E0 /* Assets.xcassets */; };
+		A0F98A7AC2A8E4880E58F81D /* ReceiptAttachmentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A2297FEADBC65253FAC994F /* ReceiptAttachmentStore.swift */; };
+		A2A4B4BCAF4119A929E31483 /* WalletTrackUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 582006768413197516B34A89 /* WalletTrackUITests.swift */; };
+		A4E0BCF2F1453B3F68C0FB5E /* WTEmptyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 053836ECE3065FF402042FBE /* WTEmptyState.swift */; };
+		A990BE5DF15FD7F99E4FBFE2 /* AmountLabelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EEBDE4461703A76319009C6 /* AmountLabelTests.swift */; };
+		ABEA92AD4BF319926D7EF2C2 /* WalletTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 271E597C35D0CA07EFEDC214 /* WalletTrackApp.swift */; };
+		AC0AE51236AD3215C68616A5 /* LoadingSkeletonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68E5A4FC2D26116641396804 /* LoadingSkeletonTests.swift */; };
+		B40B4A19A6DD9D615D6EB19C /* WTEmptyStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D3190F072D9BC31C9EC0D2 /* WTEmptyStateTests.swift */; };
+		B52D19C9FA25C2FA94D331C3 /* CategoryIconTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 728678C1C7F1D1E660D6207C /* CategoryIconTests.swift */; };
+		B54975532D98079BE08756F2 /* TransactionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A449D2B7194B60258CBA1FA0 /* TransactionModel.swift */; };
+		B556A6C2379F34C7EDE2D767 /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = F232E02647B70FAE261C2034 /* ProgressRing.swift */; };
+		B78E14993C4E026439CF07B7 /* TransactionEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F12C583E64413E74C9FEC73 /* TransactionEditorView.swift */; };
+		BFF70339986BA2C7D5EAB269 /* SwiftDataRecurringRuleRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23392125C0B71F6FB22CBDA8 /* SwiftDataRecurringRuleRepository.swift */; };
+		C43D2BE8CD71BEBD352B0EA5 /* WalletTrackMigrationPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FD60DF1BBC7C6341F776298 /* WalletTrackMigrationPlan.swift */; };
+		C870D8C69E6525EC7F57CF30 /* RadiusTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12214E8E78755ADF722D5F8E /* RadiusTokens.swift */; };
+		C9DB3C151881D2F457A3A045 /* SearchField.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE333BE51EBECBC7718EF0A3 /* SearchField.swift */; };
+		CCD25FAE4FAAD98DC3D7710C /* SwiftDataTransactionRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D21FCA96D6D30DF480ED16C /* SwiftDataTransactionRepositoryTests.swift */; };
+		CE50587E03C5FAF9503DCCA6 /* ProgressRingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 054FE783027DDA778AD82836 /* ProgressRingTests.swift */; };
+		CE8E37811A45499359D41BAD /* TagModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D35A1016657E58E44AA90A2 /* TagModel.swift */; };
+		DB24D72E13D0658FA7B8BF89 /* SwiftDataAccountRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5367171EC7B4B1F66DABB0F /* SwiftDataAccountRepository.swift */; };
+		DCEEBF14D5613D97D75B1CDF /* WTBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1DAEAB9E36C2CEEAB507092 /* WTBadge.swift */; };
+		DE2BB2F4E172E5CE7A859320 /* TransactionsViewModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A6B8DB214B9BF45F88814C /* TransactionsViewModelsTests.swift */; };
+		DE81F83FA0D6FA587E818180 /* AccountModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA1F51CD9B4BBBF0950ED33 /* AccountModel.swift */; };
+		DE8D92D6DC2B32C5936AA192 /* SwiftDataCategoryAndTagRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428C684DA480CCD008CC9233 /* SwiftDataCategoryAndTagRepositoryTests.swift */; };
+		E0A07E451489D20A5C331815 /* ShadowTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B52A9FFFAC21B34C670257 /* ShadowTokens.swift */; };
+		E5DE4F281E4AAD754C9D974C /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6A2AC846B9F4A0CB368E119 /* RootTabView.swift */; };
+		E6FEB5D0BC8F155A46CDB840 /* LoadingSkeleton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2FE4ECFF88348332ADE9EF8 /* LoadingSkeleton.swift */; };
+		E7BEF3EBB38288A95377D391 /* SwiftDataGoalRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7351C23EACE7D956C344FCEB /* SwiftDataGoalRepository.swift */; };
+		E945B199DCDF6C38878DDD0B /* WalletTrackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D986AFD8CFF0BAD257887E45 /* WalletTrackTests.swift */; };
+		EEADE4B43D6E5E49908D3CB4 /* ListRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CC23125EBD449811ED64B1F /* ListRow.swift */; };
+		FC871C7855EAEBE3BF7DA6FB /* BudgetModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F7EDA40B8D14B32354C6D1F /* BudgetModel.swift */; };
+		FC8865C1C3FC9F5DDEA31A29 /* WTCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5CB677072B3C4847CAB2B94 /* WTCardTests.swift */; };
+		FCA17488CB76565CC56D825A /* SwiftDataTagRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72702C8699A094D80C518304 /* SwiftDataTagRepository.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		5482CBB5EC739740D0655D85 /* PBXContainerItemProxy */ = {
+		93E242E370B91DBFEA442AF4 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = BC189359119A5C48C12FB679 /* Project object */;
+			containerPortal = 167AFF1AA0E7EA5AF3A30181 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 273A0213ECEDBA9E07B709B1;
+			remoteGlobalIDString = CB457E57934F9109DBF01555;
 			remoteInfo = WalletTrack;
 		};
-		C57CAB0266D040C565F11290 /* PBXContainerItemProxy */ = {
+		989A1472E303CC2EB927C7C6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = BC189359119A5C48C12FB679 /* Project object */;
+			containerPortal = 167AFF1AA0E7EA5AF3A30181 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 273A0213ECEDBA9E07B709B1;
+			remoteGlobalIDString = CB457E57934F9109DBF01555;
 			remoteInfo = WalletTrack;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		01C9ABB76C5DF43D64E106C2 /* SwiftDataParsedMessageRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataParsedMessageRepository.swift; sourceTree = "<group>"; };
-		06840160454F1E750398A19D /* SwiftDataGoalRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataGoalRepository.swift; sourceTree = "<group>"; };
-		081F41ADE1C955FCC42521CC /* AmountLabelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AmountLabelTests.swift; sourceTree = "<group>"; };
-		0F94FCF9A558EFDC88BBAAAE /* ParsedMessageModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ParsedMessageModel.swift; sourceTree = "<group>"; };
-		104EE57FBBC4EE91B92DCD18 /* LoadingSkeletonTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadingSkeletonTests.swift; sourceTree = "<group>"; };
-		118A5057ADE28013639DCFD6 /* AnimationTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AnimationTokens.swift; sourceTree = "<group>"; };
-		1F2CF6068368A93ABC602332 /* RootTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
-		1FB5121739BC6ABA1211DF6A /* WalletTrackMigrationPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackMigrationPlan.swift; sourceTree = "<group>"; };
-		1FE65B91393A1788C9FB5581 /* WalletTrackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WalletTrackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		29F026343CD86469AB1626D5 /* CategoryIconTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryIconTests.swift; sourceTree = "<group>"; };
-		2C097F05F2F4493915543EA3 /* WalletTrackTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackTests.swift; sourceTree = "<group>"; };
-		2E1240FB2BCE310CB66445B6 /* PrimaryButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
-		3077B2FB02854A32CEBEE70D /* SwiftDataTagRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataTagRepository.swift; sourceTree = "<group>"; };
-		318A33CADA8B2310BA631829 /* ListRow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListRow.swift; sourceTree = "<group>"; };
-		31CCA90F3C4AEFE80D6510A5 /* WalletTrackSchemaV1.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackSchemaV1.swift; sourceTree = "<group>"; };
-		3C3CDF2088ADA3C22A5CC98B /* SwiftDataAccountRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataAccountRepository.swift; sourceTree = "<group>"; };
-		3D0C3C5B5D7F1AEA3D645974 /* SectionHeaderTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SectionHeaderTests.swift; sourceTree = "<group>"; };
-		3ECFC6D2855A8C809ACC279C /* ModelContainerFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ModelContainerFactory.swift; sourceTree = "<group>"; };
-		400600FCCBB0207C3DD9184D /* SwiftDataCategoryRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataCategoryRepository.swift; sourceTree = "<group>"; };
-		425F2A8CFF4AF0464123B0C2 /* SwiftDataBudgetRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataBudgetRepository.swift; sourceTree = "<group>"; };
-		42A22F0DB203643EC9AF18CA /* DesignGalleryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DesignGalleryView.swift; sourceTree = "<group>"; };
-		42C8D44BA5C8220D5C98F5C2 /* SecondaryButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SecondaryButton.swift; sourceTree = "<group>"; };
-		42D312AE5F28D7A4C8A0E6E0 /* SpacingTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpacingTokens.swift; sourceTree = "<group>"; };
-		42E35F4F49F831659C8A4E99 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
-		480879E5EE9BE63C8980ED1F /* CategoryModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryModel.swift; sourceTree = "<group>"; };
-		554820091623D4857B713837 /* CategoryChip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryChip.swift; sourceTree = "<group>"; };
-		566E2047A0C9E46F187C8DDA /* WalletTrackApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackApp.swift; sourceTree = "<group>"; };
-		5E67DC5C41F5BB5BD5A30ADC /* LoadingSkeleton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadingSkeleton.swift; sourceTree = "<group>"; };
-		5F04D525CD84A583FD3A5991 /* SearchFieldTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SearchFieldTests.swift; sourceTree = "<group>"; };
-		6916DE532BD88F09CEED244C /* WalletTrackUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackUITests.swift; sourceTree = "<group>"; };
-		6E1326C925B3BB85D21BADCA /* SwiftDataBudgetAndGoalRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataBudgetAndGoalRepositoryTests.swift; sourceTree = "<group>"; };
-		70CE8FDA86762AA9781F143A /* WTCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTCard.swift; sourceTree = "<group>"; };
-		720277F2EC82A27EC3A18365 /* SwiftDataRecurringRuleRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataRecurringRuleRepository.swift; sourceTree = "<group>"; };
-		72156365C63516F164E7C422 /* RecurringRuleModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecurringRuleModel.swift; sourceTree = "<group>"; };
-		75B873E76E763BEA05F528A0 /* WTEmptyStateTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTEmptyStateTests.swift; sourceTree = "<group>"; };
-		78B45215E60021A0979C16EC /* ToastBanner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ToastBanner.swift; sourceTree = "<group>"; };
-		790612C8A2E6F7FC0E9CFB5C /* GoalModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GoalModel.swift; sourceTree = "<group>"; };
-		79BD21536FE44E83A71C8195 /* SwiftDataTransactionRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataTransactionRepository.swift; sourceTree = "<group>"; };
-		7A22B8F1B307B9C2022C1EAE /* SwiftDataTransactionRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataTransactionRepositoryTests.swift; sourceTree = "<group>"; };
-		800050C0FCB179CC9B5A062A /* SectionHeader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SectionHeader.swift; sourceTree = "<group>"; };
-		8C3C8E55AB52220E6A5B6980 /* WTCardTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTCardTests.swift; sourceTree = "<group>"; };
-		91C3AF441956E208CDE5413B /* ShadowTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShadowTokens.swift; sourceTree = "<group>"; };
-		937CFB6312E0D7F46A3319C6 /* SwiftDataRecurringAndParsedMessageTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataRecurringAndParsedMessageTests.swift; sourceTree = "<group>"; };
-		98FA1F5C0F9EC913F7CAB1E5 /* WalletTrackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WalletTrackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		995973040C9826508744E776 /* CategoryIcon.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryIcon.swift; sourceTree = "<group>"; };
-		A067483E71E61A0EBDF2CDF2 /* DesignSystemSnapshotTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DesignSystemSnapshotTests.swift; sourceTree = "<group>"; };
-		A0A8FBED1619D13C4A9DD2CC /* TagModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TagModel.swift; sourceTree = "<group>"; };
-		A9902503F7C7CAA9811251BF /* ListRowTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListRowTests.swift; sourceTree = "<group>"; };
-		ADDDB5EB47D5A733D8998018 /* WTEmptyState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTEmptyState.swift; sourceTree = "<group>"; };
-		B06AAEC8B0EF85911DFB932A /* CategoryChipTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryChipTests.swift; sourceTree = "<group>"; };
-		B290CEE585194BE4B08843E1 /* ProgressRingTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressRingTests.swift; sourceTree = "<group>"; };
-		C4504CD17D76CDAE59E8F917 /* AccountModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AccountModel.swift; sourceTree = "<group>"; };
-		C667882E69199669B6268E8A /* ProgressRing.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressRing.swift; sourceTree = "<group>"; };
-		C9F559A434BE56A8C3DE8705 /* ToastBannerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ToastBannerTests.swift; sourceTree = "<group>"; };
-		CBFEDAE213719946322FB288 /* WalletTrackLogger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackLogger.swift; sourceTree = "<group>"; };
-		CCEA003474C4332AF87BD3EC /* UIKitHapticsService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UIKitHapticsService.swift; sourceTree = "<group>"; };
-		CE139A0DEFE65CA2D4DAFCC7 /* WTBadge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTBadge.swift; sourceTree = "<group>"; };
-		D7E55509201E941B45A1E2F8 /* UserDefaultsCurrencySettingsStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserDefaultsCurrencySettingsStore.swift; sourceTree = "<group>"; };
-		DBD944F92B4C01E296F037D0 /* ColorTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ColorTokens.swift; sourceTree = "<group>"; };
-		DC839711F2D83B225E417CC5 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		E1A5BA96C4F3AC55E91CD432 /* RadiusTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RadiusTokens.swift; sourceTree = "<group>"; };
-		E2D378B5FE42C8050A933269 /* SwiftDataCategoryAndTagRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataCategoryAndTagRepositoryTests.swift; sourceTree = "<group>"; };
-		E34DF5E10C5609F4E1D42859 /* WalletTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WalletTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		EC94BFB70E3585B238198F3E /* WTBadgeTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTBadgeTests.swift; sourceTree = "<group>"; };
-		EF9A89CB7A3EECAA7DD783F3 /* AmountLabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AmountLabel.swift; sourceTree = "<group>"; };
-		F14C6EB505EE6376378E3AE2 /* SwiftDataAccountRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataAccountRepositoryTests.swift; sourceTree = "<group>"; };
-		F2BBBB90F53ABE6921FD28B3 /* AppDependencies.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
-		F2FF65B060B44C6B223F8007 /* TypographyTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TypographyTokens.swift; sourceTree = "<group>"; };
-		F5769AD62706EB42C5401170 /* ButtonTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonTests.swift; sourceTree = "<group>"; };
-		F5A11C9B7CDB81140F0166CF /* BudgetModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BudgetModel.swift; sourceTree = "<group>"; };
-		FBA1A519D398596553A04D5A /* TransactionModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionModel.swift; sourceTree = "<group>"; };
-		FD790A09E9C2816459E768C5 /* SearchField.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SearchField.swift; sourceTree = "<group>"; };
+		005349C69CECEE0363CFAEB0 /* TransactionRowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionRowView.swift; sourceTree = "<group>"; };
+		053836ECE3065FF402042FBE /* WTEmptyState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTEmptyState.swift; sourceTree = "<group>"; };
+		054FE783027DDA778AD82836 /* ProgressRingTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressRingTests.swift; sourceTree = "<group>"; };
+		082A9543EC8D9163EA62B34F /* ToastBannerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ToastBannerTests.swift; sourceTree = "<group>"; };
+		09E15DFCDC41FE6044E96D2F /* GoalModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GoalModel.swift; sourceTree = "<group>"; };
+		0D21FCA96D6D30DF480ED16C /* SwiftDataTransactionRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataTransactionRepositoryTests.swift; sourceTree = "<group>"; };
+		0E0252C286B3EFEC0DA21B40 /* UserDefaultsCurrencySettingsStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserDefaultsCurrencySettingsStore.swift; sourceTree = "<group>"; };
+		0EE6ED6832975FA8D37A700D /* ToastBanner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ToastBanner.swift; sourceTree = "<group>"; };
+		10B52A9FFFAC21B34C670257 /* ShadowTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShadowTokens.swift; sourceTree = "<group>"; };
+		12214E8E78755ADF722D5F8E /* RadiusTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RadiusTokens.swift; sourceTree = "<group>"; };
+		1B70817FD05820D2A4ED78B4 /* ColorTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ColorTokens.swift; sourceTree = "<group>"; };
+		1CC23125EBD449811ED64B1F /* ListRow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListRow.swift; sourceTree = "<group>"; };
+		21DD8A71DC56275136CC9D43 /* WalletTrackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WalletTrackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		23392125C0B71F6FB22CBDA8 /* SwiftDataRecurringRuleRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataRecurringRuleRepository.swift; sourceTree = "<group>"; };
+		271E597C35D0CA07EFEDC214 /* WalletTrackApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackApp.swift; sourceTree = "<group>"; };
+		381CC9CE914FCD49727A217B /* AppDependencies.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		3A2297FEADBC65253FAC994F /* ReceiptAttachmentStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReceiptAttachmentStore.swift; sourceTree = "<group>"; };
+		42055CF43F9C13EF99138670 /* WalletTrackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WalletTrackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		428C684DA480CCD008CC9233 /* SwiftDataCategoryAndTagRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataCategoryAndTagRepositoryTests.swift; sourceTree = "<group>"; };
+		434E48BC4FF2E71E718C2793 /* TransactionsListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionsListView.swift; sourceTree = "<group>"; };
+		438C783C34A1232868C9B244 /* ModelContainerFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ModelContainerFactory.swift; sourceTree = "<group>"; };
+		47A6B8DB214B9BF45F88814C /* TransactionsViewModelsTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionsViewModelsTests.swift; sourceTree = "<group>"; };
+		4D35A1016657E58E44AA90A2 /* TagModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TagModel.swift; sourceTree = "<group>"; };
+		4DA74D06137E46593AD10D26 /* SwiftDataRecurringAndParsedMessageTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataRecurringAndParsedMessageTests.swift; sourceTree = "<group>"; };
+		4E87485857DB1F4AD2096072 /* SearchFieldTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SearchFieldTests.swift; sourceTree = "<group>"; };
+		51B6BB1B5B0743E4E9A6F3C5 /* SwiftDataCategoryRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataCategoryRepository.swift; sourceTree = "<group>"; };
+		52DD6D2A33122CDDBE2E66F8 /* SecondaryButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SecondaryButton.swift; sourceTree = "<group>"; };
+		582006768413197516B34A89 /* WalletTrackUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackUITests.swift; sourceTree = "<group>"; };
+		5852FDC86C30A00A65D4A0E0 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5F7EDA40B8D14B32354C6D1F /* BudgetModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BudgetModel.swift; sourceTree = "<group>"; };
+		625E2BCD633C79DD68AF622B /* ListRowTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListRowTests.swift; sourceTree = "<group>"; };
+		642AA9F8174F0BF9DFD490C1 /* SwiftDataBudgetAndGoalRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataBudgetAndGoalRepositoryTests.swift; sourceTree = "<group>"; };
+		68E5A4FC2D26116641396804 /* LoadingSkeletonTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadingSkeletonTests.swift; sourceTree = "<group>"; };
+		6E8107A7638F60563FEEAF1B /* CategoryChipTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryChipTests.swift; sourceTree = "<group>"; };
+		6E8DD43D3A3A7B3C90200EC9 /* WalletTrackLogger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackLogger.swift; sourceTree = "<group>"; };
+		6EEBDE4461703A76319009C6 /* AmountLabelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AmountLabelTests.swift; sourceTree = "<group>"; };
+		6F0D7575CEC6B106903FABF1 /* DesignGalleryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DesignGalleryView.swift; sourceTree = "<group>"; };
+		72702C8699A094D80C518304 /* SwiftDataTagRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataTagRepository.swift; sourceTree = "<group>"; };
+		728678C1C7F1D1E660D6207C /* CategoryIconTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryIconTests.swift; sourceTree = "<group>"; };
+		7351C23EACE7D956C344FCEB /* SwiftDataGoalRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataGoalRepository.swift; sourceTree = "<group>"; };
+		744E71CD7A33BF8951FB2040 /* TypographyTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TypographyTokens.swift; sourceTree = "<group>"; };
+		76992DA3CB501C62376A4D63 /* TransactionsListViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionsListViewModel.swift; sourceTree = "<group>"; };
+		865AC361B9740DEA9D27A78E /* WalletTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WalletTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		91190BA37D0FD571D3C1F12E /* SectionHeader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SectionHeader.swift; sourceTree = "<group>"; };
+		9522E66721C894734455568D /* AmountKeypadView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AmountKeypadView.swift; sourceTree = "<group>"; };
+		97710302844D7634E8405E4B /* DesignSystemSnapshotTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DesignSystemSnapshotTests.swift; sourceTree = "<group>"; };
+		9818990ED1FDFA7ADB2223A2 /* SpacingTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpacingTokens.swift; sourceTree = "<group>"; };
+		9C3FF12E2B8FE95D42029037 /* AnimationTokens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AnimationTokens.swift; sourceTree = "<group>"; };
+		9F12C583E64413E74C9FEC73 /* TransactionEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionEditorView.swift; sourceTree = "<group>"; };
+		9FD60DF1BBC7C6341F776298 /* WalletTrackMigrationPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackMigrationPlan.swift; sourceTree = "<group>"; };
+		A064C35F1831CCAF53B598EF /* CategoryChip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryChip.swift; sourceTree = "<group>"; };
+		A2FE4ECFF88348332ADE9EF8 /* LoadingSkeleton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadingSkeleton.swift; sourceTree = "<group>"; };
+		A449D2B7194B60258CBA1FA0 /* TransactionModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionModel.swift; sourceTree = "<group>"; };
+		A46119DC4E573AD622A45607 /* RecurringRuleModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecurringRuleModel.swift; sourceTree = "<group>"; };
+		A59E6DD2B01A5798416CC98D /* WTCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTCard.swift; sourceTree = "<group>"; };
+		A5A18BD681B815AEAF1DA6AC /* WTBadgeTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTBadgeTests.swift; sourceTree = "<group>"; };
+		A779F821653AA33D2F1A7DBD /* CategoryIcon.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryIcon.swift; sourceTree = "<group>"; };
+		A799539AD0727241A3F2CE15 /* SectionHeaderTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SectionHeaderTests.swift; sourceTree = "<group>"; };
+		B5CB677072B3C4847CAB2B94 /* WTCardTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTCardTests.swift; sourceTree = "<group>"; };
+		C5C01701880BD4F221B53489 /* ButtonTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonTests.swift; sourceTree = "<group>"; };
+		CA86F4230C49C25EA7C1B9D3 /* CategoryModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CategoryModel.swift; sourceTree = "<group>"; };
+		CAEEC9AC3017C8251024B440 /* ParsedMessageModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ParsedMessageModel.swift; sourceTree = "<group>"; };
+		CBF9B75F863D47397A5A645F /* TransactionEditorViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionEditorViewModel.swift; sourceTree = "<group>"; };
+		CE04AC0BC6DE258B6976F5C0 /* UIKitHapticsService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UIKitHapticsService.swift; sourceTree = "<group>"; };
+		CE333BE51EBECBC7718EF0A3 /* SearchField.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SearchField.swift; sourceTree = "<group>"; };
+		CFBA7E9950C575D6A07CCC0A /* PrimaryButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		D0D3190F072D9BC31C9EC0D2 /* WTEmptyStateTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTEmptyStateTests.swift; sourceTree = "<group>"; };
+		D1DAEAB9E36C2CEEAB507092 /* WTBadge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WTBadge.swift; sourceTree = "<group>"; };
+		D5367171EC7B4B1F66DABB0F /* SwiftDataAccountRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataAccountRepository.swift; sourceTree = "<group>"; };
+		D6A2AC846B9F4A0CB368E119 /* RootTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		D6E2D054E844FBCC8C460E94 /* WalletTrackSchemaV1.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackSchemaV1.swift; sourceTree = "<group>"; };
+		D986AFD8CFF0BAD257887E45 /* WalletTrackTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WalletTrackTests.swift; sourceTree = "<group>"; };
+		E0DA863ABF35A5370C38680B /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		E2D220662F47D11826E54B6A /* SwiftDataTransactionRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataTransactionRepository.swift; sourceTree = "<group>"; };
+		E97AD5F4ECA4C0BE9B3A400B /* SwiftDataParsedMessageRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataParsedMessageRepository.swift; sourceTree = "<group>"; };
+		EC3F851107B1B7ED0D8F6B70 /* AmountLabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AmountLabel.swift; sourceTree = "<group>"; };
+		F232E02647B70FAE261C2034 /* ProgressRing.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProgressRing.swift; sourceTree = "<group>"; };
+		F28444666A558E419B764174 /* SwiftDataAccountRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataAccountRepositoryTests.swift; sourceTree = "<group>"; };
+		FA4F8CF0F6E9B5AE8AF0E5A0 /* SwiftDataBudgetRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataBudgetRepository.swift; sourceTree = "<group>"; };
+		FFA1F51CD9B4BBBF0950ED33 /* AccountModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AccountModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		14F08B29ACE4271788D7CFC4 /* Frameworks */ = {
+		3D68FE06F3CACCBC92AB9E3D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DB28C45B63AF05321580AB83 /* WalletCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		86F9249CCEF766DB04EBFF96 /* Frameworks */ = {
+		74F9BD3A1EAC573E198BA777 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C501824D394825AB92A33695 /* WalletCore in Frameworks */,
+				0ADF91DF9FBEBC942D274BC8 /* WalletCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E90A48417A73F720863220EC /* Frameworks */ = {
+		BF55F9A0E3E59FF60265F614 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				739BD394AC876117DECA1FB9 /* WalletCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		092CB059285F057C05FC02DE /* iOS */ = {
+		03650755529314243B87AE52 /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				F28444666A558E419B764174 /* SwiftDataAccountRepositoryTests.swift */,
+				642AA9F8174F0BF9DFD490C1 /* SwiftDataBudgetAndGoalRepositoryTests.swift */,
+				428C684DA480CCD008CC9233 /* SwiftDataCategoryAndTagRepositoryTests.swift */,
+				4DA74D06137E46593AD10D26 /* SwiftDataRecurringAndParsedMessageTests.swift */,
+				0D21FCA96D6D30DF480ED16C /* SwiftDataTransactionRepositoryTests.swift */,
 			);
-			name = iOS;
+			name = Data;
+			path = Data;
 			sourceTree = "<group>";
 		};
-		0B4C1808E24F3E42B1026CB5 /* Transactions */ = {
+		2E21EEA9FCE8158E93149866 = {
 			isa = PBXGroup;
 			children = (
+				C82EE08BE6F68B4DCFDD6172 /* Products */,
+				79A6E727812F3179928D5274 /* Frameworks */,
+				C2996A1E3A0CD3ABD3FE919C /* WalletTrack */,
+				EE32A16372750C1B0797AC4C /* WalletTrackTests */,
+				98468F28DD7B15741FB9C657 /* WalletTrackUITests */,
 			);
-			name = Transactions;
-			path = Transactions;
 			sourceTree = "<group>";
 		};
-		3082E7EB2B0AC2F547875D74 /* Schema */ = {
+		4348B8CC3A7955FFE0D0B9AE /* Schema */ = {
 			isa = PBXGroup;
 			children = (
-				3ECFC6D2855A8C809ACC279C /* ModelContainerFactory.swift */,
-				1FB5121739BC6ABA1211DF6A /* WalletTrackMigrationPlan.swift */,
-				31CCA90F3C4AEFE80D6510A5 /* WalletTrackSchemaV1.swift */,
+				438C783C34A1232868C9B244 /* ModelContainerFactory.swift */,
+				9FD60DF1BBC7C6341F776298 /* WalletTrackMigrationPlan.swift */,
+				D6E2D054E844FBCC8C460E94 /* WalletTrackSchemaV1.swift */,
 			);
 			name = Schema;
 			path = Schema;
 			sourceTree = "<group>";
 		};
-		32A8C7946568E075855F7EE8 /* Products */ = {
+		490ADD0DB87FD930DA964663 /* Transactions */ = {
 			isa = PBXGroup;
 			children = (
-				E34DF5E10C5609F4E1D42859 /* WalletTrack.app */,
-				98FA1F5C0F9EC913F7CAB1E5 /* WalletTrackTests.xctest */,
-				1FE65B91393A1788C9FB5581 /* WalletTrackUITests.xctest */,
+				47A6B8DB214B9BF45F88814C /* TransactionsViewModelsTests.swift */,
 			);
-			name = Products;
+			name = Transactions;
+			path = Transactions;
 			sourceTree = "<group>";
 		};
-		35FDC05A20878E491C651CC6 /* Analytics */ = {
+		53976828DB8255F4FC2D1579 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9522E66721C894734455568D /* AmountKeypadView.swift */,
+				9F12C583E64413E74C9FEC73 /* TransactionEditorView.swift */,
+				005349C69CECEE0363CFAEB0 /* TransactionRowView.swift */,
+				434E48BC4FF2E71E718C2793 /* TransactionsListView.swift */,
+			);
+			name = Views;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5E1234A311D64D35CC4219C3 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				EC3F851107B1B7ED0D8F6B70 /* AmountLabel.swift */,
+				A064C35F1831CCAF53B598EF /* CategoryChip.swift */,
+				A779F821653AA33D2F1A7DBD /* CategoryIcon.swift */,
+				1CC23125EBD449811ED64B1F /* ListRow.swift */,
+				A2FE4ECFF88348332ADE9EF8 /* LoadingSkeleton.swift */,
+				CFBA7E9950C575D6A07CCC0A /* PrimaryButton.swift */,
+				F232E02647B70FAE261C2034 /* ProgressRing.swift */,
+				CE333BE51EBECBC7718EF0A3 /* SearchField.swift */,
+				52DD6D2A33122CDDBE2E66F8 /* SecondaryButton.swift */,
+				91190BA37D0FD571D3C1F12E /* SectionHeader.swift */,
+				0EE6ED6832975FA8D37A700D /* ToastBanner.swift */,
+				D1DAEAB9E36C2CEEAB507092 /* WTBadge.swift */,
+				A59E6DD2B01A5798416CC98D /* WTCard.swift */,
+				053836ECE3065FF402042FBE /* WTEmptyState.swift */,
+			);
+			name = Components;
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6920A5AC10343C82FADA70C3 /* Analytics */ = {
 			isa = PBXGroup;
 			children = (
 			);
@@ -243,49 +301,122 @@
 			path = Analytics;
 			sourceTree = "<group>";
 		};
-		43FA2298457915634F16D8DE /* Resources */ = {
+		6D4E41E9C3982467A7CA6E32 /* DesignSystem */ = {
 			isa = PBXGroup;
 			children = (
-				DC839711F2D83B225E417CC5 /* Assets.xcassets */,
-				42E35F4F49F831659C8A4E99 /* Localizable.xcstrings */,
+				6EEBDE4461703A76319009C6 /* AmountLabelTests.swift */,
+				C5C01701880BD4F221B53489 /* ButtonTests.swift */,
+				6E8107A7638F60563FEEAF1B /* CategoryChipTests.swift */,
+				728678C1C7F1D1E660D6207C /* CategoryIconTests.swift */,
+				97710302844D7634E8405E4B /* DesignSystemSnapshotTests.swift */,
+				625E2BCD633C79DD68AF622B /* ListRowTests.swift */,
+				68E5A4FC2D26116641396804 /* LoadingSkeletonTests.swift */,
+				054FE783027DDA778AD82836 /* ProgressRingTests.swift */,
+				4E87485857DB1F4AD2096072 /* SearchFieldTests.swift */,
+				A799539AD0727241A3F2CE15 /* SectionHeaderTests.swift */,
+				082A9543EC8D9163EA62B34F /* ToastBannerTests.swift */,
+				A5A18BD681B815AEAF1DA6AC /* WTBadgeTests.swift */,
+				B5CB677072B3C4847CAB2B94 /* WTCardTests.swift */,
+				D0D3190F072D9BC31C9EC0D2 /* WTEmptyStateTests.swift */,
 			);
-			name = Resources;
-			path = Resources;
+			name = DesignSystem;
+			path = DesignSystem;
 			sourceTree = "<group>";
 		};
-		485B6EDF9B384009814EEEC9 = {
+		74E2EBDE1210D049FB6BFA64 /* Data */ = {
 			isa = PBXGroup;
 			children = (
-				32A8C7946568E075855F7EE8 /* Products */,
-				6BAD41E23AE3AEFE20C05510 /* Frameworks */,
-				F57B35C5B04008C6E09935B3 /* WalletTrack */,
-				E4081EBA8CB2A62131B1E981 /* WalletTrackTests */,
-				7EE894C8EA1B3395A1F8432C /* WalletTrackUITests */,
-			);
-			sourceTree = "<group>";
-		};
-		6368724EB85E757E707687FC /* Data */ = {
-			isa = PBXGroup;
-			children = (
-				F14C6EB505EE6376378E3AE2 /* SwiftDataAccountRepositoryTests.swift */,
-				6E1326C925B3BB85D21BADCA /* SwiftDataBudgetAndGoalRepositoryTests.swift */,
-				E2D378B5FE42C8050A933269 /* SwiftDataCategoryAndTagRepositoryTests.swift */,
-				937CFB6312E0D7F46A3319C6 /* SwiftDataRecurringAndParsedMessageTests.swift */,
-				7A22B8F1B307B9C2022C1EAE /* SwiftDataTransactionRepositoryTests.swift */,
+				FB073A246690A1F8D825167A /* Models */,
+				F37E7112566E3304AB1DE2F4 /* Repositories */,
+				4348B8CC3A7955FFE0D0B9AE /* Schema */,
+				0E0252C286B3EFEC0DA21B40 /* UserDefaultsCurrencySettingsStore.swift */,
 			);
 			name = Data;
 			path = Data;
 			sourceTree = "<group>";
 		};
-		6BAD41E23AE3AEFE20C05510 /* Frameworks */ = {
+		79A6E727812F3179928D5274 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				092CB059285F057C05FC02DE /* iOS */,
+				B149FF4FB06DB01615CCED11 /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		6C28344269850FA138B5F593 /* Wallets */ = {
+		814A2BE1A2FD17A15214E1B8 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				6920A5AC10343C82FADA70C3 /* Analytics */,
+				BC7340B709FEFE5079D5C7BF /* Budgets */,
+				B6306891BFE7CFBB69D70A6D /* Settings */,
+				D0AF85D48C783196FEC4ED22 /* Transactions */,
+				A560C197D695DDF27838C7AF /* Wallets */,
+			);
+			name = Features;
+			path = Features;
+			sourceTree = "<group>";
+		};
+		83CEF662D04B0A5B85F1377A /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				6E8DD43D3A3A7B3C90200EC9 /* WalletTrackLogger.swift */,
+			);
+			name = Logging;
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		88A2F3F8200D1161243A8F4C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3A2297FEADBC65253FAC994F /* ReceiptAttachmentStore.swift */,
+			);
+			name = Services;
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8A516040A45C0624B0332D55 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5852FDC86C30A00A65D4A0E0 /* Assets.xcassets */,
+				E0DA863ABF35A5370C38680B /* Localizable.xcstrings */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8D7D2FB8018F3D5A5F098BCE /* Gallery */ = {
+			isa = PBXGroup;
+			children = (
+				6F0D7575CEC6B106903FABF1 /* DesignGalleryView.swift */,
+			);
+			name = Gallery;
+			path = Gallery;
+			sourceTree = "<group>";
+		};
+		98468F28DD7B15741FB9C657 /* WalletTrackUITests */ = {
+			isa = PBXGroup;
+			children = (
+				582006768413197516B34A89 /* WalletTrackUITests.swift */,
+			);
+			name = WalletTrackUITests;
+			path = WalletTrackUITests;
+			sourceTree = "<group>";
+		};
+		9C5EC870E2F7D299536A35EE /* Tokens */ = {
+			isa = PBXGroup;
+			children = (
+				9C3FF12E2B8FE95D42029037 /* AnimationTokens.swift */,
+				1B70817FD05820D2A4ED78B4 /* ColorTokens.swift */,
+				12214E8E78755ADF722D5F8E /* RadiusTokens.swift */,
+				10B52A9FFFAC21B34C670257 /* ShadowTokens.swift */,
+				9818990ED1FDFA7ADB2223A2 /* SpacingTokens.swift */,
+				744E71CD7A33BF8951FB2040 /* TypographyTokens.swift */,
+			);
+			name = Tokens;
+			path = Tokens;
+			sourceTree = "<group>";
+		};
+		A560C197D695DDF27838C7AF /* Wallets */ = {
 			isa = PBXGroup;
 			children = (
 			);
@@ -293,7 +424,25 @@
 			path = Wallets;
 			sourceTree = "<group>";
 		};
-		742BDFB5AD7208DD257A1EF7 /* Settings */ = {
+		AB371FC06D72E996353C367F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				381CC9CE914FCD49727A217B /* AppDependencies.swift */,
+				D6A2AC846B9F4A0CB368E119 /* RootTabView.swift */,
+				271E597C35D0CA07EFEDC214 /* WalletTrackApp.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		B149FF4FB06DB01615CCED11 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		B6306891BFE7CFBB69D70A6D /* Settings */ = {
 			isa = PBXGroup;
 			children = (
 			);
@@ -301,169 +450,7 @@
 			path = Settings;
 			sourceTree = "<group>";
 		};
-		79E18AEFDDA6C7838698EBC8 /* Core */ = {
-			isa = PBXGroup;
-			children = (
-				F67A0EEBF98DF64339EB4862 /* Data */,
-				8769C26EE6202558FFC4B540 /* DesignSystem */,
-				A6AE77114B3E373AFCCAD268 /* Logging */,
-			);
-			name = Core;
-			path = Core;
-			sourceTree = "<group>";
-		};
-		7EE894C8EA1B3395A1F8432C /* WalletTrackUITests */ = {
-			isa = PBXGroup;
-			children = (
-				6916DE532BD88F09CEED244C /* WalletTrackUITests.swift */,
-			);
-			name = WalletTrackUITests;
-			path = WalletTrackUITests;
-			sourceTree = "<group>";
-		};
-		8769C26EE6202558FFC4B540 /* DesignSystem */ = {
-			isa = PBXGroup;
-			children = (
-				F9D532A6B8385AA44BDBCD10 /* Components */,
-				B20A79ED7C9DE233F1F3A03C /* Gallery */,
-				CEEE8C995C7F67F9B99E8B19 /* Haptics */,
-				CBF77AF3D16DC92756BD7F90 /* Tokens */,
-			);
-			name = DesignSystem;
-			path = DesignSystem;
-			sourceTree = "<group>";
-		};
-		91A82C6D95305A5A1D26D6EC /* App */ = {
-			isa = PBXGroup;
-			children = (
-				F2BBBB90F53ABE6921FD28B3 /* AppDependencies.swift */,
-				1F2CF6068368A93ABC602332 /* RootTabView.swift */,
-				566E2047A0C9E46F187C8DDA /* WalletTrackApp.swift */,
-			);
-			name = App;
-			path = App;
-			sourceTree = "<group>";
-		};
-		9A5F77AF70CBBE43A3F3E11E /* Repositories */ = {
-			isa = PBXGroup;
-			children = (
-				3C3CDF2088ADA3C22A5CC98B /* SwiftDataAccountRepository.swift */,
-				425F2A8CFF4AF0464123B0C2 /* SwiftDataBudgetRepository.swift */,
-				400600FCCBB0207C3DD9184D /* SwiftDataCategoryRepository.swift */,
-				06840160454F1E750398A19D /* SwiftDataGoalRepository.swift */,
-				01C9ABB76C5DF43D64E106C2 /* SwiftDataParsedMessageRepository.swift */,
-				720277F2EC82A27EC3A18365 /* SwiftDataRecurringRuleRepository.swift */,
-				3077B2FB02854A32CEBEE70D /* SwiftDataTagRepository.swift */,
-				79BD21536FE44E83A71C8195 /* SwiftDataTransactionRepository.swift */,
-			);
-			name = Repositories;
-			path = Repositories;
-			sourceTree = "<group>";
-		};
-		9C861F603DA7080AD3BBD4AC /* Features */ = {
-			isa = PBXGroup;
-			children = (
-				35FDC05A20878E491C651CC6 /* Analytics */,
-				E8B7803C1AD089A5647B22B5 /* Budgets */,
-				742BDFB5AD7208DD257A1EF7 /* Settings */,
-				0B4C1808E24F3E42B1026CB5 /* Transactions */,
-				6C28344269850FA138B5F593 /* Wallets */,
-			);
-			name = Features;
-			path = Features;
-			sourceTree = "<group>";
-		};
-		9C9D4A811600DD609696D23C /* DesignSystem */ = {
-			isa = PBXGroup;
-			children = (
-				081F41ADE1C955FCC42521CC /* AmountLabelTests.swift */,
-				F5769AD62706EB42C5401170 /* ButtonTests.swift */,
-				B06AAEC8B0EF85911DFB932A /* CategoryChipTests.swift */,
-				29F026343CD86469AB1626D5 /* CategoryIconTests.swift */,
-				A067483E71E61A0EBDF2CDF2 /* DesignSystemSnapshotTests.swift */,
-				A9902503F7C7CAA9811251BF /* ListRowTests.swift */,
-				104EE57FBBC4EE91B92DCD18 /* LoadingSkeletonTests.swift */,
-				B290CEE585194BE4B08843E1 /* ProgressRingTests.swift */,
-				5F04D525CD84A583FD3A5991 /* SearchFieldTests.swift */,
-				3D0C3C5B5D7F1AEA3D645974 /* SectionHeaderTests.swift */,
-				C9F559A434BE56A8C3DE8705 /* ToastBannerTests.swift */,
-				EC94BFB70E3585B238198F3E /* WTBadgeTests.swift */,
-				8C3C8E55AB52220E6A5B6980 /* WTCardTests.swift */,
-				75B873E76E763BEA05F528A0 /* WTEmptyStateTests.swift */,
-			);
-			name = DesignSystem;
-			path = DesignSystem;
-			sourceTree = "<group>";
-		};
-		A6AE77114B3E373AFCCAD268 /* Logging */ = {
-			isa = PBXGroup;
-			children = (
-				CBFEDAE213719946322FB288 /* WalletTrackLogger.swift */,
-			);
-			name = Logging;
-			path = Logging;
-			sourceTree = "<group>";
-		};
-		B20A79ED7C9DE233F1F3A03C /* Gallery */ = {
-			isa = PBXGroup;
-			children = (
-				42A22F0DB203643EC9AF18CA /* DesignGalleryView.swift */,
-			);
-			name = Gallery;
-			path = Gallery;
-			sourceTree = "<group>";
-		};
-		B7F39F0F817DFBFDFF3BF1ED /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				C4504CD17D76CDAE59E8F917 /* AccountModel.swift */,
-				F5A11C9B7CDB81140F0166CF /* BudgetModel.swift */,
-				480879E5EE9BE63C8980ED1F /* CategoryModel.swift */,
-				790612C8A2E6F7FC0E9CFB5C /* GoalModel.swift */,
-				0F94FCF9A558EFDC88BBAAAE /* ParsedMessageModel.swift */,
-				72156365C63516F164E7C422 /* RecurringRuleModel.swift */,
-				A0A8FBED1619D13C4A9DD2CC /* TagModel.swift */,
-				FBA1A519D398596553A04D5A /* TransactionModel.swift */,
-			);
-			name = Models;
-			path = Models;
-			sourceTree = "<group>";
-		};
-		CBF77AF3D16DC92756BD7F90 /* Tokens */ = {
-			isa = PBXGroup;
-			children = (
-				118A5057ADE28013639DCFD6 /* AnimationTokens.swift */,
-				DBD944F92B4C01E296F037D0 /* ColorTokens.swift */,
-				E1A5BA96C4F3AC55E91CD432 /* RadiusTokens.swift */,
-				91C3AF441956E208CDE5413B /* ShadowTokens.swift */,
-				42D312AE5F28D7A4C8A0E6E0 /* SpacingTokens.swift */,
-				F2FF65B060B44C6B223F8007 /* TypographyTokens.swift */,
-			);
-			name = Tokens;
-			path = Tokens;
-			sourceTree = "<group>";
-		};
-		CEEE8C995C7F67F9B99E8B19 /* Haptics */ = {
-			isa = PBXGroup;
-			children = (
-				CCEA003474C4332AF87BD3EC /* UIKitHapticsService.swift */,
-			);
-			name = Haptics;
-			path = Haptics;
-			sourceTree = "<group>";
-		};
-		E4081EBA8CB2A62131B1E981 /* WalletTrackTests */ = {
-			isa = PBXGroup;
-			children = (
-				6368724EB85E757E707687FC /* Data */,
-				9C9D4A811600DD609696D23C /* DesignSystem */,
-				2C097F05F2F4493915543EA3 /* WalletTrackTests.swift */,
-			);
-			name = WalletTrackTests;
-			path = WalletTrackTests;
-			sourceTree = "<group>";
-		};
-		E8B7803C1AD089A5647B22B5 /* Budgets */ = {
+		BC7340B709FEFE5079D5C7BF /* Budgets */ = {
 			isa = PBXGroup;
 			children = (
 			);
@@ -471,62 +458,174 @@
 			path = Budgets;
 			sourceTree = "<group>";
 		};
-		F57B35C5B04008C6E09935B3 /* WalletTrack */ = {
+		C2996A1E3A0CD3ABD3FE919C /* WalletTrack */ = {
 			isa = PBXGroup;
 			children = (
-				91A82C6D95305A5A1D26D6EC /* App */,
-				79E18AEFDDA6C7838698EBC8 /* Core */,
-				9C861F603DA7080AD3BBD4AC /* Features */,
-				43FA2298457915634F16D8DE /* Resources */,
+				AB371FC06D72E996353C367F /* App */,
+				F5BE524CB41B3868EA935DBC /* Core */,
+				814A2BE1A2FD17A15214E1B8 /* Features */,
+				8A516040A45C0624B0332D55 /* Resources */,
 			);
 			name = WalletTrack;
 			path = WalletTrack;
 			sourceTree = "<group>";
 		};
-		F67A0EEBF98DF64339EB4862 /* Data */ = {
+		C5AA0C14E2D4EF87F5F1EE72 /* Haptics */ = {
 			isa = PBXGroup;
 			children = (
-				B7F39F0F817DFBFDFF3BF1ED /* Models */,
-				9A5F77AF70CBBE43A3F3E11E /* Repositories */,
-				3082E7EB2B0AC2F547875D74 /* Schema */,
-				D7E55509201E941B45A1E2F8 /* UserDefaultsCurrencySettingsStore.swift */,
+				CE04AC0BC6DE258B6976F5C0 /* UIKitHapticsService.swift */,
 			);
-			name = Data;
-			path = Data;
+			name = Haptics;
+			path = Haptics;
 			sourceTree = "<group>";
 		};
-		F9D532A6B8385AA44BDBCD10 /* Components */ = {
+		C82EE08BE6F68B4DCFDD6172 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				EF9A89CB7A3EECAA7DD783F3 /* AmountLabel.swift */,
-				554820091623D4857B713837 /* CategoryChip.swift */,
-				995973040C9826508744E776 /* CategoryIcon.swift */,
-				318A33CADA8B2310BA631829 /* ListRow.swift */,
-				5E67DC5C41F5BB5BD5A30ADC /* LoadingSkeleton.swift */,
-				2E1240FB2BCE310CB66445B6 /* PrimaryButton.swift */,
-				C667882E69199669B6268E8A /* ProgressRing.swift */,
-				FD790A09E9C2816459E768C5 /* SearchField.swift */,
-				42C8D44BA5C8220D5C98F5C2 /* SecondaryButton.swift */,
-				800050C0FCB179CC9B5A062A /* SectionHeader.swift */,
-				78B45215E60021A0979C16EC /* ToastBanner.swift */,
-				CE139A0DEFE65CA2D4DAFCC7 /* WTBadge.swift */,
-				70CE8FDA86762AA9781F143A /* WTCard.swift */,
-				ADDDB5EB47D5A733D8998018 /* WTEmptyState.swift */,
+				865AC361B9740DEA9D27A78E /* WalletTrack.app */,
+				21DD8A71DC56275136CC9D43 /* WalletTrackTests.xctest */,
+				42055CF43F9C13EF99138670 /* WalletTrackUITests.xctest */,
 			);
-			name = Components;
-			path = Components;
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D0AF85D48C783196FEC4ED22 /* Transactions */ = {
+			isa = PBXGroup;
+			children = (
+				88A2F3F8200D1161243A8F4C /* Services */,
+				FF055F663EB07AA092C7FACD /* ViewModels */,
+				53976828DB8255F4FC2D1579 /* Views */,
+			);
+			name = Transactions;
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		D59896EF7211091C97AEBE7A /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				5E1234A311D64D35CC4219C3 /* Components */,
+				8D7D2FB8018F3D5A5F098BCE /* Gallery */,
+				C5AA0C14E2D4EF87F5F1EE72 /* Haptics */,
+				9C5EC870E2F7D299536A35EE /* Tokens */,
+			);
+			name = DesignSystem;
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		EE32A16372750C1B0797AC4C /* WalletTrackTests */ = {
+			isa = PBXGroup;
+			children = (
+				03650755529314243B87AE52 /* Data */,
+				6D4E41E9C3982467A7CA6E32 /* DesignSystem */,
+				490ADD0DB87FD930DA964663 /* Transactions */,
+				D986AFD8CFF0BAD257887E45 /* WalletTrackTests.swift */,
+			);
+			name = WalletTrackTests;
+			path = WalletTrackTests;
+			sourceTree = "<group>";
+		};
+		F37E7112566E3304AB1DE2F4 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				D5367171EC7B4B1F66DABB0F /* SwiftDataAccountRepository.swift */,
+				FA4F8CF0F6E9B5AE8AF0E5A0 /* SwiftDataBudgetRepository.swift */,
+				51B6BB1B5B0743E4E9A6F3C5 /* SwiftDataCategoryRepository.swift */,
+				7351C23EACE7D956C344FCEB /* SwiftDataGoalRepository.swift */,
+				E97AD5F4ECA4C0BE9B3A400B /* SwiftDataParsedMessageRepository.swift */,
+				23392125C0B71F6FB22CBDA8 /* SwiftDataRecurringRuleRepository.swift */,
+				72702C8699A094D80C518304 /* SwiftDataTagRepository.swift */,
+				E2D220662F47D11826E54B6A /* SwiftDataTransactionRepository.swift */,
+			);
+			name = Repositories;
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		F5BE524CB41B3868EA935DBC /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				74E2EBDE1210D049FB6BFA64 /* Data */,
+				D59896EF7211091C97AEBE7A /* DesignSystem */,
+				83CEF662D04B0A5B85F1377A /* Logging */,
+			);
+			name = Core;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		FB073A246690A1F8D825167A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FFA1F51CD9B4BBBF0950ED33 /* AccountModel.swift */,
+				5F7EDA40B8D14B32354C6D1F /* BudgetModel.swift */,
+				CA86F4230C49C25EA7C1B9D3 /* CategoryModel.swift */,
+				09E15DFCDC41FE6044E96D2F /* GoalModel.swift */,
+				CAEEC9AC3017C8251024B440 /* ParsedMessageModel.swift */,
+				A46119DC4E573AD622A45607 /* RecurringRuleModel.swift */,
+				4D35A1016657E58E44AA90A2 /* TagModel.swift */,
+				A449D2B7194B60258CBA1FA0 /* TransactionModel.swift */,
+			);
+			name = Models;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FF055F663EB07AA092C7FACD /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				CBF9B75F863D47397A5A645F /* TransactionEditorViewModel.swift */,
+				76992DA3CB501C62376A4D63 /* TransactionsListViewModel.swift */,
+			);
+			name = ViewModels;
+			path = ViewModels;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		273A0213ECEDBA9E07B709B1 /* WalletTrack */ = {
+		99CD85556BE4056DA5177EAC /* WalletTrackUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 28FDED4CA7FC38622EAB2F02 /* Build configuration list for PBXNativeTarget "WalletTrack" */;
+			buildConfigurationList = FA1469A19F81DB1D64F604B2 /* Build configuration list for PBXNativeTarget "WalletTrackUITests" */;
 			buildPhases = (
-				0EEB8550F4B696ECE25A8E31 /* Sources */,
-				86F9249CCEF766DB04EBFF96 /* Frameworks */,
-				E10CC43215897AB50615E498 /* Resources */,
+				C4DD3828DEB5DAC878FD20DD /* Sources */,
+				3D68FE06F3CACCBC92AB9E3D /* Frameworks */,
+				F6A1116EB3A107D0E5579E0C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F03DB9941D9A390454278EC7 /* PBXTargetDependency */,
+			);
+			name = WalletTrackUITests;
+			productName = WalletTrackUITests;
+			productReference = 42055CF43F9C13EF99138670 /* WalletTrackUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B42091B377D11FD7701B7BD1 /* WalletTrackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57DBDD1CC9564E8A51D28D2D /* Build configuration list for PBXNativeTarget "WalletTrackTests" */;
+			buildPhases = (
+				43430D7A52FB10751101ABEB /* Sources */,
+				74F9BD3A1EAC573E198BA777 /* Frameworks */,
+				937F6D57CFA44BEFB0CA1B77 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				427C28AFB7DB88E0423E0CCF /* PBXTargetDependency */,
+			);
+			name = WalletTrackTests;
+			packageProductDependencies = (
+				9BC76A1953B89B582575287D /* WalletCore */,
+			);
+			productName = WalletTrackTests;
+			productReference = 21DD8A71DC56275136CC9D43 /* WalletTrackTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CB457E57934F9109DBF01555 /* WalletTrack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 354B6D8CD0186EA7CA0766B8 /* Build configuration list for PBXNativeTarget "WalletTrack" */;
+			buildPhases = (
+				8594922065398F8E762F4129 /* Sources */,
+				BF55F9A0E3E59FF60265F614 /* Frameworks */,
+				11D4AEB01C63FFE14C96C795 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -534,61 +633,22 @@
 			);
 			name = WalletTrack;
 			packageProductDependencies = (
-				73183DD4B6552674AFBCEB84 /* WalletCore */,
+				C2D383720DB9EE9316A65D67 /* WalletCore */,
 			);
 			productName = WalletTrack;
-			productReference = E34DF5E10C5609F4E1D42859 /* WalletTrack.app */;
+			productReference = 865AC361B9740DEA9D27A78E /* WalletTrack.app */;
 			productType = "com.apple.product-type.application";
-		};
-		83961D2ADCFE2A6FAE5E1F5F /* WalletTrackTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = F1F95D856B29446502A502FE /* Build configuration list for PBXNativeTarget "WalletTrackTests" */;
-			buildPhases = (
-				DE2F5C5D606EACB5C6915F5A /* Sources */,
-				14F08B29ACE4271788D7CFC4 /* Frameworks */,
-				C58918DEB6753802B697E6E6 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				60C08BF18484419866B38A3F /* PBXTargetDependency */,
-			);
-			name = WalletTrackTests;
-			packageProductDependencies = (
-				16B594BA29A84C106C9DEA32 /* WalletCore */,
-			);
-			productName = WalletTrackTests;
-			productReference = 98FA1F5C0F9EC913F7CAB1E5 /* WalletTrackTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		847C3C9D07D67F72C9B06411 /* WalletTrackUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = F15CEDAEB8B73EC22E1756EB /* Build configuration list for PBXNativeTarget "WalletTrackUITests" */;
-			buildPhases = (
-				55BEB78B7F3D9A499864E871 /* Sources */,
-				E90A48417A73F720863220EC /* Frameworks */,
-				216CCF3FD6CA16E3FCBFBDCE /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				B57E7EBC454A7DBBAC116652 /* PBXTargetDependency */,
-			);
-			name = WalletTrackUITests;
-			productName = WalletTrackUITests;
-			productReference = 1FE65B91393A1788C9FB5581 /* WalletTrackUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		BC189359119A5C48C12FB679 /* Project object */ = {
+		167AFF1AA0E7EA5AF3A30181 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 			};
-			buildConfigurationList = 193B6565A89080B396B04D58 /* Build configuration list for PBXProject "WalletTrack" */;
+			buildConfigurationList = 5CDE08D82BBA677364B1C38E /* Build configuration list for PBXProject "WalletTrack" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -596,157 +656,323 @@
 				en,
 				Base,
 			);
-			mainGroup = 485B6EDF9B384009814EEEC9;
+			mainGroup = 2E21EEA9FCE8158E93149866;
 			minimizedProjectReferenceProxies = 0;
 			packageReferences = (
-				8516A8D4779709202FD11956 /* XCLocalSwiftPackageReference "WalletCore" */,
+				6E7C9C1DA8E4AB3118421510 /* XCLocalSwiftPackageReference "WalletCore" */,
 			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 32A8C7946568E075855F7EE8 /* Products */;
+			productRefGroup = C82EE08BE6F68B4DCFDD6172 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				273A0213ECEDBA9E07B709B1 /* WalletTrack */,
-				83961D2ADCFE2A6FAE5E1F5F /* WalletTrackTests */,
-				847C3C9D07D67F72C9B06411 /* WalletTrackUITests */,
+				CB457E57934F9109DBF01555 /* WalletTrack */,
+				B42091B377D11FD7701B7BD1 /* WalletTrackTests */,
+				99CD85556BE4056DA5177EAC /* WalletTrackUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		216CCF3FD6CA16E3FCBFBDCE /* Resources */ = {
+		11D4AEB01C63FFE14C96C795 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9D09B9E93B1F177A52FEAF4B /* Assets.xcassets in Resources */,
+				39C39A4D0C5F79CE0B80D1CF /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		937F6D57CFA44BEFB0CA1B77 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C58918DEB6753802B697E6E6 /* Resources */ = {
+		F6A1116EB3A107D0E5579E0C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		E10CC43215897AB50615E498 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				C1662F8F269DB947F7E5FC3B /* Assets.xcassets in Resources */,
-				1A9E7FCD308EB5EC6C6D84DB /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		0EEB8550F4B696ECE25A8E31 /* Sources */ = {
+		43430D7A52FB10751101ABEB /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A5B08B5D3D4965E7161C779D /* AppDependencies.swift in Sources */,
-				C4E48A5C585DA60722E3B5AA /* RootTabView.swift in Sources */,
-				90AEDFEAD42BB58611080CF4 /* WalletTrackApp.swift in Sources */,
-				D45DC249542978B27797B138 /* AccountModel.swift in Sources */,
-				CF06A05546433C49188AC0A6 /* BudgetModel.swift in Sources */,
-				8E84265E4C0485507818741F /* CategoryModel.swift in Sources */,
-				B5E85420266997820EE72164 /* GoalModel.swift in Sources */,
-				7FAEC85304C5FE7072C2CE7A /* ParsedMessageModel.swift in Sources */,
-				F9546FBCE67914E1F4617D30 /* RecurringRuleModel.swift in Sources */,
-				53B83BDA7408DBE1383CC568 /* TagModel.swift in Sources */,
-				16FCFBA148D97E010D11E2FF /* TransactionModel.swift in Sources */,
-				6B67134E5D7B6AA5E47FE71B /* SwiftDataAccountRepository.swift in Sources */,
-				148388D28B9FDCFEC68946D7 /* SwiftDataBudgetRepository.swift in Sources */,
-				76C7087D0ACA471054D83E6F /* SwiftDataCategoryRepository.swift in Sources */,
-				5E2382B7B2406C241464651E /* SwiftDataGoalRepository.swift in Sources */,
-				9EC40DAC4F1E057CEAB21A20 /* SwiftDataParsedMessageRepository.swift in Sources */,
-				656DA6C260474346FD6B946B /* SwiftDataRecurringRuleRepository.swift in Sources */,
-				AB1D3CEF52D4FC197B96DCA8 /* SwiftDataTagRepository.swift in Sources */,
-				9B5B66B8753F203F9CEFC7E8 /* SwiftDataTransactionRepository.swift in Sources */,
-				B6BFF04F562BCD4C99986893 /* ModelContainerFactory.swift in Sources */,
-				1B6763EB578D7D20ECD177FC /* WalletTrackMigrationPlan.swift in Sources */,
-				41B5A36F073598BC3F367A68 /* WalletTrackSchemaV1.swift in Sources */,
-				B0C945CA64F0EC9A74C28BA0 /* UserDefaultsCurrencySettingsStore.swift in Sources */,
-				46C727AA044697FFC1B23265 /* AmountLabel.swift in Sources */,
-				A1160957C202F60FB0A40088 /* CategoryChip.swift in Sources */,
-				C5F514D7143AE3FB24CA36AD /* CategoryIcon.swift in Sources */,
-				FE4C05F23D6486264E9EEB33 /* ListRow.swift in Sources */,
-				6F13175AA68988091EE2A24F /* LoadingSkeleton.swift in Sources */,
-				76647C241A50B5FAD3CA23A4 /* PrimaryButton.swift in Sources */,
-				85C2B0579508B79D0FB46A07 /* ProgressRing.swift in Sources */,
-				7E59B9839309BEAAA67E607C /* SearchField.swift in Sources */,
-				635C4666193A9C3DAEC99AA3 /* SecondaryButton.swift in Sources */,
-				82BCED0087DC312F4E8FA940 /* SectionHeader.swift in Sources */,
-				6D2A93ED4F15F29E41D7C831 /* ToastBanner.swift in Sources */,
-				737D724B48C00E0BE5144DCB /* WTBadge.swift in Sources */,
-				85C1F225A7266FD486F13D23 /* WTCard.swift in Sources */,
-				9DF4B9A4D5703B582C96748B /* WTEmptyState.swift in Sources */,
-				0B287D1BB0EB4BE8B7CBA9DD /* DesignGalleryView.swift in Sources */,
-				70D2439BA3835234BB21A25A /* UIKitHapticsService.swift in Sources */,
-				19885DFE421FA4B6AED9A2F2 /* AnimationTokens.swift in Sources */,
-				E949EE5284383FE732CB28A9 /* ColorTokens.swift in Sources */,
-				2536BFE33978F7EDBAA33CC5 /* RadiusTokens.swift in Sources */,
-				2F74182E08E25D911F9C77CD /* ShadowTokens.swift in Sources */,
-				27C03ED04ED371E53DE86855 /* SpacingTokens.swift in Sources */,
-				FA0AA2F34F665DD306FE3048 /* TypographyTokens.swift in Sources */,
-				CD0118E146439B761A0CDA46 /* WalletTrackLogger.swift in Sources */,
+				1AFE4C50C7A58A30B8196C43 /* SwiftDataAccountRepositoryTests.swift in Sources */,
+				53C9265B076B7B631C4126D2 /* SwiftDataBudgetAndGoalRepositoryTests.swift in Sources */,
+				DE8D92D6DC2B32C5936AA192 /* SwiftDataCategoryAndTagRepositoryTests.swift in Sources */,
+				1160377E0439BBC593F323C2 /* SwiftDataRecurringAndParsedMessageTests.swift in Sources */,
+				CCD25FAE4FAAD98DC3D7710C /* SwiftDataTransactionRepositoryTests.swift in Sources */,
+				A990BE5DF15FD7F99E4FBFE2 /* AmountLabelTests.swift in Sources */,
+				50AFA8373C84D3DB534D27EC /* ButtonTests.swift in Sources */,
+				67C783AAE34AB7DA33935E28 /* CategoryChipTests.swift in Sources */,
+				B52D19C9FA25C2FA94D331C3 /* CategoryIconTests.swift in Sources */,
+				11BE837E4C65C32A4322704F /* DesignSystemSnapshotTests.swift in Sources */,
+				758869E161708AE7622F799F /* ListRowTests.swift in Sources */,
+				AC0AE51236AD3215C68616A5 /* LoadingSkeletonTests.swift in Sources */,
+				CE50587E03C5FAF9503DCCA6 /* ProgressRingTests.swift in Sources */,
+				47666A8B0C5E2B9B82DEC1D3 /* SearchFieldTests.swift in Sources */,
+				4B5C0770C242475F591997E3 /* SectionHeaderTests.swift in Sources */,
+				1D9E70D683804E012E04CC97 /* ToastBannerTests.swift in Sources */,
+				2D6E9CB1FC334D4FFA10333B /* WTBadgeTests.swift in Sources */,
+				FC8865C1C3FC9F5DDEA31A29 /* WTCardTests.swift in Sources */,
+				B40B4A19A6DD9D615D6EB19C /* WTEmptyStateTests.swift in Sources */,
+				DE2BB2F4E172E5CE7A859320 /* TransactionsViewModelsTests.swift in Sources */,
+				E945B199DCDF6C38878DDD0B /* WalletTrackTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		55BEB78B7F3D9A499864E871 /* Sources */ = {
+		8594922065398F8E762F4129 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3331B56F3A1B657E5409A7B7 /* WalletTrackUITests.swift in Sources */,
+				4CB1DBE117C5EFB3BD3CAD9D /* AppDependencies.swift in Sources */,
+				E5DE4F281E4AAD754C9D974C /* RootTabView.swift in Sources */,
+				ABEA92AD4BF319926D7EF2C2 /* WalletTrackApp.swift in Sources */,
+				DE81F83FA0D6FA587E818180 /* AccountModel.swift in Sources */,
+				FC871C7855EAEBE3BF7DA6FB /* BudgetModel.swift in Sources */,
+				997F9BD609E057169E357EAF /* CategoryModel.swift in Sources */,
+				8543F4C28A1BCA59C3135478 /* GoalModel.swift in Sources */,
+				2BA9DD2CED2BE5077E6F1D51 /* ParsedMessageModel.swift in Sources */,
+				3BA8C168CCFA6BD74E138079 /* RecurringRuleModel.swift in Sources */,
+				CE8E37811A45499359D41BAD /* TagModel.swift in Sources */,
+				B54975532D98079BE08756F2 /* TransactionModel.swift in Sources */,
+				DB24D72E13D0658FA7B8BF89 /* SwiftDataAccountRepository.swift in Sources */,
+				319D7417299279C90398AE1C /* SwiftDataBudgetRepository.swift in Sources */,
+				4BA6EDFD3228A2037ED26A77 /* SwiftDataCategoryRepository.swift in Sources */,
+				E7BEF3EBB38288A95377D391 /* SwiftDataGoalRepository.swift in Sources */,
+				6C9EBE17CFC2FD54730BDF21 /* SwiftDataParsedMessageRepository.swift in Sources */,
+				BFF70339986BA2C7D5EAB269 /* SwiftDataRecurringRuleRepository.swift in Sources */,
+				FCA17488CB76565CC56D825A /* SwiftDataTagRepository.swift in Sources */,
+				1944A7CFBC07E85F88765242 /* SwiftDataTransactionRepository.swift in Sources */,
+				975A4D210262BA966C19D322 /* ModelContainerFactory.swift in Sources */,
+				C43D2BE8CD71BEBD352B0EA5 /* WalletTrackMigrationPlan.swift in Sources */,
+				387ACF97D7F0BEAA2D4292EC /* WalletTrackSchemaV1.swift in Sources */,
+				05B3D31511E9964FE0F94AC8 /* UserDefaultsCurrencySettingsStore.swift in Sources */,
+				6D5E11F63D95349B2ABB35D5 /* AmountLabel.swift in Sources */,
+				1930411D03BCD71E2F2C64B6 /* CategoryChip.swift in Sources */,
+				39F5D76179630232C9D0F271 /* CategoryIcon.swift in Sources */,
+				EEADE4B43D6E5E49908D3CB4 /* ListRow.swift in Sources */,
+				E6FEB5D0BC8F155A46CDB840 /* LoadingSkeleton.swift in Sources */,
+				484E6127998CA5D4EEE0CDED /* PrimaryButton.swift in Sources */,
+				B556A6C2379F34C7EDE2D767 /* ProgressRing.swift in Sources */,
+				C9DB3C151881D2F457A3A045 /* SearchField.swift in Sources */,
+				837B409FD69B94E7BEE91C36 /* SecondaryButton.swift in Sources */,
+				94974DF139A67DAFDCCDF2FC /* SectionHeader.swift in Sources */,
+				9870F876C9D5BDD1BC3B9A45 /* ToastBanner.swift in Sources */,
+				DCEEBF14D5613D97D75B1CDF /* WTBadge.swift in Sources */,
+				61E8A1B9CEE6888D96A51B68 /* WTCard.swift in Sources */,
+				A4E0BCF2F1453B3F68C0FB5E /* WTEmptyState.swift in Sources */,
+				3AC1B59DB0F262A457BD9653 /* DesignGalleryView.swift in Sources */,
+				5AC08CDB8B0162F062246849 /* UIKitHapticsService.swift in Sources */,
+				3A76FEC4F7072688FDE15878 /* AnimationTokens.swift in Sources */,
+				636CFBBA63045EF689A7BE0C /* ColorTokens.swift in Sources */,
+				C870D8C69E6525EC7F57CF30 /* RadiusTokens.swift in Sources */,
+				E0A07E451489D20A5C331815 /* ShadowTokens.swift in Sources */,
+				0AABEEE875D810F9882C87EF /* SpacingTokens.swift in Sources */,
+				0BAA4571F8787E24B1599A32 /* TypographyTokens.swift in Sources */,
+				5E3EB1F7819D86F6F63B3D99 /* WalletTrackLogger.swift in Sources */,
+				A0F98A7AC2A8E4880E58F81D /* ReceiptAttachmentStore.swift in Sources */,
+				8B7F3E4F8E6974B723605FBD /* TransactionEditorViewModel.swift in Sources */,
+				600D8DCB83B4D2ABFD738FC7 /* TransactionsListViewModel.swift in Sources */,
+				985F43D5EF01C3E0C2EE2D55 /* AmountKeypadView.swift in Sources */,
+				B78E14993C4E026439CF07B7 /* TransactionEditorView.swift in Sources */,
+				71AED5E24C98AF27BC654A14 /* TransactionRowView.swift in Sources */,
+				85A38BDC359A7F44FC99C956 /* TransactionsListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		DE2F5C5D606EACB5C6915F5A /* Sources */ = {
+		C4DD3828DEB5DAC878FD20DD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				35122AF980BFA03F9C856A22 /* SwiftDataAccountRepositoryTests.swift in Sources */,
-				26310D2F5B19098ABFD8496E /* SwiftDataBudgetAndGoalRepositoryTests.swift in Sources */,
-				EC97F15F0D4956243FB252FA /* SwiftDataCategoryAndTagRepositoryTests.swift in Sources */,
-				B7FCF480D0EAA076485F406F /* SwiftDataRecurringAndParsedMessageTests.swift in Sources */,
-				C650029775C39711312A3945 /* SwiftDataTransactionRepositoryTests.swift in Sources */,
-				14009AF15EE551269112A68B /* AmountLabelTests.swift in Sources */,
-				5D45A3CDD786DB6A9A9651AA /* ButtonTests.swift in Sources */,
-				BDBDE830074A8A42DC757FD6 /* CategoryChipTests.swift in Sources */,
-				0400D81D830B6C77CE9F2964 /* CategoryIconTests.swift in Sources */,
-				CC44F7B575A482F2E56DDB89 /* DesignSystemSnapshotTests.swift in Sources */,
-				DCE33CFB1ECCD80523D7FB44 /* ListRowTests.swift in Sources */,
-				FD53696A0A9A5293090E72D9 /* LoadingSkeletonTests.swift in Sources */,
-				FC5D9568207DB9B22F0A8EBF /* ProgressRingTests.swift in Sources */,
-				E717100AC6FB02D63EE3A36C /* SearchFieldTests.swift in Sources */,
-				FC7411598BCD8B7C84982AF9 /* SectionHeaderTests.swift in Sources */,
-				68DFD8CAE3E3FF7D32FEE7F9 /* ToastBannerTests.swift in Sources */,
-				2A3C6EF3C7E93EC921C8816C /* WTBadgeTests.swift in Sources */,
-				E77F50178B1AF49A79748569 /* WTCardTests.swift in Sources */,
-				F74861E380AC957AD6AA8026 /* WTEmptyStateTests.swift in Sources */,
-				173F9B5012E2E5A3C0E29B82 /* WalletTrackTests.swift in Sources */,
+				A2A4B4BCAF4119A929E31483 /* WalletTrackUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		60C08BF18484419866B38A3F /* PBXTargetDependency */ = {
+		427C28AFB7DB88E0423E0CCF /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WalletTrack;
-			target = 273A0213ECEDBA9E07B709B1 /* WalletTrack */;
-			targetProxy = 5482CBB5EC739740D0655D85 /* PBXContainerItemProxy */;
+			target = CB457E57934F9109DBF01555 /* WalletTrack */;
+			targetProxy = 93E242E370B91DBFEA442AF4 /* PBXContainerItemProxy */;
 		};
-		B57E7EBC454A7DBBAC116652 /* PBXTargetDependency */ = {
+		F03DB9941D9A390454278EC7 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = WalletTrack;
-			target = 273A0213ECEDBA9E07B709B1 /* WalletTrack */;
-			targetProxy = C57CAB0266D040C565F11290 /* PBXContainerItemProxy */;
+			target = CB457E57934F9109DBF01555 /* WalletTrack */;
+			targetProxy = 989A1472E303CC2EB927C7C6 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		3F28C791B4D3B29ABFCDBB42 /* Debug */ = {
+		21D19E9A7CFC385DF527011D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WalletTrack;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6C92B0136CE3F015E83C4AAA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.tests;
+				SDKROOT = iphoneos;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WalletTrack.app/WalletTrack";
+			};
+			name = Debug;
+		};
+		779BE3A074961912651B4070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.uitests;
+				SDKROOT = iphoneos;
+				TEST_TARGET_NAME = WalletTrack;
+			};
+			name = Debug;
+		};
+		8670DAF2D9762C4B000BF8A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		A94C76965EF4F8359597BA61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WalletTrack;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C2F2F1C1FB3316C62F960D19 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.uitests;
+				SDKROOT = iphoneos;
+				TEST_TARGET_NAME = WalletTrack;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C4C6A390C40B104F7D0F0962 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.tests;
+				SDKROOT = iphoneos;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WalletTrack.app/WalletTrack";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D49A484D698A571605E70FBA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -808,199 +1034,41 @@
 			};
 			name = Debug;
 		};
-		434FC4A9E18D129AD2429716 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.uitests;
-				SDKROOT = iphoneos;
-				TEST_TARGET_NAME = WalletTrack;
-			};
-			name = Debug;
-		};
-		472251B4A2A25DAD0A2140B4 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.tests;
-				SDKROOT = iphoneos;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WalletTrack.app/WalletTrack";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		53B5459025C68EBAE346F9A7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_VERSION = 5.10;
-			};
-			name = Release;
-		};
-		553E3B0EBEAA5E06AC282460 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = WalletTrack;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack;
-				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		6BE039957EB42A26CDA604A3 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = WalletTrack;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack;
-				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		91FF608C1CA3132CD4F31C97 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.uitests;
-				SDKROOT = iphoneos;
-				TEST_TARGET_NAME = WalletTrack;
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		B3A178C58FD00285173FA7B8 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sadeeshajayaweera.wallettrack.tests;
-				SDKROOT = iphoneos;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WalletTrack.app/WalletTrack";
-			};
-			name = Debug;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		193B6565A89080B396B04D58 /* Build configuration list for PBXProject "WalletTrack" */ = {
+		354B6D8CD0186EA7CA0766B8 /* Build configuration list for PBXNativeTarget "WalletTrack" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				3F28C791B4D3B29ABFCDBB42 /* Debug */,
-				53B5459025C68EBAE346F9A7 /* Release */,
+				A94C76965EF4F8359597BA61 /* Release */,
+				21D19E9A7CFC385DF527011D /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		28FDED4CA7FC38622EAB2F02 /* Build configuration list for PBXNativeTarget "WalletTrack" */ = {
+		57DBDD1CC9564E8A51D28D2D /* Build configuration list for PBXNativeTarget "WalletTrackTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				553E3B0EBEAA5E06AC282460 /* Release */,
-				6BE039957EB42A26CDA604A3 /* Debug */,
+				C4C6A390C40B104F7D0F0962 /* Release */,
+				6C92B0136CE3F015E83C4AAA /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F15CEDAEB8B73EC22E1756EB /* Build configuration list for PBXNativeTarget "WalletTrackUITests" */ = {
+		5CDE08D82BBA677364B1C38E /* Build configuration list for PBXProject "WalletTrack" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				91FF608C1CA3132CD4F31C97 /* Release */,
-				434FC4A9E18D129AD2429716 /* Debug */,
+				D49A484D698A571605E70FBA /* Debug */,
+				8670DAF2D9762C4B000BF8A9 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F1F95D856B29446502A502FE /* Build configuration list for PBXNativeTarget "WalletTrackTests" */ = {
+		FA1469A19F81DB1D64F604B2 /* Build configuration list for PBXNativeTarget "WalletTrackUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				472251B4A2A25DAD0A2140B4 /* Release */,
-				B3A178C58FD00285173FA7B8 /* Debug */,
+				C2F2F1C1FB3316C62F960D19 /* Release */,
+				779BE3A074961912651B4070 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1008,24 +1076,24 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		8516A8D4779709202FD11956 /* XCLocalSwiftPackageReference "WalletCore" */ = {
+		6E7C9C1DA8E4AB3118421510 /* XCLocalSwiftPackageReference "WalletCore" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Packages/WalletCore;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		16B594BA29A84C106C9DEA32 /* WalletCore */ = {
+		9BC76A1953B89B582575287D /* WalletCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 8516A8D4779709202FD11956 /* XCLocalSwiftPackageReference "WalletCore" */;
+			package = 6E7C9C1DA8E4AB3118421510 /* XCLocalSwiftPackageReference "WalletCore" */;
 			productName = WalletCore;
 		};
-		73183DD4B6552674AFBCEB84 /* WalletCore */ = {
+		C2D383720DB9EE9316A65D67 /* WalletCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 8516A8D4779709202FD11956 /* XCLocalSwiftPackageReference "WalletCore" */;
+			package = 6E7C9C1DA8E4AB3118421510 /* XCLocalSwiftPackageReference "WalletCore" */;
 			productName = WalletCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = BC189359119A5C48C12FB679 /* Project object */;
+	rootObject = 167AFF1AA0E7EA5AF3A30181 /* Project object */;
 }
