@@ -1,21 +1,57 @@
 import SwiftUI
 
-/// App settings screen for currency, cycle start day, security, and SMS automation.
+/// Comprehensive app settings for currency, theme, budget cycles, SMS automation, security, and
+/// backup.
 public struct SettingsView: View {
+    @AppStorage("wallettrack.defaultCurrency") private var defaultCurrency = "LKR"
+    @AppStorage("wallettrack.theme") private var theme = "system"
+    @AppStorage("wallettrack.hapticsEnabled") private var hapticsEnabled = true
+    @AppStorage("wallettrack.firstDayOfMonth") private var firstDayOfMonth = 1
+    @AppStorage("wallettrack.budgetAlertsEnabled") private var budgetAlertsEnabled = true
+    @AppStorage("wallettrack.budgetRolloverDefault") private var budgetRolloverDefault = false
+    @AppStorage("wallettrack.autoAcceptThreshold") private var autoAcceptThreshold = 0.80
     @AppStorage("wallettrack.biometricLockEnabled") private var biometricLockEnabled = false
     @AppStorage("wallettrack.privacyBlurEnabled") private var privacyBlurEnabled = true
-    @AppStorage("wallettrack.firstDayOfMonth") private var firstDayOfMonth = 1
+    @AppStorage("wallettrack.icloudSyncEnabled") private var icloudSyncEnabled = false
+
+    private let supportedCurrencies = ["LKR", "USD", "INR", "EUR", "GBP"]
 
     public init() {}
 
     public var body: some View {
         Form {
-            Section("Budget Cycle") {
+            Section("Currency & Display") {
+                Picker("Default Currency", selection: $defaultCurrency) {
+                    ForEach(supportedCurrencies, id: \.self) { code in
+                        Text(code).tag(code)
+                    }
+                }
+                Picker("Appearance", selection: $theme) {
+                    Text("System").tag("system")
+                    Text("Light").tag("light")
+                    Text("Dark").tag("dark")
+                }
+                Toggle("Haptic Feedback", isOn: $hapticsEnabled)
+            }
+
+            Section("Budget Cycle & Alerts") {
                 Stepper(
                     "First Day of Month: \(firstDayOfMonth)",
                     value: $firstDayOfMonth,
                     in: 1 ... 28
                 )
+                Toggle("80% & 100% Budget Alerts", isOn: $budgetAlertsEnabled)
+                Toggle("Rollover Unused Budget", isOn: $budgetRolloverDefault)
+            }
+
+            Section("SMS Capture & Automation") {
+                VStack(alignment: .leading, spacing: SpacingTokens.xxs) {
+                    Text("Auto-Accept Confidence: \(Int(autoAcceptThreshold * 100))%")
+                    Slider(value: $autoAcceptThreshold, in: 0.70 ... 0.95, step: 0.05)
+                }
+                NavigationLink("Shortcuts Automation Guide") {
+                    ShortcutsAutomationGuideView()
+                }
             }
 
             Section("Security & Privacy") {
@@ -23,10 +59,10 @@ public struct SettingsView: View {
                 Toggle("App-Switcher Privacy Blur", isOn: $privacyBlurEnabled)
             }
 
-            Section("SMS Capture") {
-                NavigationLink("Shortcuts Automation Guide") {
-                    ShortcutsAutomationGuideView()
-                }
+            Section("Data & Backup") {
+                Toggle("Private iCloud Sync", isOn: $icloudSyncEnabled)
+                Label("100% Offline-First Storage", systemImage: "lock.shield")
+                    .foregroundStyle(ColorTokens.textSecondary)
             }
         }
         .navigationTitle("Settings")
