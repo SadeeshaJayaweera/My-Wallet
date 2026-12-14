@@ -35,12 +35,9 @@ public struct MerchantExtractor: Sendable {
     private func cleanMerchant(_ raw: String) -> String? {
         let stopMarkers = [" on ", " avl ", " bal ", " ref ", " rrn ", " utr "]
         var trimmed = raw
-        let lower = raw.lowercased()
         for marker in stopMarkers {
-            if let idx = lower.range(of: marker)?.lowerBound {
-                let offset = lower.distance(from: lower.startIndex, to: idx)
-                let cutIndex = trimmed.index(trimmed.startIndex, offsetBy: offset)
-                trimmed = String(trimmed[..<cutIndex])
+            if let range = trimmed.range(of: marker, options: .caseInsensitive) {
+                trimmed = String(trimmed[..<range.lowerBound])
             }
         }
 
