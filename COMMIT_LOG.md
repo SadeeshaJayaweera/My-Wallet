@@ -5,9 +5,9 @@ Target: **1250 commits** across Phases 0–17.
 ## Current Status
 
 - **Current Phase**: Phase 5 — Categories & tags (`phase/5-categories-tags`)
-- **Phase 5 Progress**: 1 / 70 commits
-- **Total Commits**: 206 (205 on `main` + 1 Phase 5)
-- **Next Milestone**: Category merging, subcategories, tags, and UI (25 commits)
+- **Phase 5 Progress**: 6 / 70 commits (Core Complete)
+- **Total Commits**: 211 (205 on `main` + 6 Phase 5)
+- **Next Milestone**: Phase 6 — SMS parsing engine (`WalletParser`)
 
 ## Phase History
 
@@ -18,4 +18,4 @@ Target: **1250 commits** across Phases 0–17.
 | 2 | Data layer | 90 | 75 | Merged (`main`) | `v0.2.0` |
 | 3 | Manual transactions | 100 | 16 | Merged (`main`) | `v0.3.0` |
 | 4 | Wallets & accounts | 80 | 7 | Merged (`main`) | `v0.4.0` |
-| 5 | Categories & tags | 70 | 1 | In Progress | — |
+| 5 | Categories & tags | 70 | 6 | Ready for PR | `v0.5.0` |
