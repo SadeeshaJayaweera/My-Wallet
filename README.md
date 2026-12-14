@@ -30,6 +30,10 @@ App Intents, with Share Sheet, clipboard, and fast manual entry fallbacks.
 | --- | --- | --- |
 | ![Net Worth](docs/screenshots/networth.jpg) | ![Upcoming Bills](docs/screenshots/bills.jpg) | ![Export & Backup](docs/screenshots/backup.jpg) |
 
+| Envelope Budgeting | Sinking Funds | Smart Merchant Rules |
+| --- | --- | --- |
+| ![Envelope Budgeting](docs/screenshots/envelopes.jpg) | ![Sinking Funds](docs/screenshots/sinking_funds.jpg) | ![Smart Merchant Rules](docs/screenshots/smart_rules.jpg) |
+
 ## Architecture Overview
 
 - **Pattern**: MVVM + Repository pattern with protocol-driven dependencies.
