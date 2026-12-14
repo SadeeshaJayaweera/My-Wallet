@@ -26,6 +26,10 @@ App Intents, with Share Sheet, clipboard, and fast manual entry fallbacks.
 | --- | --- | --- |
 | ![Home](docs/screenshots/home.jpg) | ![Transactions](docs/screenshots/transactions.jpg) | ![Analytics](docs/screenshots/analytics.jpg) |
 
+| Net Worth | Upcoming Bills | Export & Backup |
+| --- | --- | --- |
+| ![Net Worth](docs/screenshots/networth.jpg) | ![Upcoming Bills](docs/screenshots/bills.jpg) | ![Export & Backup](docs/screenshots/backup.jpg) |
+
 ## Architecture Overview
 
 - **Pattern**: MVVM + Repository pattern with protocol-driven dependencies.
