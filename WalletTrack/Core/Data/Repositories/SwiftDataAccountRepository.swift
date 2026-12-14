@@ -33,7 +33,6 @@ public actor SwiftDataAccountRepository: AccountRepositoryProtocol {
                 currencyCode: account.currency.rawValue,
                 openingBalance: account.openingBalance,
                 iconName: account.iconName,
-                colorToken: account.colorToken,
                 sortOrder: account.sortOrder,
                 isArchived: account.isArchived,
                 createdAt: account.createdAt

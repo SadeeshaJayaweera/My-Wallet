@@ -52,7 +52,6 @@ public final class AccountModel {
             currency: currency,
             openingBalance: openingBalance,
             iconName: iconName,
-            colorToken: colorToken,
             sortOrder: sortOrder,
             isArchived: isArchived,
             createdAt: createdAt
@@ -66,7 +65,6 @@ public final class AccountModel {
         currencyCode = snapshot.currency.rawValue
         openingBalance = snapshot.openingBalance
         iconName = snapshot.iconName
-        colorToken = snapshot.colorToken
         sortOrder = snapshot.sortOrder
         isArchived = snapshot.isArchived
         createdAt = snapshot.createdAt
