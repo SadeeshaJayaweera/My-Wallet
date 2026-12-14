@@ -7,6 +7,7 @@ struct WalletTrackApp: App {
     private let dependencies: AppDependencies
 
     init() {
+        BudgetNotificationScheduler.shared.configure()
         do {
             dependencies = try AppDependencies(inMemory: false)
             WalletTrackLogger.app.info("Initialized persistent AppDependencies")
