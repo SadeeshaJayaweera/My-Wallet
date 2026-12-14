@@ -13,7 +13,7 @@ public struct ReviewInboxView: View {
         List {
             if viewModel.pendingMessages.isEmpty {
                 WTEmptyState(
-                    iconName: "tray",
+                    systemImage: "tray",
                     title: "All Caught Up",
                     message: "No parsed messages need review right now."
                 )

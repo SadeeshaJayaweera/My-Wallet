@@ -27,7 +27,7 @@ public struct TodaySpendWidgetView: View {
                 .font(TypographyTokens.caption)
                 .foregroundStyle(ColorTokens.textSecondary)
             Text("\(summary.currencyCode) \(summary.spentToday)")
-                .font(TypographyTokens.title2)
+                .font(TypographyTokens.titleMedium)
                 .foregroundStyle(ColorTokens.expense)
             Spacer()
             Text("Budget left: \(summary.currencyCode) \(summary.budgetRemaining)")

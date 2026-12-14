@@ -14,7 +14,7 @@ public struct UpcomingBillsView: View {
             Section("Next 30 Days") {
                 if bills.isEmpty {
                     WTEmptyState(
-                        iconName: "calendar",
+                        systemImage: "calendar",
                         title: "No Upcoming Bills",
                         message: "Recurring bills due in the next 30 days will appear here."
                     )

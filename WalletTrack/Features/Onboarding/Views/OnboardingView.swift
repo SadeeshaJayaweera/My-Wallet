@@ -15,7 +15,7 @@ public struct OnboardingView: View {
                 .font(.system(size: 56))
                 .foregroundStyle(ColorTokens.accent)
             Text("Welcome to WalletTrack")
-                .font(TypographyTokens.largeTitle)
+                .font(TypographyTokens.displayLarge)
                 .multilineTextAlignment(.center)
             Text(
                 "100% offline-first expense tracking with automatic " +

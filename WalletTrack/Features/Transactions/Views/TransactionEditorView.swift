@@ -79,7 +79,7 @@ public struct TransactionEditorView: View {
                     Section {
                         Text(error)
                             .font(TypographyTokens.caption)
-                            .foregroundStyle(ColorTokens.expenseRed)
+                            .foregroundStyle(ColorTokens.expense)
                     }
                 }
             }

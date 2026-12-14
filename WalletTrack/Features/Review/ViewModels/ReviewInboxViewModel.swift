@@ -57,7 +57,7 @@ public final class ReviewInboxViewModel {
     /// Dismisses a parsed message as rejected/ignored.
     public func dismiss(_ message: ParsedMessageSnapshot) async {
         var updated = message
-        updated.status = .dismissed
+        updated.status = .rejected
         do {
             try await messageRepository.save(updated)
             pendingMessages.removeAll { $0.id == message.id }

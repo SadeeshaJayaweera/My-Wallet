@@ -53,7 +53,7 @@ public struct AmountKeypadView: View {
                     Text(key.label)
                 }
             }
-            .font(TypographyTokens.title2)
+            .font(TypographyTokens.titleMedium)
             .foregroundStyle(ColorTokens.textPrimary)
             .frame(maxWidth: .infinity, minHeight: 52)
             .background(ColorTokens.surface)

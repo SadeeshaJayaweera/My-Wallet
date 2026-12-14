@@ -15,7 +15,7 @@ public struct TransactionsListView: View {
     public var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
-                SearchField("Search merchant or note", text: $viewModel.searchText)
+                SearchField(text: $viewModel.searchText, placeholder: "Search merchant or note")
                     .padding(.horizontal, SpacingTokens.md)
                     .padding(.vertical, SpacingTokens.sm)
                     .onChange(of: viewModel.searchText) {
@@ -54,9 +54,8 @@ public struct TransactionsListView: View {
             .overlay(alignment: .bottom) {
                 if viewModel.undoCandidate != nil {
                     ToastBanner(
-                        message: "Transaction deleted",
-                        tone: .info,
-                        actionTitle: "Undo"
+                        message: "Transaction deleted (tap to undo)",
+                        style: .info
                     ) {
                         Task { await viewModel.undoDelete() }
                     }
@@ -85,6 +84,11 @@ public struct TransactionsListView: View {
     private func filterChip(title: String, kind: TransactionKind?) -> some View {
         CategoryChip(
             title: title,
+            systemImage: kind == nil
+                ? "line.3.horizontal.decrease.circle"
+                :
+                (kind == .expense ? "arrow.up.right" :
+                    (kind == .income ? "arrow.down.left" : "arrow.left.arrow.right")),
             isSelected: viewModel.selectedKind == kind
         ) {
             viewModel.selectedKind = kind

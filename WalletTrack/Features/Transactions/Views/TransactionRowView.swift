@@ -24,7 +24,7 @@ public struct TransactionRowView: View {
     public var body: some View {
         HStack(spacing: SpacingTokens.md) {
             CategoryIcon(
-                systemName: categoryIconName,
+                systemImage: categoryIconName,
                 tint: iconTint
             )
 
@@ -74,9 +74,9 @@ public struct TransactionRowView: View {
 
     private var iconTint: Color {
         switch transaction.kind {
-        case .expense: ColorTokens.expenseRed
-        case .income: ColorTokens.incomeGreen
-        case .transfer: ColorTokens.transferBlue
+        case .expense: ColorTokens.expense
+        case .income: ColorTokens.income
+        case .transfer: ColorTokens.transfer
         }
     }
 

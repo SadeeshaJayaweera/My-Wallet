@@ -14,7 +14,7 @@ public struct SmartRulesView: View {
             Section("Active Rules") {
                 if rules.isEmpty {
                     WTEmptyState(
-                        iconName: "wand.and.stars",
+                        systemImage: "wand.and.stars",
                         title: "No Smart Rules Yet",
                         message: "Confirming transactions in Review Inbox auto-learns rules here."
                     )
