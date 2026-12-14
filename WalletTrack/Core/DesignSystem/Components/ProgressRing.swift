@@ -7,7 +7,7 @@ public struct ProgressRing: View {
     private let showsPercentage: Bool
     private let accessibilityTitle: String
 
-    @ScaledMetric(relativeTo: .body) private var diameter: CGFloat
+    @ScaledMetric private var diameter: CGFloat
 
     /// Creates a progress ring with clamping, percentage display, and VoiceOver label.
     public init(

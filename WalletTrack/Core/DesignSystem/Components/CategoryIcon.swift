@@ -7,7 +7,7 @@ public struct CategoryIcon: View {
     private let tint: Color
     private let accessibilityLabelText: String?
 
-    @ScaledMetric(relativeTo: .body) private var diameter: CGFloat
+    @ScaledMetric private var diameter: CGFloat
 
     /// Creates a tinted circular category icon badge.
     public init(
