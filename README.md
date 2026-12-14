@@ -9,7 +9,7 @@ Keep full ownership of your financial data on-device while automatically
 capturing debit and credit alerts via Apple Shortcuts Personal Automations and
 App Intents, with Share Sheet, clipboard, and fast manual entry fallbacks.
 
-## Planned Features
+## Features
 
 - **Automatic SMS Alert Capture**: Shortcuts Automation + App Intents parsing
   for bank debit/credit messages, plus Share Sheet and clipboard fallback.
@@ -22,18 +22,16 @@ App Intents, with Share Sheet, clipboard, and fast manual entry fallbacks.
 
 ## Screenshots
 
-> Screenshots will be added as UI phases are completed.
-
 | Home | Transactions | Analytics |
 | --- | --- | --- |
-| _Coming in Phase 3_ | _Coming in Phase 3_ | _Coming in Phase 10_ |
+| ![Home](docs/screenshots/home.jpg) | ![Transactions](docs/screenshots/transactions.jpg) | ![Analytics](docs/screenshots/analytics.jpg) |
 
 ## Architecture Overview
 
 - **Pattern**: MVVM + Repository pattern with protocol-driven dependencies.
 - **Persistence**: SwiftData on-device (`Decimal` / integer minor units only).
-- **Modules**: `WalletTrack` iOS 17+ app target + pure-Swift `WalletCore` (and
-  future `WalletParser`) Swift Packages for fast unit testing.
+- **Modules**: `WalletTrack` iOS 17+ app target + pure-Swift `WalletCore` and
+  `WalletParser` Swift Packages for fast unit testing.
 
 ## Getting Started
 
