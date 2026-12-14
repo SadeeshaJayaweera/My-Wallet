@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "C754524A293DA8611E632C50"
+               BlueprintIdentifier = "C19C58E2B9209029CD756DE7"
                BuildableName = "WalletTrack.app"
                BlueprintName = "WalletTrack"
                ReferencedContainer = "container:WalletTrack.xcodeproj">
@@ -30,7 +30,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "C754524A293DA8611E632C50"
+            BlueprintIdentifier = "C19C58E2B9209029CD756DE7"
             BuildableName = "WalletTrack.app"
             BlueprintName = "WalletTrack"
             ReferencedContainer = "container:WalletTrack.xcodeproj">
@@ -41,7 +41,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "64030D023748FFA218197D31"
+               BlueprintIdentifier = "99A9BA51884E0FE1685F9425"
                BuildableName = "WalletTrackTests.xctest"
                BlueprintName = "WalletTrackTests"
                ReferencedContainer = "container:WalletTrack.xcodeproj">
@@ -51,7 +51,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "2580E5C248A9F0E4391F48D1"
+               BlueprintIdentifier = "79B7AE56C08728C338D0ADEE"
                BuildableName = "WalletTrackUITests.xctest"
                BlueprintName = "WalletTrackUITests"
                ReferencedContainer = "container:WalletTrack.xcodeproj">
@@ -73,7 +73,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "C754524A293DA8611E632C50"
+            BlueprintIdentifier = "C19C58E2B9209029CD756DE7"
             BuildableName = "WalletTrack.app"
             BlueprintName = "WalletTrack"
             ReferencedContainer = "container:WalletTrack.xcodeproj">
@@ -90,7 +90,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "C754524A293DA8611E632C50"
+            BlueprintIdentifier = "C19C58E2B9209029CD756DE7"
             BuildableName = "WalletTrack.app"
             BlueprintName = "WalletTrack"
             ReferencedContainer = "container:WalletTrack.xcodeproj">

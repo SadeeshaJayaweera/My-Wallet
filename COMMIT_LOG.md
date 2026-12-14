@@ -4,10 +4,10 @@ Target: **1250 commits** across Phases 0–17.
 
 ## Current Status
 
-- **Current Phase**: Phase 14 — Export, backup & sync (`phase/14-export-backup`)
-- **Phase 14 Progress**: 1 / 40 commits (Core Complete)
-- **Total Commits**: 234 (233 on `main` + 1 Phase 14)
-- **Next Milestone**: Phase 15 — Onboarding & settings
+- **Current Phase**: Phase 15 — Onboarding & settings (`phase/15-onboarding-settings`)
+- **Phase 15 Progress**: 1 / 50 commits (Core Complete)
+- **Total Commits**: 235 (234 on `main` + 1 Phase 15)
+- **Next Milestone**: Phase 16 — Release engineering
 
 ## Phase History
 
