@@ -28,7 +28,7 @@ public struct AccountSnapshot: Identifiable, Hashable, Codable, Sendable {
     public var lastFourDigits: String?
     /// SF Symbol name for display.
     public var iconName: String
-    /// Semantic color token for display.
+    /// Color token for account styling.
     public var colorToken: String
     /// Display order index.
     public var sortOrder: Int
