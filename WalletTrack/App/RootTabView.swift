@@ -47,10 +47,13 @@ private struct SettingsRootView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section(String(localized: "tab.settings")) {
-                    Text(String(localized: "app.title"))
-                        .font(TypographyTokens.body)
-                        .foregroundStyle(ColorTokens.textSecondary)
+                Section("Preferences & Automation") {
+                    NavigationLink("App Settings") {
+                        SettingsView()
+                    }
+                    NavigationLink("SMS Automation Setup") {
+                        ShortcutsAutomationGuideView()
+                    }
                 }
 
                 #if DEBUG
