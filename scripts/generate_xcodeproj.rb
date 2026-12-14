@@ -47,7 +47,8 @@ unit.build_configurations.each do |config|
   s['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.sadeeshajayaweera.wallettrack.tests'
   s['GENERATE_INFOPLIST_FILE'] = 'YES'
   s['BUNDLE_LOADER'] = '$(TEST_HOST)'
-  s['TEST_HOST'] = '$(BUILT_PRODUCTS_DIR)/WalletTrack.app/$(BUNDLE_EXECUTABLE_NAME)'
+  s['TEST_HOST'] = '$(BUILT_PRODUCTS_DIR)/WalletTrack.app/WalletTrack'
+  s['LD_RUNPATH_SEARCH_PATHS'] = '$(inherited) @executable_path/Frameworks @loader_path/Frameworks'
 end
 
 ui.build_configurations.each do |config|
@@ -55,6 +56,7 @@ ui.build_configurations.each do |config|
   s['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.sadeeshajayaweera.wallettrack.uitests'
   s['GENERATE_INFOPLIST_FILE'] = 'YES'
   s['TEST_TARGET_NAME'] = 'WalletTrack'
+  s['LD_RUNPATH_SEARCH_PATHS'] = '$(inherited) @executable_path/Frameworks @loader_path/Frameworks'
 end
 
 def add_files(group, dir, target, exts, resource_exts = [])
@@ -82,6 +84,11 @@ add_files(unit_group, File.join(ROOT, 'WalletTrackTests'), unit, ['.swift'])
 
 ui_group = project.main_group.new_group('WalletTrackUITests', 'WalletTrackUITests')
 add_files(ui_group, File.join(ROOT, 'WalletTrackUITests'), ui, ['.swift'])
+
+[app, unit, ui].each { |target| target.frameworks_build_phase.clear }
+project.frameworks_group.recursive_children_groups.each do |grp|
+  grp.files.each(&:remove_from_project)
+end
 
 pkg_ref = project.new(Xcodeproj::Project::Object::XCLocalSwiftPackageReference)
 pkg_ref.relative_path = 'Packages/WalletCore'
