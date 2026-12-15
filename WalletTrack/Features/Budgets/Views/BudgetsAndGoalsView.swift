@@ -47,7 +47,8 @@ public struct BudgetsAndGoalsView: View {
                 } else {
                     ForEach(viewModel.goals) { goal in
                         HStack {
-                            ProgressRing(progress: viewModel.goalFraction(for: goal), size: 36)
+                            ProgressRing(progress: viewModel.goalFraction(for: goal))
+                                .frame(width: 36, height: 36)
                             VStack(alignment: .leading) {
                                 Text(goal.name)
                                     .font(TypographyTokens.headline)

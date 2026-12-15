@@ -40,7 +40,7 @@ public struct EnvelopeBudgetView: View {
                             )
                     }
                     Spacer()
-                    WTBadge(text: readyToAssign == 0 ? "Zero-Based" : "Assign", style: .income)
+                    WTBadge(readyToAssign == 0 ? "Zero-Based" : "Assign", variant: .income)
                 }
             }
 

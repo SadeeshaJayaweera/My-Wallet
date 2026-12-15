@@ -37,7 +37,8 @@ public struct NetWorthView: View {
 
             Section("Credit Utilization") {
                 HStack {
-                    ProgressRing(progress: cardUtilization / 100.0, size: 40)
+                    ProgressRing(progress: cardUtilization / 100.0)
+                        .frame(width: 40, height: 40)
                     VStack(alignment: .leading) {
                         Text("Card Utilization")
                             .font(TypographyTokens.headline)

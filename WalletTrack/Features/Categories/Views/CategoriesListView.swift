@@ -24,7 +24,7 @@ public struct CategoriesListView: View {
                                 .font(TypographyTokens.body)
                                 .foregroundStyle(ColorTokens.textPrimary)
                             Spacer()
-                            WTBadge(category.kind.rawValue.capitalized, tone: .neutral)
+                            WTBadge(category.kind.rawValue.capitalized, variant: .neutral)
                         }
                     }
                 }
