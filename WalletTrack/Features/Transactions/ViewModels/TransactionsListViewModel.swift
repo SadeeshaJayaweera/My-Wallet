@@ -84,7 +84,11 @@ public final class TransactionsListViewModel {
         undoCandidate = nil
         do {
             try await repository.save(restored)
-            await loadInitial()
+            if !transactions.contains(where: { $0.id == restored.id }) {
+                transactions.append(restored)
+                transactions.sort { $0.occurredAt > $1.occurredAt }
+            }
+            dayGroups = TransactionDayGroup.group(transactions)
         } catch {
             errorMessage = error.localizedDescription
         }
