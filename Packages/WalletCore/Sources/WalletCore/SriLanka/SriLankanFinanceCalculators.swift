@@ -67,7 +67,8 @@ public struct SriLankanFinanceCalculators: Sendable {
         termMonths: Int,
         withholdingTaxPercent: Decimal = 0
     ) -> FixedDepositSummary {
-        let convention = "Simple annual interest prorated by months/12; WHT applied to gross interest."
+        let convention =
+            "Simple annual interest prorated by months/12; WHT applied to gross interest."
         guard principal > 0, termMonths > 0, annualInterestRatePercent >= 0 else {
             return FixedDepositSummary(
                 principal: max(0, principal),

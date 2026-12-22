@@ -84,16 +84,14 @@ public struct SpendingAnomalyDetector: Sendable {
             )
         }
 
-        for i in 0 ..< expenses.count {
-            for j in (i + 1) ..< expenses.count {
-                let first = expenses[i]
-                let second = expenses[j]
+        for firstIndex in 0 ..< expenses.count {
+            for secondIndex in (firstIndex + 1) ..< expenses.count {
+                let first = expenses[firstIndex]
+                let second = expenses[secondIndex]
                 let timeDelta = abs(first.occurredAt.timeIntervalSince(second.occurredAt))
-                if first.amount == second.amount,
-                   !first.merchant.isEmpty,
-                   first.merchant.caseInsensitiveCompare(second.merchant) == .orderedSame,
-                   timeDelta <= 300
-                {
+                let sameMerchant = !first.merchant.isEmpty
+                    && first.merchant.caseInsensitiveCompare(second.merchant) == .orderedSame
+                if first.amount == second.amount, sameMerchant, timeDelta <= 300 {
                     anomalies.append(
                         SpendingAnomaly(
                             kind: .possibleDuplicate,
