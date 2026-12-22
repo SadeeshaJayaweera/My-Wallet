@@ -1,44 +1,151 @@
 import SwiftUI
+import WalletCore
 
-/// Root tab navigation container hosting WalletTrack's primary sections.
+/// Root 5-tab navigation container for WalletTrack 2.0:
+/// Home, Activity, Insights, Wealth, and Settings.
 struct RootTabView: View {
+    @Environment(AppDependencies.self) private var dependencies
+
     var body: some View {
         TabView {
-            PlaceholderTabView(
-                titleKey: "tab.overview",
-                systemImage: "chart.pie.fill"
-            )
-            .tabItem {
-                Label(String(localized: "tab.overview"), systemImage: "chart.pie.fill")
-            }
-            .accessibilityIdentifier("tab.overview")
+            HomeOverviewTab()
+                .tabItem {
+                    Label("Home", systemImage: "house.fill")
+                }
+                .accessibilityIdentifier("tab.home")
 
-            PlaceholderTabView(
-                titleKey: "tab.transactions",
-                systemImage: "list.bullet.rectangle.portrait"
-            )
-            .tabItem {
-                Label(
-                    String(localized: "tab.transactions"),
-                    systemImage: "list.bullet.rectangle.portrait"
-                )
-            }
-            .accessibilityIdentifier("tab.transactions")
+            ActivityTab()
+                .tabItem {
+                    Label("Activity", systemImage: "list.bullet.rectangle.portrait")
+                }
+                .accessibilityIdentifier("tab.activity")
 
-            PlaceholderTabView(
-                titleKey: "tab.wallets",
-                systemImage: "wallet.pass.fill"
-            )
-            .tabItem {
-                Label(String(localized: "tab.wallets"), systemImage: "wallet.pass.fill")
-            }
-            .accessibilityIdentifier("tab.wallets")
+            InsightsTab()
+                .tabItem {
+                    Label("Insights", systemImage: "chart.bar.xaxis")
+                }
+                .accessibilityIdentifier("tab.insights")
+
+            WealthTab()
+                .tabItem {
+                    Label("Wealth", systemImage: "chart.line.uptrend.xyaxis")
+                }
+                .accessibilityIdentifier("tab.wealth")
 
             SettingsRootView()
                 .tabItem {
                     Label(String(localized: "tab.settings"), systemImage: "gearshape.fill")
                 }
                 .accessibilityIdentifier("tab.settings")
+        }
+    }
+}
+
+private struct HomeOverviewTab: View {
+    @Environment(AppDependencies.self) private var dependencies
+    @State private var accountCount = 0
+    @State private var transactionCount = 0
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section("Snapshot") {
+                    LabeledContent("Accounts", value: "\(accountCount)")
+                    LabeledContent("Transactions", value: "\(transactionCount)")
+                }
+
+                Section("Quick Actions") {
+                    NavigationLink("Review Inbox") {
+                        ReviewInboxView(
+                            viewModel: ReviewInboxViewModel(
+                                messageRepository: dependencies.parsedMessageRepository,
+                                transactionRepository: dependencies.transactionRepository,
+                                accountRepository: dependencies.accountRepository
+                            )
+                        )
+                    }
+                    NavigationLink("Budgets & Goals") {
+                        BudgetsAndGoalsView(
+                            viewModel: BudgetsAndGoalsViewModel(
+                                budgetRepository: dependencies.budgetRepository,
+                                goalRepository: dependencies.goalRepository,
+                                transactionRepository: dependencies.transactionRepository
+                            )
+                        )
+                    }
+                    NavigationLink("Categories & Tags") {
+                        CategoriesListView(
+                            viewModel: CategoriesAndTagsViewModel(
+                                categoryRepository: dependencies.categoryRepository,
+                                tagRepository: dependencies.tagRepository
+                            )
+                        )
+                    }
+                }
+            }
+            .navigationTitle("WalletTrack")
+            .task {
+                accountCount = await (try? dependencies.accountRepository
+                    .fetchAll(includeArchived: false).count) ?? 0
+                transactionCount = await (try? dependencies.transactionRepository
+                    .count(query: TransactionQuery())) ?? 0
+            }
+        }
+    }
+}
+
+private struct ActivityTab: View {
+    @Environment(AppDependencies.self) private var dependencies
+
+    var body: some View {
+        TransactionsListView(
+            viewModel: TransactionsListViewModel(
+                repository: dependencies.transactionRepository
+            )
+        )
+    }
+}
+
+private struct InsightsTab: View {
+    @Environment(AppDependencies.self) private var dependencies
+
+    var body: some View {
+        AnalyticsView(
+            viewModel: AnalyticsViewModel(
+                transactionRepository: dependencies.transactionRepository
+            )
+        )
+    }
+}
+
+private struct WealthTab: View {
+    @Environment(AppDependencies.self) private var dependencies
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section("Accounts & Net Worth") {
+                    NavigationLink("Manage Accounts") {
+                        AccountsListView(
+                            viewModel: AccountsViewModel(
+                                accountRepository: dependencies.accountRepository,
+                                transactionRepository: dependencies.transactionRepository
+                            )
+                        )
+                    }
+                }
+
+                Section("Planning") {
+                    NavigationLink("Recurring & Subscriptions") {
+                        RecurringListView(
+                            viewModel: RecurringViewModel(
+                                ruleRepository: dependencies.recurringRuleRepository
+                            )
+                        )
+                    }
+                }
+            }
+            .navigationTitle("Wealth")
         }
     }
 }
@@ -50,6 +157,9 @@ private struct SettingsRootView: View {
                 Section("Preferences & Automation") {
                     NavigationLink("App Settings") {
                         SettingsView()
+                    }
+                    NavigationLink("Export & Backup") {
+                        ExportAndBackupView()
                     }
                     NavigationLink("SMS Automation Setup") {
                         ShortcutsAutomationGuideView()
@@ -74,30 +184,4 @@ private struct SettingsRootView: View {
             .navigationTitle(String(localized: "tab.settings"))
         }
     }
-}
-
-private struct PlaceholderTabView: View {
-    let titleKey: String.LocalizationValue
-    let systemImage: String
-
-    var body: some View {
-        NavigationStack {
-            ContentUnavailableView {
-                Label(String(localized: titleKey), systemImage: systemImage)
-            } description: {
-                Text(String(localized: "app.title"))
-            }
-            .navigationTitle(String(localized: titleKey))
-        }
-    }
-}
-
-#Preview("Light") {
-    RootTabView()
-        .preferredColorScheme(.light)
-}
-
-#Preview("Dark") {
-    RootTabView()
-        .preferredColorScheme(.dark)
 }

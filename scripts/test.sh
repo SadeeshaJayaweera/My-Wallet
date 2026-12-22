@@ -13,7 +13,7 @@ if [[ "$HAS_FULL_XCODE" == "false" ]] && [[ -d "/Library/Developer/CommandLineTo
   export DEVELOPER_DIR="/Library/Developer/CommandLineTools"
 fi
 
-for PACKAGE_NAME in WalletCore WalletParser; do
+for PACKAGE_NAME in WalletCore WalletParser WalletIntelligence WalletForecasting WalletAI; do
   if [[ -d "$ROOT_DIR/Packages/$PACKAGE_NAME" ]]; then
     echo "Running $PACKAGE_NAME Swift package tests..."
     if [[ "$HAS_FULL_XCODE" == "true" ]]; then
