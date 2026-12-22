@@ -1,41 +1,129 @@
 import SwiftData
 import SwiftUI
 
-/// Application entry point configuring offline-first SwiftData persistence.
+/// Application entry point configuring offline-first SwiftData persistence
+/// with explicit failure recovery, biometric app lock, and privacy blur.
 @main
 struct WalletTrackApp: App {
-    private let dependencies: AppDependencies
+    @AppStorage("wallettrack.biometricLockEnabled") private var biometricLockEnabled = false
+    @AppStorage("wallettrack.privacyBlurEnabled") private var privacyBlurEnabled = true
+    @AppStorage("wallettrack.theme") private var theme = "system"
+
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var persistenceState: PersistenceState
+    @State private var isUnlocked = false
+    @State private var isAuthenticating = false
+
+    private let biometricService: any BiometricAuthServing = BiometricAuthService()
 
     init() {
         BudgetNotificationScheduler.shared.configure()
-        do {
-            dependencies = try AppDependencies(inMemory: false)
-            WalletTrackLogger.app.info("Initialized persistent AppDependencies")
-        } catch {
-            WalletTrackLogger.data.error(
-                "Persistent store failed; falling back to memory: \(error.localizedDescription)"
-            )
-            do {
-                dependencies = try AppDependencies(inMemory: true)
-            } catch {
-                preconditionFailure("SwiftData container failed: \(error.localizedDescription)")
-            }
-        }
+        _persistenceState = State(initialValue: Self.initializeDependencies())
     }
 
     var body: some Scene {
         WindowGroup {
-            RootTabView()
-                .task {
-                    do {
-                        try await dependencies.dataSeeder.seedIfNeeded()
-                    } catch {
-                        WalletTrackLogger.data.error(
-                            "Initial data seeding failed: \(error.localizedDescription)"
-                        )
+            contentView
+                .preferredColorScheme(preferredColorScheme)
+                .privacyBlur(enabled: privacyBlurEnabled)
+                .onChange(of: scenePhase) { _, newPhase in
+                    if newPhase == .background, biometricLockEnabled {
+                        isUnlocked = false
+                    } else if newPhase == .active {
+                        Task { await unlockIfNeeded() }
                     }
                 }
+                .task {
+                    await unlockIfNeeded()
+                }
         }
-        .modelContainer(dependencies.modelContainer)
+    }
+
+    @ViewBuilder
+    private var contentView: some View {
+        switch persistenceState {
+        case let .ready(dependencies):
+            if biometricLockEnabled, !isUnlocked {
+                appLockView
+            } else {
+                RootTabView()
+                    .environment(dependencies)
+                    .modelContainer(dependencies.modelContainer)
+                    .task {
+                        do {
+                            try await dependencies.dataSeeder.seedIfNeeded()
+                        } catch {
+                            WalletTrackLogger.data.error(
+                                "Initial data seeding failed: \(error.localizedDescription)"
+                            )
+                        }
+                    }
+            }
+        case let .failed(failure):
+            PersistenceFailureView(failure: failure) {
+                persistenceState = Self.initializeDependencies()
+            }
+        }
+    }
+
+    private var appLockView: some View {
+        VStack(spacing: SpacingTokens.lg) {
+            Image(systemName: "lock.shield.fill")
+                .font(.system(size: 52))
+                .foregroundStyle(ColorTokens.accent)
+                .accessibilityHidden(true)
+
+            Text("WalletTrack Locked")
+                .font(TypographyTokens.titleMedium)
+                .foregroundStyle(ColorTokens.textPrimary)
+
+            PrimaryButton("Unlock") {
+                Task { await unlockIfNeeded(forcePrompt: true) }
+            }
+            .padding(.horizontal, SpacingTokens.lg)
+        }
+        .padding(SpacingTokens.lg)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(ColorTokens.background)
+    }
+
+    private var preferredColorScheme: ColorScheme? {
+        switch theme {
+        case "light": .light
+        case "dark": .dark
+        default: nil
+        }
+    }
+
+    private static func initializeDependencies() -> PersistenceState {
+        do {
+            let dependencies = try AppDependencies(inMemory: false)
+            WalletTrackLogger.app.info("Initialized persistent AppDependencies")
+            return .ready(dependencies)
+        } catch {
+            let failure = PersistenceFailure.from(error: error)
+            WalletTrackLogger.data.error(
+                "Persistent store initialization failed (\(failure.diagnosticCode))"
+            )
+            return .failed(failure)
+        }
+    }
+
+    private func unlockIfNeeded(forcePrompt: Bool = false) async {
+        guard biometricLockEnabled else {
+            isUnlocked = true
+            return
+        }
+        if isUnlocked || isAuthenticating { return }
+        if !forcePrompt, scenePhase != .active { return }
+
+        isAuthenticating = true
+        defer { isAuthenticating = false }
+        let authenticated = await biometricService.authenticate(
+            reason: "Unlock WalletTrack to view your financial records."
+        )
+        if authenticated {
+            isUnlocked = true
+        }
     }
 }

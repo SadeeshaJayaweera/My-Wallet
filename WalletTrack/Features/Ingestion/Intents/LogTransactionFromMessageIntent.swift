@@ -1,7 +1,8 @@
 import AppIntents
 import Foundation
+import WalletParser
 
-/// App Intent invoked by Apple Shortcuts Personal Automations to log a bank SMS.
+/// App Intent invoked by Apple Shortcuts Personal Automations to parse and log a bank SMS.
 public struct LogTransactionFromMessageIntent: AppIntent {
     public static let title: LocalizedStringResource = "Log Transaction from Message"
     public static let description = IntentDescription(
@@ -27,7 +28,28 @@ public struct LogTransactionFromMessageIntent: AppIntent {
         guard !trimmed.isEmpty else {
             return .result(dialog: "No message text was provided.")
         }
-        return .result(dialog: "Received message for WalletTrack ingestion.")
+
+        let storedThreshold = UserDefaults.standard.object(
+            forKey: "wallettrack.autoAcceptThreshold"
+        ) as? Double ?? ConfidenceScorer.autoAcceptThreshold
+        let scorer = ConfidenceScorer(threshold: storedThreshold)
+        let parser = WalletMessageParser(scorer: scorer)
+        let input = MessageInput(body: trimmed, sender: senderID ?? "")
+
+        switch parser.parse(input) {
+        case let .rejected(reason):
+            return .result(dialog: "Ignored non-transaction message (\(reason.rawValue)).")
+        case .unrecognized:
+            return .result(dialog: "Could not recognize a transaction in that message.")
+        case let .transaction(parsed):
+            let status = scorer.requiresReview(score: parsed.confidence)
+                ? "needs review"
+                : "ready"
+            return .result(
+                dialog: "Parsed \(parsed.amount.value.amount) "
+                    + "\(parsed.amount.value.currency.rawValue) (\(status))."
+            )
+        }
     }
 }
 

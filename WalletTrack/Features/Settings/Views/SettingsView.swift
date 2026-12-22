@@ -60,6 +60,9 @@ public struct SettingsView: View {
             }
 
             Section("Data & Backup") {
+                NavigationLink("Export & Backup") {
+                    ExportAndBackupView()
+                }
                 Toggle("Private iCloud Sync", isOn: $icloudSyncEnabled)
                 Label("100% Offline-First Storage", systemImage: "lock.shield")
                     .foregroundStyle(ColorTokens.textSecondary)
