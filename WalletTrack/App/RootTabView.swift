@@ -58,9 +58,7 @@ private struct HomeOverviewTab: View {
                     NavigationLink("Review Inbox") {
                         ReviewInboxView(
                             viewModel: ReviewInboxViewModel(
-                                messageRepository: dependencies.parsedMessageRepository,
-                                transactionRepository: dependencies.transactionRepository,
-                                accountRepository: dependencies.accountRepository
+                                messageRepository: dependencies.parsedMessageRepository
                             )
                         )
                     }
@@ -129,7 +127,8 @@ private struct WealthTab: View {
                         AccountsListView(
                             viewModel: AccountsViewModel(
                                 accountRepository: dependencies.accountRepository,
-                                transactionRepository: dependencies.transactionRepository
+                                transactionRepository: dependencies.transactionRepository,
+                                settingsStore: dependencies.currencySettingsStore
                             )
                         )
                     }
