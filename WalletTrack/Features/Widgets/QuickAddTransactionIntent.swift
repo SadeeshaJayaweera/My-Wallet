@@ -33,6 +33,7 @@ public struct QuickAddTransactionIntent: AppIntent {
         guard let decimalAmount = Decimal(string: cleaned), decimalAmount > 0 else {
             return .result(dialog: "Please enter a valid positive amount.")
         }
-        return .result(dialog: "Opened WalletTrack to log \(decimalAmount).")
+        let amountString = "\(decimalAmount)"
+        return .result(dialog: "Opened WalletTrack to log \(amountString).")
     }
 }

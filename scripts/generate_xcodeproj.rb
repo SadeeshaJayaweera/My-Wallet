@@ -90,19 +90,21 @@ project.frameworks_group.recursive_children_groups.each do |grp|
   grp.files.each(&:remove_from_project)
 end
 
-pkg_ref = project.new(Xcodeproj::Project::Object::XCLocalSwiftPackageReference)
-pkg_ref.relative_path = 'Packages/WalletCore'
-project.root_object.package_references << pkg_ref
+%w[WalletCore WalletParser WalletIntelligence WalletForecasting WalletAI].each do |pkg_name|
+  pkg_ref = project.new(Xcodeproj::Project::Object::XCLocalSwiftPackageReference)
+  pkg_ref.relative_path = "Packages/#{pkg_name}"
+  project.root_object.package_references << pkg_ref
 
-[app, unit].each do |target|
-  prod = project.new(Xcodeproj::Project::Object::XCSwiftPackageProductDependency)
-  prod.package = pkg_ref
-  prod.product_name = 'WalletCore'
-  target.package_product_dependencies << prod
+  [app, unit].each do |target|
+    prod = project.new(Xcodeproj::Project::Object::XCSwiftPackageProductDependency)
+    prod.package = pkg_ref
+    prod.product_name = pkg_name
+    target.package_product_dependencies << prod
 
-  bf = project.new(Xcodeproj::Project::Object::PBXBuildFile)
-  bf.product_ref = prod
-  target.frameworks_build_phase.files << bf
+    bf = project.new(Xcodeproj::Project::Object::PBXBuildFile)
+    bf.product_ref = prod
+    target.frameworks_build_phase.files << bf
+  end
 end
 
 scheme = Xcodeproj::XCScheme.new
