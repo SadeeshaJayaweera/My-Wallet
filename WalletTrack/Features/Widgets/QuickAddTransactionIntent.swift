@@ -2,6 +2,8 @@ import AppIntents
 import Foundation
 
 /// Interactive widget App Intent for one-tap expense quick-add from Home/Lock Screen.
+///
+/// Accepts `amountText` rather than `Double` so monetary values are always parsed as `Decimal`.
 public struct QuickAddTransactionIntent: AppIntent {
     public static let title: LocalizedStringResource = "Quick Add Expense"
     public static let description = IntentDescription(
@@ -10,21 +12,27 @@ public struct QuickAddTransactionIntent: AppIntent {
     public static let openAppWhenRun = true
 
     @Parameter(title: "Amount")
-    public var amount: Double
+    public var amountText: String
 
     @Parameter(title: "Note")
     public var note: String?
 
     public init() {
-        amount = 0
+        amountText = "0"
     }
 
-    public init(amount: Double, note: String? = nil) {
-        self.amount = amount
+    public init(amount: Decimal, note: String? = nil) {
+        amountText = "\(amount)"
         self.note = note
     }
 
-    public func perform() async throws -> some IntentResult {
-        .result()
+    public func perform() async throws -> some IntentResult & ProvidesDialog {
+        let cleaned = amountText
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+            .replacingOccurrences(of: ",", with: "")
+        guard let decimalAmount = Decimal(string: cleaned), decimalAmount > 0 else {
+            return .result(dialog: "Please enter a valid positive amount.")
+        }
+        return .result(dialog: "Opened WalletTrack to log \(decimalAmount).")
     }
 }

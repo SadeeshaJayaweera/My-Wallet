@@ -1,9 +1,11 @@
 import Foundation
+import Observation
 import SwiftData
 import WalletCore
 
 /// Dependency container holding all app repositories and services.
 @MainActor
+@Observable
 public final class AppDependencies {
     public let modelContainer: ModelContainer
     public let accountRepository: any AccountRepositoryProtocol

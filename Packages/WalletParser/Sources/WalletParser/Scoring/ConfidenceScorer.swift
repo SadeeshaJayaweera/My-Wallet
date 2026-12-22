@@ -2,8 +2,14 @@ import Foundation
 
 /// Computes a `0.0...1.0` confidence score for a parsed transaction.
 public struct ConfidenceScorer: Sendable {
-    /// Minimum confidence required to auto-accept without user review.
+    /// Default minimum confidence required to auto-accept without user review.
     public static let autoAcceptThreshold = 0.80
+
+    /// Allowed bounds for user-configured auto-accept confidence thresholds.
+    public static let allowedThresholdRange: ClosedRange<Double> = 0.50 ... 0.99
+
+    /// Configured minimum confidence required to auto-accept without user review.
+    public let threshold: Double
 
     /// Signals used to compute a transaction confidence score.
     public struct Signals: Sendable {
@@ -31,7 +37,18 @@ public struct ConfidenceScorer: Sendable {
         }
     }
 
-    public init() {}
+    /// Creates a `ConfidenceScorer` with a validated auto-accept threshold.
+    public init(threshold: Double = ConfidenceScorer.autoAcceptThreshold) {
+        self.threshold = min(
+            Self.allowedThresholdRange.upperBound,
+            max(Self.allowedThresholdRange.lowerBound, threshold)
+        )
+    }
+
+    /// Returns `true` when `score` falls below the configured auto-accept threshold.
+    public func requiresReview(score: Double) -> Bool {
+        score < threshold
+    }
 
     /// Scores extracted fields based on completeness and template/reference signals.
     public func score(_ signals: Signals) -> Double {
