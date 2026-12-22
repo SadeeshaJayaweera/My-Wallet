@@ -75,7 +75,8 @@ private struct HomeOverviewTab: View {
                         CategoriesListView(
                             viewModel: CategoriesAndTagsViewModel(
                                 categoryRepository: dependencies.categoryRepository,
-                                tagRepository: dependencies.tagRepository
+                                tagRepository: dependencies.tagRepository,
+                                transactionRepository: dependencies.transactionRepository
                             )
                         )
                     }
@@ -138,7 +139,8 @@ private struct WealthTab: View {
                     NavigationLink("Recurring & Subscriptions") {
                         RecurringListView(
                             viewModel: RecurringViewModel(
-                                ruleRepository: dependencies.recurringRuleRepository
+                                ruleRepository: dependencies.recurringRuleRepository,
+                                transactionRepository: dependencies.transactionRepository
                             )
                         )
                     }
