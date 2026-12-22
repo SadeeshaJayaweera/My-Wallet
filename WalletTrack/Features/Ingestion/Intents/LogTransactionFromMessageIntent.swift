@@ -45,7 +45,7 @@ public struct LogTransactionFromMessageIntent: AppIntent {
             let status = scorer.requiresReview(score: parsed.confidence)
                 ? "needs review"
                 : "ready"
-            let amount = parsed.amount.value.amount
+            let amount = "\(parsed.amount.value.amount)"
             let currency = parsed.amount.value.currency.rawValue
             return .result(dialog: "Parsed \(amount) \(currency) (\(status)).")
         }
