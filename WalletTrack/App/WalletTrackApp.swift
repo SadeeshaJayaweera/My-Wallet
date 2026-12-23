@@ -18,6 +18,11 @@ struct WalletTrackApp: App {
     private let biometricService: any BiometricAuthServing = BiometricAuthService()
 
     init() {
+        #if DEBUG
+            if CommandLine.arguments.contains("-resetOnboarding") {
+                UserDefaults.standard.removeObject(forKey: "wallettrack.hasCompletedOnboarding")
+            }
+        #endif
         BudgetNotificationScheduler.shared.configure()
         _persistenceState = State(initialValue: Self.initializeDependencies())
     }

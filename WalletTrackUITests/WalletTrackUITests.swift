@@ -16,7 +16,7 @@ final class WalletTrackUITests: XCTestCase {
     @MainActor
     func testFirstLaunchShowsOnboardingAndCompletes() {
         let app = XCUIApplication()
-        app.launchArguments = ["-wallettrack.hasCompletedOnboarding", "NO"]
+        app.launchArguments = ["-resetOnboarding"]
         app.launch()
 
         let getStarted = app.buttons["Get Started"]
