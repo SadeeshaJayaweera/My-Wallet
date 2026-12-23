@@ -194,3 +194,24 @@ struct CashFlowForecastCard: View {
         }
     }
 }
+
+/// Compact quick-action tile used on the Home dashboard action row.
+struct QuickActionTile: View {
+    let title: String
+    let systemImage: String
+
+    var body: some View {
+        VStack(spacing: SpacingTokens.xxs) {
+            Image(systemName: systemImage)
+                .font(TypographyTokens.titleSmall)
+                .foregroundStyle(ColorTokens.accent)
+            Text(title)
+                .font(TypographyTokens.caption.weight(.medium))
+                .foregroundStyle(ColorTokens.textPrimary)
+                .lineLimit(1)
+        }
+        .frame(maxWidth: .infinity, minHeight: SpacingTokens.minTapTarget + SpacingTokens.md)
+        .background(ColorTokens.surface)
+        .clipShape(RoundedRectangle(cornerRadius: RadiusTokens.md))
+    }
+}
