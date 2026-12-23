@@ -1,8 +1,10 @@
 import SwiftUI
+import WalletCore
 
 /// Comprehensive app settings for currency, theme, budget cycles, SMS automation, security, and
 /// backup.
 public struct SettingsView: View {
+    @Environment(AppDependencies.self) private var dependencies
     @Environment(\.colorScheme) private var systemColorScheme
     @AppStorage("wallettrack.defaultCurrency") private var defaultCurrency = "LKR"
     @AppStorage(AppAppearance.storageKey) private var theme = AppAppearance.system.rawValue
@@ -27,6 +29,12 @@ public struct SettingsView: View {
                         Text(code).tag(code)
                     }
                 }
+                .onChange(of: defaultCurrency) { _, newValue in
+                    guard let code = try? CurrencyCode(newValue) else { return }
+                    var settings = dependencies.currencySettingsStore.load()
+                    settings.defaultCurrency = code
+                    dependencies.currencySettingsStore.save(settings)
+                }
                 Toggle("Dark Mode", isOn: darkModeBinding)
                     .accessibilityIdentifier("settings.darkModeToggle")
                 Picker("Appearance", selection: $theme) {
@@ -47,6 +55,11 @@ public struct SettingsView: View {
                     value: $firstDayOfMonth,
                     in: 1 ... 28
                 )
+                .onChange(of: firstDayOfMonth) { _, newValue in
+                    var settings = dependencies.currencySettingsStore.load()
+                    settings.firstDayOfMonth = newValue
+                    dependencies.currencySettingsStore.save(settings)
+                }
                 Toggle("80% & 100% Budget Alerts", isOn: $budgetAlertsEnabled)
                 Toggle("Rollover Unused Budget", isOn: $budgetRolloverDefault)
             }
@@ -70,7 +83,8 @@ public struct SettingsView: View {
                 NavigationLink("Export & Backup") {
                     ExportAndBackupView()
                 }
-                Toggle("Private iCloud Sync", isOn: $icloudSyncEnabled)
+                Toggle("Private iCloud Sync (Coming Soon)", isOn: $icloudSyncEnabled)
+                    .disabled(true)
                 Label("100% Offline-First Storage", systemImage: "lock.shield")
                     .foregroundStyle(ColorTokens.textSecondary)
             }

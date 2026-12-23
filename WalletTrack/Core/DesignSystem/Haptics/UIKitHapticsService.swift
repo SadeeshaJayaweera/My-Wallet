@@ -8,8 +8,14 @@ public final class UIKitHapticsService: HapticsServicing {
     /// Creates a UIKit-backed haptics service.
     public init() {}
 
-    /// Triggers the corresponding UIKit selection, impact, or notification generator.
+    /// Triggers the corresponding UIKit selection, impact, or notification generator
+    /// when haptic feedback is enabled in user settings.
     public func trigger(_ event: HapticsEvent) {
+        let isEnabled = UserDefaults.standard.object(
+            forKey: "wallettrack.hapticsEnabled"
+        ) as? Bool ?? true
+        guard isEnabled else { return }
+
         switch event {
         case .selection:
             let generator = UISelectionFeedbackGenerator()

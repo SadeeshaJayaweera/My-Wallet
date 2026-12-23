@@ -25,8 +25,12 @@ jobs:
       - name: Lint and format check
         run: ./scripts/lint.sh
 
-      - name: Run WalletCore SwiftPM tests
-        run: swift test --package-path Packages/WalletCore
+      - name: Run all SwiftPM package tests
+        run: |
+          for pkg in WalletCore WalletParser WalletIntelligence WalletForecasting WalletAI; do
+            echo "Testing $pkg..."
+            swift test --package-path "Packages/$pkg"
+          done
 
       - name: Build and test iOS app in Simulator
         run: |

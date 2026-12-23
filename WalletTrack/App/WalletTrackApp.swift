@@ -5,6 +5,7 @@ import SwiftUI
 /// with explicit failure recovery, biometric app lock, and privacy blur.
 @main
 struct WalletTrackApp: App {
+    @AppStorage("wallettrack.hasCompletedOnboarding") private var hasCompletedOnboarding = false
     @AppStorage("wallettrack.biometricLockEnabled") private var biometricLockEnabled = false
     @AppStorage("wallettrack.privacyBlurEnabled") private var privacyBlurEnabled = true
     @AppStorage(AppAppearance.storageKey) private var theme = AppAppearance.system.rawValue
@@ -50,7 +51,11 @@ struct WalletTrackApp: App {
     private var contentView: some View {
         switch persistenceState {
         case let .ready(dependencies):
-            if biometricLockEnabled, !isUnlocked {
+            if !hasCompletedOnboarding {
+                OnboardingView {
+                    hasCompletedOnboarding = true
+                }
+            } else if biometricLockEnabled, !isUnlocked {
                 appLockView
             } else {
                 RootTabView()
