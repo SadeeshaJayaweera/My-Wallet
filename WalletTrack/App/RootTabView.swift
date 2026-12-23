@@ -8,7 +8,7 @@ struct RootTabView: View {
 
     var body: some View {
         TabView {
-            HomeOverviewTab()
+            HomeDashboardView()
                 .tabItem {
                     Label("Home", systemImage: "house.fill")
                 }
@@ -26,7 +26,7 @@ struct RootTabView: View {
                 }
                 .accessibilityIdentifier("tab.insights")
 
-            WealthTab()
+            WealthHubView()
                 .tabItem {
                     Label("Wealth", systemImage: "chart.line.uptrend.xyaxis")
                 }
@@ -37,58 +37,6 @@ struct RootTabView: View {
                     Label(String(localized: "tab.settings"), systemImage: "gearshape.fill")
                 }
                 .accessibilityIdentifier("tab.settings")
-        }
-    }
-}
-
-private struct HomeOverviewTab: View {
-    @Environment(AppDependencies.self) private var dependencies
-    @State private var accountCount = 0
-    @State private var transactionCount = 0
-
-    var body: some View {
-        NavigationStack {
-            List {
-                Section("Snapshot") {
-                    LabeledContent("Accounts", value: "\(accountCount)")
-                    LabeledContent("Transactions", value: "\(transactionCount)")
-                }
-
-                Section("Quick Actions") {
-                    NavigationLink("Review Inbox") {
-                        ReviewInboxView(
-                            viewModel: ReviewInboxViewModel(
-                                messageRepository: dependencies.parsedMessageRepository
-                            )
-                        )
-                    }
-                    NavigationLink("Budgets & Goals") {
-                        BudgetsAndGoalsView(
-                            viewModel: BudgetsAndGoalsViewModel(
-                                budgetRepository: dependencies.budgetRepository,
-                                goalRepository: dependencies.goalRepository,
-                                transactionRepository: dependencies.transactionRepository
-                            )
-                        )
-                    }
-                    NavigationLink("Categories & Tags") {
-                        CategoriesListView(
-                            viewModel: CategoriesAndTagsViewModel(
-                                categoryRepository: dependencies.categoryRepository,
-                                tagRepository: dependencies.tagRepository,
-                                transactionRepository: dependencies.transactionRepository
-                            )
-                        )
-                    }
-                }
-            }
-            .navigationTitle("WalletTrack")
-            .task {
-                accountCount = await (try? dependencies.accountRepository
-                    .fetchAll(includeArchived: false).count) ?? 0
-                transactionCount = await (try? dependencies.transactionRepository
-                    .count(query: TransactionQuery())) ?? 0
-            }
         }
     }
 }
@@ -117,47 +65,24 @@ private struct InsightsTab: View {
     }
 }
 
-private struct WealthTab: View {
+private struct SettingsRootView: View {
     @Environment(AppDependencies.self) private var dependencies
 
-    var body: some View {
-        NavigationStack {
-            List {
-                Section("Accounts & Net Worth") {
-                    NavigationLink("Manage Accounts") {
-                        AccountsListView(
-                            viewModel: AccountsViewModel(
-                                accountRepository: dependencies.accountRepository,
-                                transactionRepository: dependencies.transactionRepository,
-                                settingsStore: dependencies.currencySettingsStore
-                            )
-                        )
-                    }
-                }
-
-                Section("Planning") {
-                    NavigationLink("Recurring & Subscriptions") {
-                        RecurringListView(
-                            viewModel: RecurringViewModel(
-                                ruleRepository: dependencies.recurringRuleRepository,
-                                transactionRepository: dependencies.transactionRepository
-                            )
-                        )
-                    }
-                }
-            }
-            .navigationTitle("Wealth")
-        }
-    }
-}
-
-private struct SettingsRootView: View {
     var body: some View {
         NavigationStack {
             List {
                 Section("Preferences & Automation") {
                     NavigationLink("App Settings") {
                         SettingsView()
+                    }
+                    NavigationLink("Categories & Tags") {
+                        CategoriesListView(
+                            viewModel: CategoriesAndTagsViewModel(
+                                categoryRepository: dependencies.categoryRepository,
+                                tagRepository: dependencies.tagRepository,
+                                transactionRepository: dependencies.transactionRepository
+                            )
+                        )
                     }
                     NavigationLink("Export & Backup") {
                         ExportAndBackupView()
