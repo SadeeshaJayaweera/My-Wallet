@@ -9,6 +9,8 @@ import WalletIntelligence
 /// quick actions, and recent transactions from SwiftData repositories.
 public struct HomeDashboardView: View {
     @Environment(AppDependencies.self) private var dependencies
+    @Environment(\.colorScheme) private var colorScheme
+    @AppStorage(AppAppearance.storageKey) private var theme = AppAppearance.system.rawValue
 
     @State private var currencyCode = "LKR"
     @State private var accounts: [AccountSnapshot] = []
@@ -61,6 +63,20 @@ public struct HomeDashboardView: View {
             .background(ColorTokens.background)
             .navigationTitle("WalletTrack")
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button {
+                        let isCurrentlyDark = colorScheme == .dark
+                        let next: AppAppearance = isCurrentlyDark ? .light : .dark
+                        theme = next.rawValue
+                        next.applyToAllWindows()
+                    } label: {
+                        Image(systemName: colorScheme == .dark ? "sun.max.fill" : "moon.fill")
+                    }
+                    .accessibilityLabel(
+                        colorScheme == .dark ? "Switch to Light Mode" : "Switch to Dark Mode"
+                    )
+                    .accessibilityIdentifier("home.darkModeButton")
+                }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
                         showAssistant = true

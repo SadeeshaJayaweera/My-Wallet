@@ -3,8 +3,9 @@ import SwiftUI
 /// Comprehensive app settings for currency, theme, budget cycles, SMS automation, security, and
 /// backup.
 public struct SettingsView: View {
+    @Environment(\.colorScheme) private var systemColorScheme
     @AppStorage("wallettrack.defaultCurrency") private var defaultCurrency = "LKR"
-    @AppStorage("wallettrack.theme") private var theme = "system"
+    @AppStorage(AppAppearance.storageKey) private var theme = AppAppearance.system.rawValue
     @AppStorage("wallettrack.hapticsEnabled") private var hapticsEnabled = true
     @AppStorage("wallettrack.firstDayOfMonth") private var firstDayOfMonth = 1
     @AppStorage("wallettrack.budgetAlertsEnabled") private var budgetAlertsEnabled = true
@@ -26,10 +27,16 @@ public struct SettingsView: View {
                         Text(code).tag(code)
                     }
                 }
+                Toggle("Dark Mode", isOn: darkModeBinding)
+                    .accessibilityIdentifier("settings.darkModeToggle")
                 Picker("Appearance", selection: $theme) {
-                    Text("System").tag("system")
-                    Text("Light").tag("light")
-                    Text("Dark").tag("dark")
+                    ForEach(AppAppearance.allCases) { appearance in
+                        Label(appearance.displayName, systemImage: appearance.systemImage)
+                            .tag(appearance.rawValue)
+                    }
+                }
+                .onChange(of: theme) { _, newValue in
+                    AppAppearance.from(storedValue: newValue).applyToAllWindows()
                 }
                 Toggle("Haptic Feedback", isOn: $hapticsEnabled)
             }
@@ -69,6 +76,23 @@ public struct SettingsView: View {
             }
         }
         .navigationTitle("Settings")
+    }
+
+    private var darkModeBinding: Binding<Bool> {
+        Binding(
+            get: {
+                switch AppAppearance.from(storedValue: theme) {
+                case .dark: true
+                case .light: false
+                case .system: systemColorScheme == .dark
+                }
+            },
+            set: { isDark in
+                let target: AppAppearance = isDark ? .dark : .light
+                theme = target.rawValue
+                target.applyToAllWindows()
+            }
+        )
     }
 }
 

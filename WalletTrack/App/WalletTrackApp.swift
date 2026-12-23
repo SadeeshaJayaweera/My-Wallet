@@ -7,7 +7,7 @@ import SwiftUI
 struct WalletTrackApp: App {
     @AppStorage("wallettrack.biometricLockEnabled") private var biometricLockEnabled = false
     @AppStorage("wallettrack.privacyBlurEnabled") private var privacyBlurEnabled = true
-    @AppStorage("wallettrack.theme") private var theme = "system"
+    @AppStorage(AppAppearance.storageKey) private var theme = AppAppearance.system.rawValue
 
     @Environment(\.scenePhase) private var scenePhase
     @State private var persistenceState: PersistenceState
@@ -24,12 +24,19 @@ struct WalletTrackApp: App {
     var body: some Scene {
         WindowGroup {
             contentView
-                .preferredColorScheme(preferredColorScheme)
+                .preferredColorScheme(currentAppearance.colorScheme)
                 .privacyBlur(enabled: privacyBlurEnabled)
+                .onAppear {
+                    currentAppearance.applyToAllWindows()
+                }
+                .onChange(of: theme) { _, newValue in
+                    AppAppearance.from(storedValue: newValue).applyToAllWindows()
+                }
                 .onChange(of: scenePhase) { _, newPhase in
                     if newPhase == .background, biometricLockEnabled {
                         isUnlocked = false
                     } else if newPhase == .active {
+                        currentAppearance.applyToAllWindows()
                         Task { await unlockIfNeeded() }
                     }
                 }
@@ -87,12 +94,8 @@ struct WalletTrackApp: App {
         .background(ColorTokens.background)
     }
 
-    private var preferredColorScheme: ColorScheme? {
-        switch theme {
-        case "light": .light
-        case "dark": .dark
-        default: nil
-        }
+    private var currentAppearance: AppAppearance {
+        AppAppearance.from(storedValue: theme)
     }
 
     private static func initializeDependencies() -> PersistenceState {
