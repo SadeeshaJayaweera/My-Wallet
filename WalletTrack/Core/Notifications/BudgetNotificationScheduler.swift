@@ -48,8 +48,14 @@ public final class BudgetNotificationScheduler: NSObject, @unchecked Sendable {
         ])) ?? false
     }
 
-    /// Schedules an immediate local notification for a budget threshold alert.
+    /// Schedules an immediate local notification for a budget threshold alert
+    /// when budget alerts are enabled in user settings.
     public func scheduleBudgetAlert(categoryName: String, percentUsed: Int) async throws {
+        let isEnabled = UserDefaults.standard.object(
+            forKey: "wallettrack.budgetAlertsEnabled"
+        ) as? Bool ?? true
+        guard isEnabled else { return }
+
         let content = UNMutableNotificationContent()
         content.title = "Budget Alert: \(categoryName)"
         content.body = "You have used \(percentUsed)% of your \(categoryName) budget."

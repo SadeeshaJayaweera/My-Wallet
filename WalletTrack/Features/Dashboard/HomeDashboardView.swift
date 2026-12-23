@@ -125,14 +125,16 @@ public struct HomeDashboardView: View {
 
     private var quickActionsRow: some View {
         HStack(spacing: SpacingTokens.sm) {
-            quickActionButton(title: "Add", systemImage: "plus.circle.fill") {
-                showAddTransaction = true
+            Button { showAddTransaction = true } label: {
+                QuickActionTile(title: "Add", systemImage: "plus.circle.fill")
             }
+            .buttonStyle(.plain)
             .disabled(accounts.isEmpty)
 
-            quickActionButton(title: "Ask AI", systemImage: "sparkles") {
-                showAssistant = true
+            Button { showAssistant = true } label: {
+                QuickActionTile(title: "Ask AI", systemImage: "sparkles")
             }
+            .buttonStyle(.plain)
 
             NavigationLink {
                 ReviewInboxView(
@@ -141,7 +143,7 @@ public struct HomeDashboardView: View {
                     )
                 )
             } label: {
-                quickActionTile(title: "Review", systemImage: "tray.fill")
+                QuickActionTile(title: "Review", systemImage: "tray.fill")
             }
             .buttonStyle(.plain)
 
@@ -154,36 +156,10 @@ public struct HomeDashboardView: View {
                     )
                 )
             } label: {
-                quickActionTile(title: "Budgets", systemImage: "chart.pie.fill")
+                QuickActionTile(title: "Budgets", systemImage: "chart.pie.fill")
             }
             .buttonStyle(.plain)
         }
-    }
-
-    private func quickActionButton(
-        title: String,
-        systemImage: String,
-        action: @escaping () -> Void
-    ) -> some View {
-        Button(action: action) {
-            quickActionTile(title: title, systemImage: systemImage)
-        }
-        .buttonStyle(.plain)
-    }
-
-    private func quickActionTile(title: String, systemImage: String) -> some View {
-        VStack(spacing: SpacingTokens.xxs) {
-            Image(systemName: systemImage)
-                .font(TypographyTokens.titleSmall)
-                .foregroundStyle(ColorTokens.accent)
-            Text(title)
-                .font(TypographyTokens.caption.weight(.medium))
-                .foregroundStyle(ColorTokens.textPrimary)
-                .lineLimit(1)
-        }
-        .frame(maxWidth: .infinity, minHeight: SpacingTokens.minTapTarget + SpacingTokens.md)
-        .background(ColorTokens.surface)
-        .clipShape(RoundedRectangle(cornerRadius: RadiusTokens.md))
     }
 
     private var recentActivitySection: some View {
